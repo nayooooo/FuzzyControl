@@ -1,0 +1,125 @@
+{
+  "startedAt": "2026-12-26T04:34:50.983Z",
+  "checks": [
+    {
+      "group": "tooltip-mobile",
+      "name": "hovering grease=100 at 390px causes layout viewport to expand / page zoom-out",
+      "ok": true,
+      "detail": {
+        "iwBefore": 390,
+        "iwAfter": 450,
+        "vv": {
+          "w": 390,
+          "h": 844,
+          "scale": 1
+        },
+        "docW": 450
+      }
+    },
+    {
+      "group": "tooltip-mobile",
+      "name": "tooltip right edge is clipped or exceeds 390px viewport",
+      "ok": true,
+      "detail": {
+        "tipRight": 449.6796875,
+        "viewport": 390
+      }
+    },
+    {
+      "group": "tooltip-mobile",
+      "name": "viewport snaps back to 390 after tooltip hides (transient expansion while visible)",
+      "ok": true,
+      "detail": {
+        "after": 390,
+        "docW": 390
+      }
+    },
+    {
+      "group": "tooltip-mobile",
+      "name": "left-edge tooltip is clipped at 390px (left < 0)",
+      "ok": true,
+      "detail": {
+        "tipLeft": -21.234375
+      }
+    }
+  ],
+  "measurements": {
+    "v0": {
+      "iw": 390,
+      "ih": 844,
+      "docW": 390,
+      "bodyW": 390,
+      "cw": 390,
+      "vv": {
+        "w": 390,
+        "h": 844,
+        "scale": 1
+      },
+      "sy": 0
+    },
+    "v1": {
+      "iw": 390,
+      "ih": 844,
+      "docW": 390,
+      "bodyW": 390,
+      "cw": 390,
+      "vv": {
+        "w": 390,
+        "h": 844,
+        "scale": 1
+      },
+      "sy": 3513
+    },
+    "v2": {
+      "iw": 450,
+      "ih": 974,
+      "docW": 450,
+      "bodyW": 450,
+      "cw": 390,
+      "vv": {
+        "w": 390,
+        "h": 844,
+        "scale": 1
+      },
+      "sy": 3513
+    },
+    "v3": {
+      "iw": 390,
+      "ih": 844,
+      "docW": 390,
+      "bodyW": 390,
+      "cw": 390,
+      "vv": {
+        "w": 390,
+        "h": 844,
+        "scale": 1
+      },
+      "sy": 3513
+    },
+    "t2": {
+      "hidden": false,
+      "text": "污泥 50 · 油脂 100 → 41.7 min",
+      "l": 250.3203125,
+      "r": 449.6796875,
+      "t": 414.4375,
+      "b": 439.625,
+      "w": 199.359375
+    },
+    "t3": {
+      "hidden": false,
+      "text": "污泥 50 · 油脂 0 → 11.7 min",
+      "l": -21.234375,
+      "r": 165.234375
+    }
+  },
+  "shots": [
+    "qa-mobile-390-tooltip-right.png",
+    "qa-mobile-390-after-tooltip.png",
+    "qa-mobile-390-tooltip-left.png"
+  ],
+  "summary": {
+    "pass": 4,
+    "fail": 0,
+    "total": 4
+  }
+}

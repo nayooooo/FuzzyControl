@@ -1,0 +1,57 @@
+PASS [wash-start] state running=true, finished=false
+PASS [wash-start] status 洗涤中 / data-state=running
+PASS [wash-start] start button disabled, text 洗涤中…
+PASS [wash-start] reset button becomes 停止 (enabled)
+PASS [wash-start] both ranges disabled
+PASS [wash-start] all 5 chips incl demo disabled
+PASS [wash-start] speed buttons remain enabled during run
+PASS [wash-start] body is-washing + wa class is-running (not idle)
+PASS [wash-start] progress label 洗涤中 / 还剩 … 分钟 & hint updated
+PASS [wash-start] run.total=25.0000, 1× duration ≈ 5150 ms
+PASS [wash-start] run.start is now; progress consistent
+PASS [wash-start] aria-valuenow / % / fill width match progress
+PASS [wash-start] countdown text matches total*(1-progress)
+PASS [wash-start] art --progress / ring dashoffset / opacity match progress
+PASS [wash-progress] progress advances after ~2 rAF windows
+PASS [wash-progress] aria-valuenow / % / fill width match progress
+PASS [wash-progress] countdown text matches total*(1-progress)
+PASS [wash-progress] art --progress / ring dashoffset / opacity match progress
+PASS [speed] 2× mid-run: state.speed=2, is-on switches
+PASS [speed] 2× mid-run: duration ≈ 2575 ms
+PASS [speed] 2× mid-run: keeps running, progress not reset (continuity)
+PASS [speed] 2× mid-run: progress matches recalibrated elapsed/duration
+PASS [speed] 2× progress advances faster (~0.1 in 300ms)
+PASS [speed] aria-valuenow / % / fill width match progress
+PASS [speed] countdown text matches total*(1-progress)
+PASS [speed] art --progress / ring dashoffset / opacity match progress
+PASS [speed] 4× mid-run: state.speed=4, is-on switches
+PASS [speed] 4× mid-run: duration ≈ 1287.5 ms
+PASS [speed] 4× mid-run: running and progress continuous
+PASS [wash-finish] running=false finished=true progress=1
+PASS [wash-finish] status 洗净完成 / data-state=done
+PASS [wash-finish] start button re-enabled, text 再洗一缸, reset 重置
+PASS [wash-finish] controls re-enabled (ranges/chips/speeds)
+PASS [wash-finish] progress 100% / aria 100 / fill 100% / label 洗净完成
+PASS [wash-finish] finish hint mentions 25.0 min and 再洗一缸
+PASS [wash-finish] body is-washing removed; wa-root is-finished + is-idle
+PASS [wash-finish] art --progress 1, ring fully closed & visible, LED done label shown
+PASS [wash-finish] confetti launched on finish (48 pieces)
+PASS [wash-finish] speed 4× selection persists after finish
+PASS [wash-finish] confetti pieces cleaned up after ~2.6s
+PASS [again] 再洗一缸 restarts: running, finished=false, progress near 0
+PASS [again] second run speed 4× duration ≈ 1287.5ms; status & buttons reset
+PASS [again] second run finishes again: 再洗一缸 + 100% + confetti
+PASS [after-finish] changing slider after finish resets to idle
+PASS [after-finish] progress UI reset (0% / aria 0 / label 待机中) & start text 开始洗涤
+PASS [after-finish] verdict after slider change = 27.5
+PASS [after-finish] wa-root back to is-idle, controls enabled
+PASS [reset] reset at idle keeps idle state and inputs
+PASS [reset] idle speed change to 4× works
+PASS [reset] mid-wash running before reset
+PASS [reset] reset mid-wash: stops, progress 0, status 待机, start 开始洗涤
+PASS [reset] reset mid-wash: controls re-enabled, body class removed, art idle
+PASS [reset] no stray rAF resurrects the wash after reset (700ms later)
+PASS [reset] finished again at 4× for reset-from-finished test
+PASS [reset] reset after finish returns idle (status, 0%, 开始洗涤, art idle)
+SUMMARY {"pass":55,"fail":0,"total":55}
+DIAG 0 0 0 0

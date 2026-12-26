@@ -1,0 +1,1431 @@
+{
+  "startedAt": "2026-12-26T04:40:56.896Z",
+  "checks": [
+    {
+      "group": "init",
+      "name": "defaults: sludge=50 grease=50",
+      "ok": true,
+      "detail": [
+        50,
+        50
+      ]
+    },
+    {
+      "group": "init",
+      "name": "defaults: speed=1 idle progress=0",
+      "ok": true,
+      "detail": [
+        1,
+        false,
+        false,
+        0
+      ]
+    },
+    {
+      "group": "init",
+      "name": "all four displays = 25.0",
+      "ok": true,
+      "detail": [
+        "25.0",
+        "25.0",
+        "25.0",
+        "25.0"
+      ]
+    },
+    {
+      "group": "init",
+      "name": "status idle + button labels",
+      "ok": true,
+      "detail": [
+        "待机",
+        "idle",
+        "开始洗涤",
+        "重置",
+        false
+      ]
+    },
+    {
+      "group": "init",
+      "name": "initial stats 150.0 / 3750 / 1 of 9",
+      "ok": true,
+      "detail": "激活 1 / 9 条规则 · Σμ 150.0 · Σv·μ 3750"
+    },
+    {
+      "group": "init",
+      "name": "initial progress 0% + aria 0 + fill 0%",
+      "ok": true,
+      "detail": [
+        "0%",
+        "0",
+        "0%",
+        "待机中"
+      ]
+    },
+    {
+      "group": "init",
+      "name": "initial art class is-idle; digits 25.0; --progress 0",
+      "ok": true,
+      "detail": [
+        "wa-root is-idle",
+        "25.0",
+        "--sludge: 0.5000; --grease: 0.5000; --progress: 0.0000;"
+      ]
+    },
+    {
+      "group": "init",
+      "name": "surface ready in reasonable time",
+      "ok": true,
+      "detail": {
+        "ready": true,
+        "elapsed": 27.80000001192093,
+        "min": 3.3000006675720215,
+        "max": 53.366424560546875,
+        "hint": "全图 10,201 次推理 · JS 用时 28 ms · 点击 / 拖动改变输入",
+        "minTxt": "3.3",
+        "maxTxt": "53.4"
+      }
+    },
+    {
+      "group": "init",
+      "name": "surface min/max text 3.3 / 53.4 matches engine",
+      "ok": true,
+      "detail": {
+        "ready": true,
+        "elapsed": 27.80000001192093,
+        "min": 3.3000006675720215,
+        "max": 53.366424560546875,
+        "hint": "全图 10,201 次推理 · JS 用时 28 ms · 点击 / 拖动改变输入",
+        "minTxt": "3.3",
+        "maxTxt": "53.4"
+      }
+    },
+    {
+      "group": "init",
+      "name": "surfaceHint says 10,201 and ms",
+      "ok": true,
+      "detail": "全图 10,201 次推理 · JS 用时 28 ms · 点击 / 拖动改变输入"
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 verdictTime = engine centroid (25.0)",
+      "ok": true,
+      "detail": {
+        "point": "50/50",
+        "verdict": "25.0",
+        "expectedFmt": "25.0",
+        "centroid": 25.00001335144043,
+        "area": 149.99984238967306,
+        "sumMu": 149.99984238967306,
+        "sumVmu": 3749.9923404987944,
+        "sumRatio": 24.999975205020398,
+        "stats": "激活 1 / 9 条规则 · Σμ 150.0 · Σv·μ 3750",
+        "gridC": 25,
+        "gridDiff": 0.0000133514404296875
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 matches C reference-grid within 5e-5",
+      "ok": true,
+      "detail": {
+        "t": 25.00001335144043,
+        "gridC": 25,
+        "diff": 0.0000133514404296875
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 state.result.centroid equals engine",
+      "ok": true,
+      "detail": [
+        25.00001335144043,
+        25.00001335144043
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 Σμ display = engine area.toFixed(1)",
+      "ok": true,
+      "detail": {
+        "dispArea": "150.0",
+        "area": "150.0"
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 Σv·μ display = (centroid*area).toFixed(0)",
+      "ok": true,
+      "detail": {
+        "dispSum": "3750",
+        "expected": "3750",
+        "trueSum": 3749.9923404987944
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 displayed Σμ ≈ sum(samples.mu)",
+      "ok": true,
+      "detail": [
+        149.99984238967306,
+        149.99984238967306
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 displayed fraction echoes centroid (<=0.02)",
+      "ok": true,
+      "detail": {
+        "ratio": 25,
+        "t": 25.00001335144043
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 surfaceState.values equals evaluateFast",
+      "ok": true,
+      "detail": [
+        25.00001335144043,
+        25.00001335144043
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 membership values & bars match engine",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 9 rule pcts = round(min(μs,μg)*100); labels/bars match",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "50/50 insight count matches engine active count (1)",
+      "ok": true,
+      "detail": {
+        "got": "1 / 9 条激活",
+        "want": 1
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 verdictTime = engine centroid (40.5)",
+      "ok": true,
+      "detail": {
+        "point": "72/92",
+        "verdict": "40.5",
+        "expectedFmt": "40.5",
+        "centroid": 40.48956298828125,
+        "area": 184.70054431635265,
+        "sumMu": 184.70054431635265,
+        "sumVmu": 7478.460215474091,
+        "sumRatio": 40.489649032463504,
+        "stats": "激活 4 / 9 条规则 · Σμ 184.7 · Σv·μ 7478",
+        "gridC": 40.4896,
+        "gridDiff": 0.00003701171875292175
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 matches C reference-grid within 5e-5",
+      "ok": true,
+      "detail": {
+        "t": 40.48956298828125,
+        "gridC": 40.4896,
+        "diff": 0.00003701171875292175
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 state.result.centroid equals engine",
+      "ok": true,
+      "detail": [
+        40.48956298828125,
+        40.48956298828125
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 Σμ display = engine area.toFixed(1)",
+      "ok": true,
+      "detail": {
+        "dispArea": "184.7",
+        "area": "184.7"
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 Σv·μ display = (centroid*area).toFixed(0)",
+      "ok": true,
+      "detail": {
+        "dispSum": "7478",
+        "expected": "7478",
+        "trueSum": 7478.460215474091
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 displayed Σμ ≈ sum(samples.mu)",
+      "ok": true,
+      "detail": [
+        184.70054431635265,
+        184.70054431635265
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 displayed fraction echoes centroid (<=0.02)",
+      "ok": true,
+      "detail": {
+        "ratio": 40.48727666486194,
+        "t": 40.48956298828125
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 surfaceState.values equals evaluateFast",
+      "ok": true,
+      "detail": [
+        40.48956298828125,
+        40.48956298828125
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 membership values & bars match engine",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 9 rule pcts = round(min(μs,μg)*100); labels/bars match",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "72/92 insight count matches engine active count (4)",
+      "ok": true,
+      "detail": {
+        "got": "4 / 9 条激活",
+        "want": 4
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 verdictTime = engine centroid (3.3)",
+      "ok": true,
+      "detail": {
+        "point": "0/0",
+        "verdict": "3.3",
+        "expectedFmt": "3.3",
+        "centroid": 3.3000006675720215,
+        "area": 50.50001849234104,
+        "sumMu": 50.50001849234104,
+        "sumVmu": 166.65012278091154,
+        "sumRatio": 3.3000012228943265,
+        "stats": "激活 1 / 9 条规则 · Σμ 50.5 · Σv·μ 167",
+        "gridC": 3.3,
+        "gridDiff": 6.675720216620107e-7
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 matches C reference-grid within 5e-5",
+      "ok": true,
+      "detail": {
+        "t": 3.3000006675720215,
+        "gridC": 3.3,
+        "diff": 6.675720216620107e-7
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 state.result.centroid equals engine",
+      "ok": true,
+      "detail": [
+        3.3000006675720215,
+        3.3000006675720215
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 Σμ display = engine area.toFixed(1)",
+      "ok": true,
+      "detail": {
+        "dispArea": "50.5",
+        "area": "50.5"
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 Σv·μ display = (centroid*area).toFixed(0)",
+      "ok": true,
+      "detail": {
+        "dispSum": "167",
+        "expected": "167",
+        "trueSum": 166.65012278091154
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 displayed Σμ ≈ sum(samples.mu)",
+      "ok": true,
+      "detail": [
+        50.50001849234104,
+        50.50001849234104
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 displayed fraction echoes centroid (<=0.02)",
+      "ok": true,
+      "detail": {
+        "ratio": 3.3069306930693068,
+        "t": 3.3000006675720215
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 surfaceState.values equals evaluateFast",
+      "ok": true,
+      "detail": [
+        3.3000006675720215,
+        3.3000006675720215
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 membership values & bars match engine",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 9 rule pcts = round(min(μs,μg)*100); labels/bars match",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "0/0 insight count matches engine active count (1)",
+      "ok": true,
+      "detail": {
+        "got": "1 / 9 条激活",
+        "want": 1
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 verdictTime = engine centroid (53.4)",
+      "ok": true,
+      "detail": {
+        "point": "100/100",
+        "verdict": "53.4",
+        "expectedFmt": "53.4",
+        "centroid": 53.366424560546875,
+        "area": 100.49808502476662,
+        "sumMu": 100.49808502476662,
+        "sumVmu": 5363.249069189745,
+        "sumRatio": 53.36667925431646,
+        "stats": "激活 1 / 9 条规则 · Σμ 100.5 · Σv·μ 5363",
+        "gridC": 53.3664,
+        "gridDiff": 0.000024560546876273293
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 matches C reference-grid within 5e-5",
+      "ok": true,
+      "detail": {
+        "t": 53.366424560546875,
+        "gridC": 53.3664,
+        "diff": 0.000024560546876273293
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 state.result.centroid equals engine",
+      "ok": true,
+      "detail": [
+        53.366424560546875,
+        53.366424560546875
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 Σμ display = engine area.toFixed(1)",
+      "ok": true,
+      "detail": {
+        "dispArea": "100.5",
+        "area": "100.5"
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 Σv·μ display = (centroid*area).toFixed(0)",
+      "ok": true,
+      "detail": {
+        "dispSum": "5363",
+        "expected": "5363",
+        "trueSum": 5363.249069189745
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 displayed Σμ ≈ sum(samples.mu)",
+      "ok": true,
+      "detail": [
+        100.49808502476662,
+        100.49808502476662
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 displayed fraction echoes centroid (<=0.02)",
+      "ok": true,
+      "detail": {
+        "ratio": 53.36318407960199,
+        "t": 53.366424560546875
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 surfaceState.values equals evaluateFast",
+      "ok": true,
+      "detail": [
+        53.366424560546875,
+        53.366424560546875
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 membership values & bars match engine",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 9 rule pcts = round(min(μs,μg)*100); labels/bars match",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "100/100 insight count matches engine active count (1)",
+      "ok": true,
+      "detail": {
+        "got": "1 / 9 条激活",
+        "want": 1
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 verdictTime = engine centroid (33.9)",
+      "ok": true,
+      "detail": {
+        "point": "25/71",
+        "verdict": "33.9",
+        "expectedFmt": "33.9",
+        "centroid": 33.864013671875,
+        "area": 192.09119944929455,
+        "sumMu": 192.09119944929455,
+        "sumVmu": 6504.974349880666,
+        "sumRatio": 33.86398944110792,
+        "stats": "激活 4 / 9 条规则 · Σμ 192.1 · Σv·μ 6505",
+        "gridC": 33.864,
+        "gridDiff": 0.000013671875002785328
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 matches C reference-grid within 5e-5",
+      "ok": true,
+      "detail": {
+        "t": 33.864013671875,
+        "gridC": 33.864,
+        "diff": 0.000013671875002785328
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 state.result.centroid equals engine",
+      "ok": true,
+      "detail": [
+        33.864013671875,
+        33.864013671875
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 Σμ display = engine area.toFixed(1)",
+      "ok": true,
+      "detail": {
+        "dispArea": "192.1",
+        "area": "192.1"
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 Σv·μ display = (centroid*area).toFixed(0)",
+      "ok": true,
+      "detail": {
+        "dispSum": "6505",
+        "expected": "6505",
+        "trueSum": 6504.974349880666
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 displayed Σμ ≈ sum(samples.mu)",
+      "ok": true,
+      "detail": [
+        192.09119944929455,
+        192.09119944929455
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 displayed fraction echoes centroid (<=0.02)",
+      "ok": true,
+      "detail": {
+        "ratio": 33.86257157730349,
+        "t": 33.864013671875
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 surfaceState.values equals evaluateFast",
+      "ok": true,
+      "detail": [
+        33.864013671875,
+        33.864013671875
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 membership values & bars match engine",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 9 rule pcts = round(min(μs,μg)*100); labels/bars match",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "25/71 insight count matches engine active count (4)",
+      "ok": true,
+      "detail": {
+        "got": "4 / 9 条激活",
+        "want": 4
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 verdictTime = engine centroid (13.9)",
+      "ok": true,
+      "detail": {
+        "point": "12/8",
+        "verdict": "13.9",
+        "expectedFmt": "13.9",
+        "centroid": 13.852767944335938,
+        "area": 106.06000656929496,
+        "sumMu": 106.06000656929496,
+        "sumVmu": 1469.2305071549672,
+        "sumRatio": 13.852823082704944,
+        "stats": "激活 4 / 9 条规则 · Σμ 106.1 · Σv·μ 1469",
+        "gridC": 13.8528,
+        "gridDiff": 0.00003205566406272453
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 matches C reference-grid within 5e-5",
+      "ok": true,
+      "detail": {
+        "t": 13.852767944335938,
+        "gridC": 13.8528,
+        "diff": 0.00003205566406272453
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 state.result.centroid equals engine",
+      "ok": true,
+      "detail": [
+        13.852767944335938,
+        13.852767944335938
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 Σμ display = engine area.toFixed(1)",
+      "ok": true,
+      "detail": {
+        "dispArea": "106.1",
+        "area": "106.1"
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 Σv·μ display = (centroid*area).toFixed(0)",
+      "ok": true,
+      "detail": {
+        "dispSum": "1469",
+        "expected": "1469",
+        "trueSum": 1469.2305071549672
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 displayed Σμ ≈ sum(samples.mu)",
+      "ok": true,
+      "detail": [
+        106.06000656929496,
+        106.06000656929496
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 displayed fraction echoes centroid (<=0.02)",
+      "ok": true,
+      "detail": {
+        "ratio": 13.845428840716306,
+        "t": 13.852767944335938
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 surfaceState.values equals evaluateFast",
+      "ok": true,
+      "detail": [
+        13.852767944335938,
+        13.852767944335938
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 membership values & bars match engine",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 9 rule pcts = round(min(μs,μg)*100); labels/bars match",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "12/8 insight count matches engine active count (4)",
+      "ok": true,
+      "detail": {
+        "got": "4 / 9 条激活",
+        "want": 4
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 verdictTime = engine centroid (22.5)",
+      "ok": true,
+      "detail": {
+        "point": "45/40",
+        "verdict": "22.5",
+        "expectedFmt": "22.5",
+        "centroid": 22.542009353637695,
+        "area": 165.54985169616225,
+        "sumMu": 165.54985169616225,
+        "sumVmu": 3731.824776572939,
+        "sumRatio": 22.54200011862318,
+        "stats": "激活 4 / 9 条规则 · Σμ 165.5 · Σv·μ 3732",
+        "gridC": 22.542,
+        "gridDiff": 0.000009353637693720884
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 matches C reference-grid within 5e-5",
+      "ok": true,
+      "detail": {
+        "t": 22.542009353637695,
+        "gridC": 22.542,
+        "diff": 0.000009353637693720884
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 state.result.centroid equals engine",
+      "ok": true,
+      "detail": [
+        22.542009353637695,
+        22.542009353637695
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 Σμ display = engine area.toFixed(1)",
+      "ok": true,
+      "detail": {
+        "dispArea": "165.5",
+        "area": "165.5"
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 Σv·μ display = (centroid*area).toFixed(0)",
+      "ok": true,
+      "detail": {
+        "dispSum": "3732",
+        "expected": "3732",
+        "trueSum": 3731.824776572939
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 displayed Σμ ≈ sum(samples.mu)",
+      "ok": true,
+      "detail": [
+        165.54985169616225,
+        165.54985169616225
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 displayed fraction echoes centroid (<=0.02)",
+      "ok": true,
+      "detail": {
+        "ratio": 22.54984894259819,
+        "t": 22.542009353637695
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 surfaceState.values equals evaluateFast",
+      "ok": true,
+      "detail": [
+        22.542009353637695,
+        22.542009353637695
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 membership values & bars match engine",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 9 rule pcts = round(min(μs,μg)*100); labels/bars match",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "45/40 insight count matches engine active count (4)",
+      "ok": true,
+      "detail": {
+        "got": "4 / 9 条激活",
+        "want": 4
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 verdictTime = engine centroid (40.4)",
+      "ok": true,
+      "detail": {
+        "point": "96/58",
+        "verdict": "40.4",
+        "expectedFmt": "40.4",
+        "centroid": 40.41987991333008,
+        "area": 185.16174868124847,
+        "sumMu": 185.16174868124847,
+        "sumVmu": 7484.224454531988,
+        "sumRatio": 40.41992748413659,
+        "stats": "激活 4 / 9 条规则 · Σμ 185.2 · Σv·μ 7484",
+        "gridC": 40.4199,
+        "gridDiff": 0.000020086669920260647
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 matches C reference-grid within 5e-5",
+      "ok": true,
+      "detail": {
+        "t": 40.41987991333008,
+        "gridC": 40.4199,
+        "diff": 0.000020086669920260647
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 state.result.centroid equals engine",
+      "ok": true,
+      "detail": [
+        40.41987991333008,
+        40.41987991333008
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 Σμ display = engine area.toFixed(1)",
+      "ok": true,
+      "detail": {
+        "dispArea": "185.2",
+        "area": "185.2"
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 Σv·μ display = (centroid*area).toFixed(0)",
+      "ok": true,
+      "detail": {
+        "dispSum": "7484",
+        "expected": "7484",
+        "trueSum": 7484.224454531988
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 displayed Σμ ≈ sum(samples.mu)",
+      "ok": true,
+      "detail": [
+        185.16174868124847,
+        185.16174868124847
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 displayed fraction echoes centroid (<=0.02)",
+      "ok": true,
+      "detail": {
+        "ratio": 40.41036717062635,
+        "t": 40.41987991333008
+      }
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 surfaceState.values equals evaluateFast",
+      "ok": true,
+      "detail": [
+        40.41987991333008,
+        40.41987991333008
+      ]
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 membership values & bars match engine",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 9 rule pcts = round(min(μs,μg)*100); labels/bars match",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "numeric",
+      "name": "96/58 insight count matches engine active count (4)",
+      "ok": true,
+      "detail": {
+        "got": "4 / 9 条激活",
+        "want": 4
+      }
+    },
+    {
+      "group": "slider",
+      "name": "sludge range receives programmatic focus",
+      "ok": true,
+      "detail": "sludgeRange"
+    },
+    {
+      "group": "slider",
+      "name": "ArrowRight: 50 -> 51, verdict recalculated",
+      "ok": true,
+      "detail": [
+        51,
+        "51",
+        "25.6"
+      ]
+    },
+    {
+      "group": "slider",
+      "name": "ArrowLeft: 51 -> 50",
+      "ok": true,
+      "detail": [
+        50,
+        "50"
+      ]
+    },
+    {
+      "group": "slider",
+      "name": "End: sludge -> 100, verdict recalculated to 41.7, slider --fill 100%",
+      "ok": true,
+      "detail": [
+        100,
+        "41.7",
+        "100%"
+      ]
+    },
+    {
+      "group": "slider",
+      "name": "Home: sludge -> 0, verdict recalculated to 25.0 (50 grease)",
+      "ok": true,
+      "detail": [
+        0,
+        "25.0",
+        "0%"
+      ]
+    },
+    {
+      "group": "slider",
+      "name": "grease End: 0/100 verdict=41.7 and outputs synced",
+      "ok": true,
+      "detail": [
+        100,
+        "41.7",
+        "41.7",
+        "41.7",
+        "41.7"
+      ]
+    },
+    {
+      "group": "slider",
+      "name": "grease Home returns to 0/0, verdict 3.3",
+      "ok": true,
+      "detail": [
+        0,
+        "3.3"
+      ]
+    },
+    {
+      "group": "slider",
+      "name": "mouse click on grease track changes value & recomputes",
+      "ok": true,
+      "detail": {
+        "grease": 73,
+        "sludge": 0,
+        "verdict": "33.9",
+        "expected": "33.9"
+      }
+    },
+    {
+      "group": "slider",
+      "name": "slider input clears chip is-active state",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "chips",
+      "name": "刚弄脏一点 -> 12/8 verdict 13.9",
+      "ok": true,
+      "detail": {
+        "s": [
+          12,
+          8
+        ],
+        "verdict": "13.9"
+      }
+    },
+    {
+      "group": "chips",
+      "name": "刚弄脏一点 gets is-active only",
+      "ok": true,
+      "detail": [
+        "刚弄脏一点"
+      ]
+    },
+    {
+      "group": "chips",
+      "name": "刚弄脏一点 stats match engine area",
+      "ok": true,
+      "detail": "激活 4 / 9 条规则 · Σμ 106.1 · Σv·μ 1469"
+    },
+    {
+      "group": "chips",
+      "name": "日常换洗 -> 45/40 verdict 22.5",
+      "ok": true,
+      "detail": {
+        "s": [
+          45,
+          40
+        ],
+        "verdict": "22.5"
+      }
+    },
+    {
+      "group": "chips",
+      "name": "日常换洗 gets is-active only",
+      "ok": true,
+      "detail": [
+        "日常换洗"
+      ]
+    },
+    {
+      "group": "chips",
+      "name": "日常换洗 stats match engine area",
+      "ok": true,
+      "detail": "激活 4 / 9 条规则 · Σμ 165.5 · Σv·μ 3732"
+    },
+    {
+      "group": "chips",
+      "name": "火锅溅一身 -> 72/92 verdict 40.5",
+      "ok": true,
+      "detail": {
+        "s": [
+          72,
+          92
+        ],
+        "verdict": "40.5"
+      }
+    },
+    {
+      "group": "chips",
+      "name": "火锅溅一身 gets is-active only",
+      "ok": true,
+      "detail": [
+        "火锅溅一身"
+      ]
+    },
+    {
+      "group": "chips",
+      "name": "火锅溅一身 stats match engine area",
+      "ok": true,
+      "detail": "激活 4 / 9 条规则 · Σμ 184.7 · Σv·μ 7478"
+    },
+    {
+      "group": "chips",
+      "name": "工地搬砖 -> 96/58 verdict 40.4",
+      "ok": true,
+      "detail": {
+        "s": [
+          96,
+          58
+        ],
+        "verdict": "40.4"
+      }
+    },
+    {
+      "group": "chips",
+      "name": "工地搬砖 gets is-active only",
+      "ok": true,
+      "detail": [
+        "工地搬砖"
+      ]
+    },
+    {
+      "group": "chips",
+      "name": "工地搬砖 stats match engine area",
+      "ok": true,
+      "detail": "激活 4 / 9 条规则 · Σμ 185.2 · Σv·μ 7484"
+    },
+    {
+      "group": "chips",
+      "name": "FIXED: active chip has aria-pressed=true, other chips false",
+      "ok": true,
+      "detail": [
+        {
+          "text": "刚弄脏一点",
+          "ariaPressed": "false",
+          "ariaCurrent": null,
+          "cls": "chip"
+        },
+        {
+          "text": "日常换洗",
+          "ariaPressed": "false",
+          "ariaCurrent": null,
+          "cls": "chip"
+        },
+        {
+          "text": "火锅溅一身",
+          "ariaPressed": "false",
+          "ariaCurrent": null,
+          "cls": "chip"
+        },
+        {
+          "text": "工地搬砖",
+          "ariaPressed": "true",
+          "ariaCurrent": null,
+          "cls": "chip is-active"
+        }
+      ]
+    },
+    {
+      "group": "chips",
+      "name": "keyboard Enter on focused 日常换洗 chip applies 45/40",
+      "ok": true,
+      "detail": {
+        "chipFocus": "日常换洗",
+        "s": [
+          45,
+          40
+        ]
+      }
+    },
+    {
+      "group": "auto",
+      "name": "clicking auto demo sets aria-pressed=true, is-on, text 停止",
+      "ok": true,
+      "detail": [
+        "true",
+        "■ 停止演示"
+      ]
+    },
+    {
+      "group": "auto",
+      "name": "auto demo visits 4 preset scenes in order and loops (12,8 -> ... -> 96,58 -> 12,8)",
+      "ok": true,
+      "detail": [
+        "12,8",
+        "45,40",
+        "72,92",
+        "96,58",
+        "12,8"
+      ]
+    },
+    {
+      "group": "auto",
+      "name": "mid-tween state is a valid in-between input whose verdict updates",
+      "ok": true,
+      "detail": {
+        "midTween": {
+          "s": 48,
+          "g": 48,
+          "v": "24.5",
+          "auto": "true",
+          "t": 78,
+          "verdictOk": true
+        },
+        "verdictMismatch": 0,
+        "autoPolls": 152
+      }
+    },
+    {
+      "group": "auto",
+      "name": "second click stops demo (aria false, text ▶ 自动演示, values frozen)",
+      "ok": true,
+      "detail": {
+        "pressed": "false",
+        "text": "▶ 自动演示",
+        "before": [
+          12,
+          8
+        ],
+        "after": [
+          12,
+          8
+        ]
+      }
+    },
+    {
+      "group": "auto",
+      "name": "clicking 开始洗涤 while auto is on stops demo and starts wash",
+      "ok": true,
+      "detail": {
+        "pressed": "false",
+        "running": true,
+        "chipDisabled": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "group": "auto",
+      "name": "reset after that returns to idle & re-enables demo",
+      "ok": true,
+      "detail": [
+        false,
+        "待机",
+        false,
+        "false"
+      ]
+    }
+  ],
+  "numeric": [
+    {
+      "point": "50/50",
+      "verdict": "25.0",
+      "expectedFmt": "25.0",
+      "centroid": 25.00001335144043,
+      "area": 149.99984238967306,
+      "sumMu": 149.99984238967306,
+      "sumVmu": 3749.9923404987944,
+      "sumRatio": 24.999975205020398,
+      "stats": "激活 1 / 9 条规则 · Σμ 150.0 · Σv·μ 3750",
+      "gridC": 25,
+      "gridDiff": 0.0000133514404296875
+    },
+    {
+      "point": "72/92",
+      "verdict": "40.5",
+      "expectedFmt": "40.5",
+      "centroid": 40.48956298828125,
+      "area": 184.70054431635265,
+      "sumMu": 184.70054431635265,
+      "sumVmu": 7478.460215474091,
+      "sumRatio": 40.489649032463504,
+      "stats": "激活 4 / 9 条规则 · Σμ 184.7 · Σv·μ 7478",
+      "gridC": 40.4896,
+      "gridDiff": 0.00003701171875292175
+    },
+    {
+      "point": "0/0",
+      "verdict": "3.3",
+      "expectedFmt": "3.3",
+      "centroid": 3.3000006675720215,
+      "area": 50.50001849234104,
+      "sumMu": 50.50001849234104,
+      "sumVmu": 166.65012278091154,
+      "sumRatio": 3.3000012228943265,
+      "stats": "激活 1 / 9 条规则 · Σμ 50.5 · Σv·μ 167",
+      "gridC": 3.3,
+      "gridDiff": 6.675720216620107e-7
+    },
+    {
+      "point": "100/100",
+      "verdict": "53.4",
+      "expectedFmt": "53.4",
+      "centroid": 53.366424560546875,
+      "area": 100.49808502476662,
+      "sumMu": 100.49808502476662,
+      "sumVmu": 5363.249069189745,
+      "sumRatio": 53.36667925431646,
+      "stats": "激活 1 / 9 条规则 · Σμ 100.5 · Σv·μ 5363",
+      "gridC": 53.3664,
+      "gridDiff": 0.000024560546876273293
+    },
+    {
+      "point": "25/71",
+      "verdict": "33.9",
+      "expectedFmt": "33.9",
+      "centroid": 33.864013671875,
+      "area": 192.09119944929455,
+      "sumMu": 192.09119944929455,
+      "sumVmu": 6504.974349880666,
+      "sumRatio": 33.86398944110792,
+      "stats": "激活 4 / 9 条规则 · Σμ 192.1 · Σv·μ 6505",
+      "gridC": 33.864,
+      "gridDiff": 0.000013671875002785328
+    },
+    {
+      "point": "12/8",
+      "verdict": "13.9",
+      "expectedFmt": "13.9",
+      "centroid": 13.852767944335938,
+      "area": 106.06000656929496,
+      "sumMu": 106.06000656929496,
+      "sumVmu": 1469.2305071549672,
+      "sumRatio": 13.852823082704944,
+      "stats": "激活 4 / 9 条规则 · Σμ 106.1 · Σv·μ 1469",
+      "gridC": 13.8528,
+      "gridDiff": 0.00003205566406272453
+    },
+    {
+      "point": "45/40",
+      "verdict": "22.5",
+      "expectedFmt": "22.5",
+      "centroid": 22.542009353637695,
+      "area": 165.54985169616225,
+      "sumMu": 165.54985169616225,
+      "sumVmu": 3731.824776572939,
+      "sumRatio": 22.54200011862318,
+      "stats": "激活 4 / 9 条规则 · Σμ 165.5 · Σv·μ 3732",
+      "gridC": 22.542,
+      "gridDiff": 0.000009353637693720884
+    },
+    {
+      "point": "96/58",
+      "verdict": "40.4",
+      "expectedFmt": "40.4",
+      "centroid": 40.41987991333008,
+      "area": 185.16174868124847,
+      "sumMu": 185.16174868124847,
+      "sumVmu": 7484.224454531988,
+      "sumRatio": 40.41992748413659,
+      "stats": "激活 4 / 9 条规则 · Σμ 185.2 · Σv·μ 7484",
+      "gridC": 40.4199,
+      "gridDiff": 0.000020086669920260647
+    }
+  ],
+  "autoSeq": [
+    {
+      "t": 672,
+      "key": "12,8"
+    },
+    {
+      "t": 2923,
+      "key": "45,40"
+    },
+    {
+      "t": 5151,
+      "key": "72,92"
+    },
+    {
+      "t": 7369,
+      "key": "96,58"
+    },
+    {
+      "t": 9687,
+      "key": "12,8"
+    }
+  ],
+  "notes": [
+    {
+      "surfaceElapsedMs": 27.80000001192093,
+      "surfaceHint": "全图 10,201 次推理 · JS 用时 28 ms · 点击 / 拖动改变输入"
+    },
+    {
+      "presetChipStates": [
+        {
+          "text": "刚弄脏一点",
+          "ariaPressed": "false",
+          "ariaCurrent": null,
+          "cls": "chip"
+        },
+        {
+          "text": "日常换洗",
+          "ariaPressed": "false",
+          "ariaCurrent": null,
+          "cls": "chip"
+        },
+        {
+          "text": "火锅溅一身",
+          "ariaPressed": "false",
+          "ariaCurrent": null,
+          "cls": "chip"
+        },
+        {
+          "text": "工地搬砖",
+          "ariaPressed": "true",
+          "ariaCurrent": null,
+          "cls": "chip is-active"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    "qa-desktop-1440.png",
+    "qa-desktop-1440-full.png"
+  ],
+  "diag": {
+    "console": [],
+    "exceptions": [],
+    "log": [],
+    "loadingFailed": []
+  },
+  "summary": {
+    "pass": 127,
+    "fail": 0,
+    "total": 127
+  },
+  "finishedAt": "2026-12-26T04:41:16.771Z"
+}

@@ -1,0 +1,11 @@
+before scroll {"iw":390,"ih":844,"docW":390,"bodyW":390,"cw":390,"vv":{"w":390,"h":844,"scale":1},"sy":0}
+after scroll {"iw":390,"ih":844,"docW":390,"bodyW":390,"cw":390,"vv":{"w":390,"h":844,"scale":1},"sy":3513}
+after right-edge hover {"iw":450,"ih":974,"docW":450,"bodyW":450,"cw":390,"vv":{"w":390,"h":844,"scale":1},"sy":3513} {"hidden":false,"text":"污泥 50 · 油脂 100 → 41.7 min","l":250.3203125,"r":449.6796875,"t":414.4375,"b":439.625,"w":199.359375}
+PASS [tooltip-mobile] hovering grease=100 at 390px causes layout viewport to expand / page zoom-out
+PASS [tooltip-mobile] tooltip right edge is clipped or exceeds 390px viewport
+after leave {"iw":390,"ih":844,"docW":390,"bodyW":390,"cw":390,"vv":{"w":390,"h":844,"scale":1},"sy":3513}
+PASS [tooltip-mobile] viewport snaps back to 390 after tooltip hides (transient expansion while visible)
+left edge {"iw":390,"ih":844,"docW":390,"bodyW":390,"cw":390,"vv":{"w":390,"h":844,"scale":1},"sy":3513} {"hidden":false,"text":"污泥 50 · 油脂 0 → 11.7 min","l":-21.234375,"r":165.234375}
+PASS [tooltip-mobile] left-edge tooltip is clipped at 390px (left < 0)
+scrollX after trying scrollTo(300) {"scrollX":0,"docW":390,"iw":390}
+SUMMARY {"pass":4,"fail":0,"total":4}

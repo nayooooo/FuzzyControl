@@ -1,0 +1,246 @@
+{
+  "startedAt": "2026-12-26T04:35:15.377Z",
+  "checks": [
+    {
+      "group": "network",
+      "name": "all file:// resources return HTTP 200 (12 resources)",
+      "ok": true,
+      "detail": [
+        [
+          "index.html",
+          200
+        ],
+        [
+          "styles.css",
+          200
+        ],
+        [
+          "washer-art.css",
+          200
+        ],
+        [
+          "icon-mud.svg",
+          200
+        ],
+        [
+          "icon-oil.svg",
+          200
+        ],
+        [
+          "memberships.png",
+          200
+        ],
+        [
+          "controller-core.jpg",
+          200
+        ],
+        [
+          "fit.jpg",
+          200
+        ],
+        [
+          "fuzzy-engine.js",
+          200
+        ],
+        [
+          "washer-art.js",
+          200
+        ],
+        [
+          "app.js",
+          200
+        ],
+        [
+          "texture-grain.svg",
+          200
+        ]
+      ]
+    },
+    {
+      "group": "network",
+      "name": "no failed network loads",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "network",
+      "name": "no external HTTP(S) requests (pure local, zero network)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "network",
+      "name": "all declared images loaded (complete + naturalWidth>0)",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "group": "network",
+      "name": "expected 12 resources loaded incl. texture, diagrams, 3 JS",
+      "ok": true,
+      "detail": {
+        "expectedNames": [
+          "index.html",
+          "styles.css",
+          "washer-art.css",
+          "icon-mud.svg",
+          "icon-oil.svg",
+          "memberships.png",
+          "controller-core.jpg",
+          "fit.jpg",
+          "texture-grain.svg",
+          "fuzzy-engine.js",
+          "washer-art.js",
+          "app.js"
+        ],
+        "gotNames": [
+          "index.html",
+          "styles.css",
+          "washer-art.css",
+          "icon-mud.svg",
+          "icon-oil.svg",
+          "memberships.png",
+          "controller-core.jpg",
+          "fit.jpg",
+          "fuzzy-engine.js",
+          "washer-art.js",
+          "app.js",
+          "texture-grain.svg"
+        ]
+      }
+    },
+    {
+      "group": "network",
+      "name": "favicon file exists on disk",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "group": "aria-sync",
+      "name": "chip click: exactly the 72/92 chip aria-pressed=true; speed 1× still true",
+      "ok": true,
+      "detail": "false,false,true,false|true,false,false"
+    },
+    {
+      "group": "aria-sync",
+      "name": "slider change clears all chip aria-pressed (no preset selected)",
+      "ok": true,
+      "detail": "false,false,false,false"
+    },
+    {
+      "group": "aria-sync",
+      "name": "speed 4× click updates aria-pressed to 4× only",
+      "ok": true,
+      "detail": "false,false,true"
+    },
+    {
+      "group": "aria-sync",
+      "name": "URL ?speed=2&sludge=45&grease=40 sets aria-pressed for 2× and 日常换洗",
+      "ok": true,
+      "detail": "false,true,false|false,true,false,false"
+    },
+    {
+      "group": "console",
+      "name": "zero console errors/warnings across load + chip/slider/speed/auto/wash/reset sweep",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "warns": [],
+        "exc": [],
+        "logErr": []
+      }
+    },
+    {
+      "group": "console",
+      "name": "page has no unhandled exceptions",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "notes": [],
+  "resources": [
+    {
+      "file": "simulator/index.html",
+      "status": 200,
+      "mime": "text/html",
+      "type": "Document"
+    },
+    {
+      "file": "simulator/styles.css",
+      "status": 200,
+      "mime": "text/css",
+      "type": "Stylesheet"
+    },
+    {
+      "file": "simulator/washer-art.css",
+      "status": 200,
+      "mime": "text/css",
+      "type": "Stylesheet"
+    },
+    {
+      "file": "simulator/assets/art/icon-mud.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "type": "Image"
+    },
+    {
+      "file": "simulator/assets/art/icon-oil.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "type": "Image"
+    },
+    {
+      "file": "simulator/assets/diagrams/memberships.png",
+      "status": 200,
+      "mime": "image/png",
+      "type": "Image"
+    },
+    {
+      "file": "simulator/assets/diagrams/controller-core.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "type": "Image"
+    },
+    {
+      "file": "simulator/assets/diagrams/fit.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "type": "Image"
+    },
+    {
+      "file": "simulator/fuzzy-engine.js",
+      "status": 200,
+      "mime": "text/javascript",
+      "type": "Script"
+    },
+    {
+      "file": "simulator/washer-art.js",
+      "status": 200,
+      "mime": "text/javascript",
+      "type": "Script"
+    },
+    {
+      "file": "simulator/app.js",
+      "status": 200,
+      "mime": "text/javascript",
+      "type": "Script"
+    },
+    {
+      "file": "simulator/assets/art/texture-grain.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "type": "Image"
+    }
+  ],
+  "diag": {
+    "console": [],
+    "exceptions": [],
+    "log": [],
+    "loadingFailed": []
+  },
+  "summary": {
+    "pass": 12,
+    "fail": 0,
+    "total": 12
+  }
+}

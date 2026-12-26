@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WasherArt · preview sheet</title>
+<link rel="stylesheet" href="washer-art.css">
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    if (q.get('bare') === '1') document.documentElement.classList.add('bare');
+    var w = parseFloat(q.get('w'));
+    if (isFinite(w) && w > 0) document.documentElement.style.setProperty('--art-w', Math.min(900, Math.max(280, w)) + 'px');
+  })();
+</script>
+<style>
+  :root {
+    --paper: #f7f2e7; --ink: #16313c; --coral: #ff6b4a; --teal: #0b7a80;
+    --sun: #f4c95d; --sky: #cfeaf1; --card: #fffdf6;
+    --art-w: 600px;
+    --font-num: "Bahnschrift", "DIN Alternate", "Segoe UI", sans-serif;
+    --font-mono: "Cascadia Code", Consolas, ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: #e6ddca;
+    background-image: radial-gradient(rgba(22, 49, 60, .16) 1px, transparent 1.2px);
+    background-size: 18px 18px;
+    color: var(--ink);
+    font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+    line-height: 1.5;
+  }
+  .sheet { max-width: 1020px; margin: 0 auto; padding: 26px 26px 44px; }
+
+  .sheet-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px 26px; flex-wrap: wrap; margin-bottom: 16px; }
+  .eyebrow { margin: 0 0 4px; font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); }
+  .sheet-head h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-style: italic; font-size: 42px; line-height: 1.05; letter-spacing: -.02em; }
+  .sheet-head h1 em { color: var(--coral); font-size: 22px; font-style: normal; font-family: var(--font-num); letter-spacing: .04em; vertical-align: .35em; margin-left: 6px; }
+  .lede { margin: 7px 0 0; font-size: 12px; color: #516870; }
+  .scene-nav { display: flex; flex-wrap: wrap; gap: 6px; }
+  .scene-nav a {
+    font-family: var(--font-num); font-size: 10px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+    color: var(--ink); background: var(--paper); text-decoration: none;
+    border: 1.5px solid var(--ink); border-radius: 999px; padding: 6px 11px;
+  }
+  .scene-nav a:hover { background: var(--sun); }
+  .scene-nav a.is-active { background: var(--ink); color: var(--paper); }
+
+  .stage-layout { display: grid; grid-template-columns: minmax(0, 600px) minmax(0, 1fr); gap: 26px; align-items: start; }
+  .art-frame {
+    border-radius: 26px; overflow: hidden; background: var(--paper);
+    box-shadow: 0 0 0 2px var(--ink), 10px 12px 0 rgba(22, 49, 60, .13);
+  }
+  #artMount { width: 100%; }
+  .art-hint { margin: 15px 2px 0; font-family: var(--font-mono); font-size: 10px; letter-spacing: .02em; color: #5c7078; }
+  .art-hint b { color: var(--ink); }
+
+  .controls { background: var(--card); border: 2px solid var(--ink); border-radius: 22px; padding: 15px 17px 14px; box-shadow: 6px 7px 0 rgba(22, 49, 60, .1); }
+  .ctl-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+  .ctl-head h2 { margin: 0; font-family: var(--font-num); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+  .mini-btn { font: 600 10.5px/1 "Segoe UI", "Microsoft YaHei", sans-serif; color: var(--ink); background: var(--sun); border: 1.5px solid var(--ink); border-radius: 999px; padding: 6px 9px; cursor: pointer; }
+  .mini-btn:hover { background: var(--coral); color: var(--paper); }
+  .ctl { display: block; margin: 10px 0 0; font-size: 11px; font-weight: 700; }
+  .ctl span { display: flex; justify-content: space-between; align-items: baseline; }
+  .ctl b { font-family: var(--font-num); font-size: 12px; color: var(--teal); font-variant-numeric: tabular-nums; }
+  .ctl input[type="range"] { width: 100%; margin: 4px 0 0; accent-color: var(--coral); }
+  .toggles { display: flex; gap: 16px; margin: 12px 0 2px; font-size: 11.5px; font-weight: 600; }
+  .toggles label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+  .toggles input { accent-color: var(--teal); width: 15px; height: 15px; }
+  .presets { display: flex; flex-wrap: wrap; gap: 5px; margin: 11px 0 10px; }
+  .presets button { font: 600 10px/1 "Segoe UI", "Microsoft YaHei", sans-serif; padding: 6px 8px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; }
+  .presets button:hover { background: var(--sky); }
+  .state-box { background: var(--ink); color: var(--paper); border-radius: 12px; padding: 9px 11px 8px; font-family: var(--font-mono); font-size: 10px; line-height: 1.55; }
+  .state-box pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 9.5px; line-height: 1.45; }
+  .perf { margin: 5px 0 0; color: #9fe0d8; font-size: 9.5px; }
+
+  .icons-row { margin-top: 26px; padding-top: 16px; border-top: 1.5px dashed rgba(22, 49, 60, .35); }
+  .icons-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 10px; }
+  .icons-head h2 { margin: 0; font-family: var(--font-num); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+  .icons-head p { margin: 0; font-size: 11px; color: #516870; }
+  .icons-grid { display: flex; flex-wrap: wrap; gap: 9px; }
+  .icon-card { display: flex; align-items: center; gap: 8px; margin: 0; padding: 5px 12px 5px 5px; background: var(--card); border: 1.5px solid var(--ink); border-radius: 14px; }
+  .icon-card img { display: block; width: 42px; height: 42px; }
+  .icon-card figcaption { display: flex; flex-direction: column; line-height: 1.25; }
+  .icon-card strong { font-size: 11px; }
+  .icon-card code { font-family: var(--font-mono); font-size: 9px; color: #5c7078; }
+
+  /* bare stage mode: only the artwork, centred, for screenshot QA */
+  html.bare body { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 22px; background: #e6ddca; }
+  html.bare .sheet { width: min(var(--art-w), 100%); max-width: none; margin: 0; padding: 0; }
+  html.bare .sheet-head, html.bare .controls, html.bare .icons-row, html.bare .art-hint { display: none; }
+  html.bare .stage-layout { display: block; }
+  html.bare .art-frame { width: 100%; }
+
+  @media (max-width: 820px) {
+    .stage-layout { grid-template-columns: minmax(0, 1fr); }
+    .sheet-head h1 { font-size: 34px; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header class="sheet-head">
+    <div>
+      <p class="eyebrow">FuzzyControl · simulator art module · preview</p>
+      <h1>WasherArt <em>preview sheet</em></h1>
+      <p class="lede">inline SVG · CSS keyframes · state-driven washes · no DOM rebuild on setState · prefers-reduced-motion safe</p>
+    </div>
+    <nav class="scene-nav" aria-label="Scene shortcuts">
+      <a href="?scene=idle" data-scene="idle">idle</a>
+      <a href="?scene=washing" data-scene="washing">washing</a>
+      <a href="?scene=heavy" data-scene="heavy">heavy</a>
+      <a href="?scene=rinse" data-scene="rinse">rinsing</a>
+      <a href="?scene=clean" data-scene="clean">clean</a>
+      <a href="?scene=finished" data-scene="finished">finished</a>
+    </nav>
+  </header>
+
+  <main class="stage-layout">
+    <section aria-label="WasherArt stage">
+      <div class="art-frame"><div id="artMount"></div></div>
+      <p class="art-hint"><b>viewBox 600 × 680</b> · aspect 15:17 · width 100% (500–600px in page) · height = width × 1.1333</p>
+    </section>
+
+    <aside class="controls" aria-label="Preview state controls">
+      <div class="ctl-head">
+        <h2>State</h2>
+        <button id="autoBtn" type="button" class="mini-btn">▶ auto demo</button>
+      </div>
+      <label class="ctl"><span>sludge <b id="sludgeVal">45</b></span>
+        <input id="sludge" type="range" min="0" max="100" step="1" value="45"></label>
+      <label class="ctl"><span>grease <b id="greaseVal">30</b></span>
+        <input id="grease" type="range" min="0" max="100" step="1" value="30"></label>
+      <label class="ctl"><span>time (min) <b id="timeVal">25.0 min</b></span>
+        <input id="time" type="range" min="0" max="60" step="0.1" value="25"></label>
+      <label class="ctl"><span>progress <b id="progressVal">0%</b></span>
+        <input id="progress" type="range" min="0" max="100" step="1" value="0"></label>
+      <div class="toggles">
+        <label><input id="running" type="checkbox"> running</label>
+        <label><input id="finished" type="checkbox"> finished</label>
+      </div>
+      <div class="presets" aria-label="State presets">
+        <button type="button" data-scene="idle">待机</button>
+        <button type="button" data-scene="washing">洗涤中</button>
+        <button type="button" data-scene="heavy">重污</button>
+        <button type="button" data-scene="rinse">漂洗</button>
+        <button type="button" data-scene="finished">完成</button>
+      </div>
+      <div class="state-box"><pre id="stateOut">—</pre><p class="perf" id="perfOut">setState bench —</p></div>
+    </aside>
+  </main>
+
+  <section class="icons-row" aria-label="Companion icon set">
+    <div class="icons-head"><h2>Companion icons</h2><p>64 × 64 SVG · <code>&lt;img&gt;</code>-ready · same palette, ink line &amp; paper warmth</p></div>
+    <div class="icons-grid">
+      <figure class="icon-card"><img src="assets/art/icon-mud.svg" width="42" height="42" alt="污泥图标"><figcaption><strong>污泥</strong><code>icon-mud.svg</code></figcaption></figure>
+      <figure class="icon-card"><img src="assets/art/icon-oil.svg" width="42" height="42" alt="油脂图标"><figcaption><strong>油脂</strong><code>icon-oil.svg</code></figcaption></figure>
+      <figure class="icon-card"><img src="assets/art/icon-bubble.svg" width="42" height="42" alt="泡泡图标"><figcaption><strong>泡泡</strong><code>icon-bubble.svg</code></figcaption></figure>
+      <figure class="icon-card"><img src="assets/art/icon-sparkle.svg" width="42" height="42" alt="洁净闪亮图标"><figcaption><strong>闪亮</strong><code>icon-sparkle.svg</code></figcaption></figure>
+      <figure class="icon-card"><img src="assets/art/icon-clock.svg" width="42" height="42" alt="预计时间图标"><figcaption><strong>时间</strong><code>icon-clock.svg</code></figcaption></figure>
+      <figure class="icon-card"><img src="assets/art/icon-shirt.svg" width="42" height="42" alt="衣物图标"><figcaption><strong>衣物</strong><code>icon-shirt.svg</code></figcaption></figure>
+    </div>
+  </section>
+</div>
+
+<script src="washer-art.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  var SCENES = {
+    idle:     { sludge: 45, grease: 30, time: 25.0, progress: 0,    running: false, finished: false },
+    washing:  { sludge: 70, grease: 55, time: 39.6, progress: 0.34, running: true,  finished: false },
+    heavy:    { sludge: 92, grease: 84, time: 54.2, progress: 0.06, running: true,  finished: false },
+    rinse:    { sludge: 38, grease: 30, time: 21.8, progress: 0.72, running: true,  finished: false },
+    clean:    { sludge: 12, grease: 8,  time: 9.4,  progress: 0.93, running: true,  finished: false },
+    finished: { sludge: 6,  grease: 4,  time: 25.0, progress: 1,    running: false, finished: true }
+  };
+  var KEYS = ['sludge', 'grease', 'time', 'progress', 'running', 'finished'];
+  var q = new URLSearchParams(location.search);
+  var sceneName = q.get('scene') || 'washing';
+  var base = SCENES[sceneName] || SCENES.washing;
+  var state = {};
+  KEYS.forEach(function (k) { state[k] = base[k]; });
+  ['sludge', 'grease', 'time', 'progress'].forEach(function (k) {
+    var raw = q.get(k);
+    if (raw !== null && raw !== '' && isFinite(parseFloat(raw))) state[k] = parseFloat(raw);
+  });
+  ['running', 'finished'].forEach(function (k) {
+    var raw = q.get(k);
+    if (raw !== null) state[k] = raw === '1' || raw === 'true';
+  });
+
+  function $(id) { return document.getElementById(id); }
+  function snap() { var o = {}; KEYS.forEach(function (k) { o[k] = state[k]; }); return o; }
+
+  var art = window.WasherArt.mount($('artMount'), state);
+  window.__artPreview = { art: art, scenes: SCENES, getState: snap };
+  window.artController = art;
+
+  var sceneLinks = [];
+  (function () {
+    var all = document.querySelectorAll('[data-scene]');
+    for (var i = 0; i < all.length; i++) sceneLinks.push(all[i]);
+  })();
+
+  function markScene() {
+    for (var i = 0; i < sceneLinks.length; i++) {
+      var el = sceneLinks[i];
+      if (el.tagName !== 'A') continue;
+      var s = SCENES[el.getAttribute('data-scene')];
+      var ok = s && KEYS.every(function (k) { return s[k] === state[k]; });
+      el.classList.toggle('is-active', !!ok);
+    }
+  }
+
+  function syncUI() {
+    $('sludge').value = state.sludge;
+    $('grease').value = state.grease;
+    $('time').value = state.time;
+    $('progress').value = Math.round(state.progress * 100);
+    $('sludgeVal').textContent = Math.round(state.sludge);
+    $('greaseVal').textContent = Math.round(state.grease);
+    $('timeVal').textContent = Number(state.time).toFixed(1) + ' min';
+    $('progressVal').textContent = Math.round(state.progress * 100) + '%';
+    $('running').checked = !!state.running;
+    $('finished').checked = !!state.finished;
+    $('stateOut').textContent = JSON.stringify(snap(), null, 1);
+    markScene();
+  }
+
+  function push(patch) {
+    if (patch) for (var k in patch) { if (Object.prototype.hasOwnProperty.call(patch, k)) state[k] = patch[k]; }
+    art.setState(patch || state);
+    syncUI();
+  }
+
+  $('sludge').addEventListener('input', function () { push({ sludge: +this.value }); });
+  $('grease').addEventListener('input', function () { push({ grease: +this.value }); });
+  $('time').addEventListener('input', function () { push({ time: +this.value }); });
+  $('progress').addEventListener('input', function () { push({ progress: +this.value / 100 }); });
+  $('running').addEventListener('change', function () { push({ running: this.checked }); });
+  $('finished').addEventListener('change', function () { push({ finished: this.checked }); });
+
+  function applyScene(name) {
+    var s = SCENES[name];
+    if (!s) return;
+    stopAuto();
+    KEYS.forEach(function (k) { state[k] = s[k]; });
+    art.setState(state);
+    syncUI();
+  }
+  sceneLinks.forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      if (el.tagName === 'A') e.preventDefault();
+      applyScene(el.getAttribute('data-scene'));
+    });
+  });
+
+  /* auto demo: drives setState on every animation frame, like the real page */
+  var autoRaf = 0, autoStart = 0, autoTotal = 9000;
+  function stopAuto() {
+    if (autoRaf) cancelAnimationFrame(autoRaf);
+    autoRaf = 0;
+    $('autoBtn').textContent = '▶ auto demo';
+  }
+  $('autoBtn').addEventListener('click', function () {
+    if (autoRaf) { stopAuto(); return; }
+    if (state.finished) { state.finished = false; state.progress = 0; state.running = true; }
+    state.running = true; state.finished = false; state.progress = 0;
+    autoStart = performance.now();
+    $('autoBtn').textContent = '■ stop demo';
+    function frame(now) {
+      var p = Math.min(1, (now - autoStart) / autoTotal);
+      state.progress = p;
+      state.running = p < 1;
+      state.finished = p >= 1;
+      art.setState({ progress: p, running: state.running, finished: state.finished });
+      syncUI();
+      if (p < 1) autoRaf = requestAnimationFrame(frame);
+      else { autoRaf = 0; $('autoBtn').textContent = '▶ auto demo'; }
+    }
+    autoRaf = requestAnimationFrame(frame);
+  });
+
+  /* sync setState cost probe (used by QA + shown in the panel) */
+  function bench(n) {
+    n = n || 3000;
+    var saved = snap();
+    var t0 = performance.now();
+    for (var i = 0; i < n; i++) {
+      art.setState({
+        sludge: (i * 7) % 101, grease: (i * 13) % 101,
+        progress: (i % 101) / 100, time: (i * 3) % 61,
+        running: i % 2 === 0, finished: i % 7 === 0
+      });
+    }
+    var t1 = performance.now();
+    art.setState(saved);
+    syncUI();
+    return { calls: n, totalMs: Math.round((t1 - t0) * 1000) / 1000, avgMs: Math.round((t1 - t0) / n * 10000) / 10000 };
+  }
+  window.__artPreview.bench = bench;
+  window.__artPreview.push = push;
+  window.__artPreview.applyScene = applyScene;
+
+  syncUI();
+  var b = bench(1500);
+  $('perfOut').textContent = 'setState × ' + b.calls + ' · avg ' + b.avgMs.toFixed(3) + ' ms/call · ' + b.totalMs + ' ms total';
+})();
+</script>
+</body>
+</html>

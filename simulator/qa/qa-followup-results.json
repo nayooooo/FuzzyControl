@@ -1,0 +1,1988 @@
+{
+  "startedAt": "2026-12-26T04:40:32.427Z",
+  "checks": [
+    {
+      "group": "tooltip-1024",
+      "name": "left-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "left-mid",
+        "s": 50,
+        "g": 0,
+        "hidden": false,
+        "l": 59.77,
+        "r": 246.23,
+        "t": 376.92,
+        "b": 402.11,
+        "iw": 1024,
+        "docW": 1009,
+        "text": "污泥 50 · 油脂 0 → 11.7 min"
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "left-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 1024,
+          "ih": 768,
+          "docW": 1009,
+          "bodyW": 1009,
+          "cw": 1009
+        },
+        "now": {
+          "n": "left-mid",
+          "s": 50,
+          "g": 0,
+          "hidden": false,
+          "l": 59.77,
+          "r": 246.23,
+          "t": 376.92,
+          "b": 402.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 50 · 油脂 0 → 11.7 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "left-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 50 · 油脂 0 → 11.7 min"
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "right-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "right-mid",
+        "s": 50,
+        "g": 100,
+        "hidden": false,
+        "l": 749.82,
+        "r": 949.18,
+        "t": 376.92,
+        "b": 402.11,
+        "iw": 1024,
+        "docW": 1009,
+        "text": "污泥 50 · 油脂 100 → 41.7 min"
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "right-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 1024,
+          "ih": 768,
+          "docW": 1009,
+          "bodyW": 1009,
+          "cw": 1009
+        },
+        "now": {
+          "n": "right-mid",
+          "s": 50,
+          "g": 100,
+          "hidden": false,
+          "l": 749.82,
+          "r": 949.18,
+          "t": 376.92,
+          "b": 402.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 50 · 油脂 100 → 41.7 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "right-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 50 · 油脂 100 → 41.7 min"
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "top-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "top-mid",
+        "s": 100,
+        "g": 50,
+        "hidden": false,
+        "l": 422.82,
+        "r": 622.18,
+        "t": 191.92,
+        "b": 217.11,
+        "iw": 1024,
+        "docW": 1009,
+        "text": "污泥 100 · 油脂 50 → 41.7 min"
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "top-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 1024,
+          "ih": 768,
+          "docW": 1009,
+          "bodyW": 1009,
+          "cw": 1009
+        },
+        "now": {
+          "n": "top-mid",
+          "s": 100,
+          "g": 50,
+          "hidden": false,
+          "l": 422.82,
+          "r": 622.18,
+          "t": 191.92,
+          "b": 217.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 100 · 油脂 50 → 41.7 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "top-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 100 · 油脂 50 → 41.7 min"
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "bottom-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "bottom-mid",
+        "s": 0,
+        "g": 50,
+        "hidden": false,
+        "l": 429.27,
+        "r": 615.73,
+        "t": 561.92,
+        "b": 587.11,
+        "iw": 1024,
+        "docW": 1009,
+        "text": "污泥 0 · 油脂 50 → 25.0 min"
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "bottom-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 1024,
+          "ih": 768,
+          "docW": 1009,
+          "bodyW": 1009,
+          "cw": 1009
+        },
+        "now": {
+          "n": "bottom-mid",
+          "s": 0,
+          "g": 50,
+          "hidden": false,
+          "l": 429.27,
+          "r": 615.73,
+          "t": 561.92,
+          "b": 587.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 0 · 油脂 50 → 25.0 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "bottom-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 0 · 油脂 50 → 25.0 min"
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "right-top: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "right-top",
+        "s": 100,
+        "g": 100,
+        "hidden": false,
+        "l": 743.1,
+        "r": 948.9,
+        "t": 191.92,
+        "b": 217.11,
+        "iw": 1024,
+        "docW": 1009,
+        "text": "污泥 100 · 油脂 100 → 53.4 min"
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "right-top: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 1024,
+          "ih": 768,
+          "docW": 1009,
+          "bodyW": 1009,
+          "cw": 1009
+        },
+        "now": {
+          "n": "right-top",
+          "s": 100,
+          "g": 100,
+          "hidden": false,
+          "l": 743.1,
+          "r": 948.9,
+          "t": 191.92,
+          "b": 217.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 100 · 油脂 100 → 53.4 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "right-top: text/value correct",
+      "ok": true,
+      "detail": "污泥 100 · 油脂 100 → 53.4 min"
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "left-bottom: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "left-bottom",
+        "s": 0,
+        "g": 0,
+        "hidden": false,
+        "l": 60.21,
+        "r": 233.79,
+        "t": 561.92,
+        "b": 587.11,
+        "iw": 1024,
+        "docW": 1009,
+        "text": "污泥 0 · 油脂 0 → 3.3 min"
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "left-bottom: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 1024,
+          "ih": 768,
+          "docW": 1009,
+          "bodyW": 1009,
+          "cw": 1009
+        },
+        "now": {
+          "n": "left-bottom",
+          "s": 0,
+          "g": 0,
+          "hidden": false,
+          "l": 60.21,
+          "r": 233.79,
+          "t": 561.92,
+          "b": 587.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 0 · 油脂 0 → 3.3 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "left-bottom: text/value correct",
+      "ok": true,
+      "detail": "污泥 0 · 油脂 0 → 3.3 min"
+    },
+    {
+      "group": "tooltip-1024",
+      "name": "after pointer leaves: tooltip hidden & width stays baseline",
+      "ok": true,
+      "detail": {
+        "hidden": true,
+        "iw": 1024,
+        "docW": 1009
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "left-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "left-mid",
+        "s": 50,
+        "g": 0,
+        "hidden": false,
+        "l": 59.77,
+        "r": 246.23,
+        "t": 505.14,
+        "b": 530.33,
+        "iw": 768,
+        "docW": 753,
+        "text": "污泥 50 · 油脂 0 → 11.7 min"
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "left-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 768,
+          "ih": 1024,
+          "docW": 753,
+          "bodyW": 753,
+          "cw": 753
+        },
+        "now": {
+          "n": "left-mid",
+          "s": 50,
+          "g": 0,
+          "hidden": false,
+          "l": 59.77,
+          "r": 246.23,
+          "t": 505.14,
+          "b": 530.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 50 · 油脂 0 → 11.7 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "left-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 50 · 油脂 0 → 11.7 min"
+    },
+    {
+      "group": "tooltip-768",
+      "name": "right-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "right-mid",
+        "s": 50,
+        "g": 100,
+        "hidden": false,
+        "l": 493.82,
+        "r": 693.18,
+        "t": 505.14,
+        "b": 530.33,
+        "iw": 768,
+        "docW": 753,
+        "text": "污泥 50 · 油脂 100 → 41.7 min"
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "right-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 768,
+          "ih": 1024,
+          "docW": 753,
+          "bodyW": 753,
+          "cw": 753
+        },
+        "now": {
+          "n": "right-mid",
+          "s": 50,
+          "g": 100,
+          "hidden": false,
+          "l": 493.82,
+          "r": 693.18,
+          "t": 505.14,
+          "b": 530.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 50 · 油脂 100 → 41.7 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "right-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 50 · 油脂 100 → 41.7 min"
+    },
+    {
+      "group": "tooltip-768",
+      "name": "top-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "top-mid",
+        "s": 100,
+        "g": 50,
+        "hidden": false,
+        "l": 294.82,
+        "r": 494.18,
+        "t": 320.14,
+        "b": 345.33,
+        "iw": 768,
+        "docW": 753,
+        "text": "污泥 100 · 油脂 50 → 41.7 min"
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "top-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 768,
+          "ih": 1024,
+          "docW": 753,
+          "bodyW": 753,
+          "cw": 753
+        },
+        "now": {
+          "n": "top-mid",
+          "s": 100,
+          "g": 50,
+          "hidden": false,
+          "l": 294.82,
+          "r": 494.18,
+          "t": 320.14,
+          "b": 345.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 100 · 油脂 50 → 41.7 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "top-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 100 · 油脂 50 → 41.7 min"
+    },
+    {
+      "group": "tooltip-768",
+      "name": "bottom-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "bottom-mid",
+        "s": 0,
+        "g": 50,
+        "hidden": false,
+        "l": 301.27,
+        "r": 487.73,
+        "t": 690.14,
+        "b": 715.33,
+        "iw": 768,
+        "docW": 753,
+        "text": "污泥 0 · 油脂 50 → 25.0 min"
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "bottom-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 768,
+          "ih": 1024,
+          "docW": 753,
+          "bodyW": 753,
+          "cw": 753
+        },
+        "now": {
+          "n": "bottom-mid",
+          "s": 0,
+          "g": 50,
+          "hidden": false,
+          "l": 301.27,
+          "r": 487.73,
+          "t": 690.14,
+          "b": 715.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 0 · 油脂 50 → 25.0 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "bottom-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 0 · 油脂 50 → 25.0 min"
+    },
+    {
+      "group": "tooltip-768",
+      "name": "right-top: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "right-top",
+        "s": 100,
+        "g": 100,
+        "hidden": false,
+        "l": 487.1,
+        "r": 692.9,
+        "t": 320.14,
+        "b": 345.33,
+        "iw": 768,
+        "docW": 753,
+        "text": "污泥 100 · 油脂 100 → 53.4 min"
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "right-top: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 768,
+          "ih": 1024,
+          "docW": 753,
+          "bodyW": 753,
+          "cw": 753
+        },
+        "now": {
+          "n": "right-top",
+          "s": 100,
+          "g": 100,
+          "hidden": false,
+          "l": 487.1,
+          "r": 692.9,
+          "t": 320.14,
+          "b": 345.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 100 · 油脂 100 → 53.4 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "right-top: text/value correct",
+      "ok": true,
+      "detail": "污泥 100 · 油脂 100 → 53.4 min"
+    },
+    {
+      "group": "tooltip-768",
+      "name": "left-bottom: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "left-bottom",
+        "s": 0,
+        "g": 0,
+        "hidden": false,
+        "l": 60.21,
+        "r": 233.79,
+        "t": 690.14,
+        "b": 715.33,
+        "iw": 768,
+        "docW": 753,
+        "text": "污泥 0 · 油脂 0 → 3.3 min"
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "left-bottom: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 768,
+          "ih": 1024,
+          "docW": 753,
+          "bodyW": 753,
+          "cw": 753
+        },
+        "now": {
+          "n": "left-bottom",
+          "s": 0,
+          "g": 0,
+          "hidden": false,
+          "l": 60.21,
+          "r": 233.79,
+          "t": 690.14,
+          "b": 715.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 0 · 油脂 0 → 3.3 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-768",
+      "name": "left-bottom: text/value correct",
+      "ok": true,
+      "detail": "污泥 0 · 油脂 0 → 3.3 min"
+    },
+    {
+      "group": "tooltip-768",
+      "name": "after pointer leaves: tooltip hidden & width stays baseline",
+      "ok": true,
+      "detail": {
+        "hidden": true,
+        "iw": 768,
+        "docW": 753
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "left-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "left-mid",
+        "s": 50,
+        "g": 0,
+        "hidden": false,
+        "l": 33.77,
+        "r": 220.23,
+        "t": 414.58,
+        "b": 439.77,
+        "iw": 390,
+        "docW": 390,
+        "text": "污泥 50 · 油脂 0 → 11.7 min"
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "left-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 390,
+          "ih": 844,
+          "docW": 390,
+          "bodyW": 390,
+          "cw": 390
+        },
+        "now": {
+          "n": "left-mid",
+          "s": 50,
+          "g": 0,
+          "hidden": false,
+          "l": 33.77,
+          "r": 220.23,
+          "t": 414.58,
+          "b": 439.77,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 50 · 油脂 0 → 11.7 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "left-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 50 · 油脂 0 → 11.7 min"
+    },
+    {
+      "group": "tooltip-390",
+      "name": "right-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "right-mid",
+        "s": 50,
+        "g": 100,
+        "hidden": false,
+        "l": 156.82,
+        "r": 356.18,
+        "t": 414.58,
+        "b": 439.77,
+        "iw": 390,
+        "docW": 390,
+        "text": "污泥 50 · 油脂 100 → 41.7 min"
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "right-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 390,
+          "ih": 844,
+          "docW": 390,
+          "bodyW": 390,
+          "cw": 390
+        },
+        "now": {
+          "n": "right-mid",
+          "s": 50,
+          "g": 100,
+          "hidden": false,
+          "l": 156.82,
+          "r": 356.18,
+          "t": 414.58,
+          "b": 439.77,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 50 · 油脂 100 → 41.7 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "right-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 50 · 油脂 100 → 41.7 min"
+    },
+    {
+      "group": "tooltip-390",
+      "name": "top-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "top-mid",
+        "s": 100,
+        "g": 50,
+        "hidden": false,
+        "l": 111.32,
+        "r": 310.68,
+        "t": 276.08,
+        "b": 301.27,
+        "iw": 390,
+        "docW": 390,
+        "text": "污泥 100 · 油脂 50 → 41.7 min"
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "top-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 390,
+          "ih": 844,
+          "docW": 390,
+          "bodyW": 390,
+          "cw": 390
+        },
+        "now": {
+          "n": "top-mid",
+          "s": 100,
+          "g": 50,
+          "hidden": false,
+          "l": 111.32,
+          "r": 310.68,
+          "t": 276.08,
+          "b": 301.27,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 100 · 油脂 50 → 41.7 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "top-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 100 · 油脂 50 → 41.7 min"
+    },
+    {
+      "group": "tooltip-390",
+      "name": "bottom-mid: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "bottom-mid",
+        "s": 0,
+        "g": 50,
+        "hidden": false,
+        "l": 117.77,
+        "r": 304.23,
+        "t": 553.08,
+        "b": 578.27,
+        "iw": 390,
+        "docW": 390,
+        "text": "污泥 0 · 油脂 50 → 25.0 min"
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "bottom-mid: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 390,
+          "ih": 844,
+          "docW": 390,
+          "bodyW": 390,
+          "cw": 390
+        },
+        "now": {
+          "n": "bottom-mid",
+          "s": 0,
+          "g": 50,
+          "hidden": false,
+          "l": 117.77,
+          "r": 304.23,
+          "t": 553.08,
+          "b": 578.27,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 0 · 油脂 50 → 25.0 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "bottom-mid: text/value correct",
+      "ok": true,
+      "detail": "污泥 0 · 油脂 50 → 25.0 min"
+    },
+    {
+      "group": "tooltip-390",
+      "name": "right-top: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "right-top",
+        "s": 100,
+        "g": 100,
+        "hidden": false,
+        "l": 150.1,
+        "r": 355.9,
+        "t": 276.08,
+        "b": 301.27,
+        "iw": 390,
+        "docW": 390,
+        "text": "污泥 100 · 油脂 100 → 53.4 min"
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "right-top: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 390,
+          "ih": 844,
+          "docW": 390,
+          "bodyW": 390,
+          "cw": 390
+        },
+        "now": {
+          "n": "right-top",
+          "s": 100,
+          "g": 100,
+          "hidden": false,
+          "l": 150.1,
+          "r": 355.9,
+          "t": 276.08,
+          "b": 301.27,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 100 · 油脂 100 → 53.4 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "right-top: text/value correct",
+      "ok": true,
+      "detail": "污泥 100 · 油脂 100 → 53.4 min"
+    },
+    {
+      "group": "tooltip-390",
+      "name": "left-bottom: visible, fully inside viewport (no clip)",
+      "ok": true,
+      "detail": {
+        "n": "left-bottom",
+        "s": 0,
+        "g": 0,
+        "hidden": false,
+        "l": 34.21,
+        "r": 207.79,
+        "t": 553.08,
+        "b": 578.27,
+        "iw": 390,
+        "docW": 390,
+        "text": "污泥 0 · 油脂 0 → 3.3 min"
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "left-bottom: layout viewport / scrollWidth unchanged while tip visible",
+      "ok": true,
+      "detail": {
+        "base": {
+          "iw": 390,
+          "ih": 844,
+          "docW": 390,
+          "bodyW": 390,
+          "cw": 390
+        },
+        "now": {
+          "n": "left-bottom",
+          "s": 0,
+          "g": 0,
+          "hidden": false,
+          "l": 34.21,
+          "r": 207.79,
+          "t": 553.08,
+          "b": 578.27,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 0 · 油脂 0 → 3.3 min"
+        }
+      }
+    },
+    {
+      "group": "tooltip-390",
+      "name": "left-bottom: text/value correct",
+      "ok": true,
+      "detail": "污泥 0 · 油脂 0 → 3.3 min"
+    },
+    {
+      "group": "tooltip-390",
+      "name": "after pointer leaves: tooltip hidden & width stays baseline",
+      "ok": true,
+      "detail": {
+        "hidden": true,
+        "iw": 390,
+        "docW": 390
+      }
+    },
+    {
+      "group": "390-target",
+      "name": "all 4 preset chips min-height >= 36 on mobile",
+      "ok": true,
+      "detail": [
+        {
+          "text": "刚弄脏一点",
+          "w": 88,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        },
+        {
+          "text": "日常换洗",
+          "w": 76,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        },
+        {
+          "text": "火锅溅一身",
+          "w": 88,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        },
+        {
+          "text": "工地搬砖",
+          "w": 76,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        },
+        {
+          "text": "▶ 自动演示",
+          "w": 91,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        }
+      ]
+    },
+    {
+      "group": "390-target",
+      "name": "all 3 speed buttons min-height >= 32 on mobile",
+      "ok": true,
+      "detail": [
+        {
+          "text": "1×",
+          "w": 39,
+          "h": 32,
+          "minH": "32px",
+          "display": "block"
+        },
+        {
+          "text": "2×",
+          "w": 40,
+          "h": 32,
+          "minH": "32px",
+          "display": "block"
+        },
+        {
+          "text": "4×",
+          "w": 40,
+          "h": 32,
+          "minH": "32px",
+          "display": "block"
+        }
+      ]
+    },
+    {
+      "group": "390-target",
+      "name": "mobile footer nav is visible (display:flex) with 4 named anchor links",
+      "ok": true,
+      "detail": {
+        "display": "flex",
+        "ariaLabel": "页脚导航",
+        "order": "5",
+        "width": 362
+      }
+    },
+    {
+      "group": "390-target",
+      "name": "390: no document-level horizontal overflow after new elements (docW<=390)",
+      "ok": true,
+      "detail": {
+        "docW": 390,
+        "bodyW": 390
+      }
+    },
+    {
+      "group": "390-target",
+      "name": "390: no viewport-horizontal element overflow / no clipped text",
+      "ok": true,
+      "detail": {
+        "off": [],
+        "clipped": []
+      }
+    },
+    {
+      "group": "390-target",
+      "name": "new footer nav link 控制面 jumps to #surface",
+      "ok": true,
+      "detail": {
+        "hash": "#surface",
+        "top": 92,
+        "scrollY": 3611
+      }
+    },
+    {
+      "group": "theory-1024",
+      "name": "theory grid is 3 columns at 1024",
+      "ok": true,
+      "detail": "303px 303px 303px"
+    },
+    {
+      "group": "theory-1024",
+      "name": "3 cards side by side: equal width, same top, each ~300px, last right within viewport",
+      "ok": true,
+      "detail": [
+        {
+          "l": 28,
+          "t": 4937,
+          "w": 303,
+          "h": 407,
+          "r": 331
+        },
+        {
+          "l": 353,
+          "t": 4937,
+          "w": 303,
+          "h": 407,
+          "r": 656
+        },
+        {
+          "l": 678,
+          "t": 4937,
+          "w": 303,
+          "h": 407,
+          "r": 981
+        }
+      ]
+    },
+    {
+      "group": "theory-1024",
+      "name": "1024 page has no horizontal overflow after theory change",
+      "ok": true,
+      "detail": 1009
+    },
+    {
+      "group": "theory-1024",
+      "name": "1024: no viewport-horizontal element overflow / no clipped text",
+      "ok": true,
+      "detail": {
+        "off": [],
+        "clipped": []
+      }
+    },
+    {
+      "group": "theory-768",
+      "name": "768 theory grid is single column (cards stacked, same left)",
+      "ok": true,
+      "detail": {
+        "cols": "697px",
+        "count": 1,
+        "cards": [
+          {
+            "l": 28,
+            "t": 4765,
+            "w": 697,
+            "h": 385
+          },
+          {
+            "l": 28,
+            "t": 5173,
+            "w": 697,
+            "h": 385
+          },
+          {
+            "l": 28,
+            "t": 5580,
+            "w": 697,
+            "h": 385
+          }
+        ],
+        "vw": 768,
+        "docW": 753
+      }
+    },
+    {
+      "group": "theory-768",
+      "name": "768 page has no horizontal overflow",
+      "ok": true,
+      "detail": 753
+    },
+    {
+      "group": "theory-768",
+      "name": "768: no viewport-horizontal element overflow / no clipped text",
+      "ok": true,
+      "detail": {
+        "off": [],
+        "clipped": []
+      }
+    },
+    {
+      "group": "copy-L1",
+      "name": "old left/right directional copy removed at 768",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "copy-L1",
+      "name": "new neutral wording present at 390",
+      "ok": true,
+      "detail": {
+        "okNew": true
+      }
+    }
+  ],
+  "measurements": {
+    "tooltip_1024": {
+      "base": {
+        "iw": 1024,
+        "ih": 768,
+        "docW": 1009,
+        "bodyW": 1009,
+        "cw": 1009
+      },
+      "rows": [
+        {
+          "n": "left-mid",
+          "s": 50,
+          "g": 0,
+          "hidden": false,
+          "l": 59.77,
+          "r": 246.23,
+          "t": 376.92,
+          "b": 402.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 50 · 油脂 0 → 11.7 min"
+        },
+        {
+          "n": "right-mid",
+          "s": 50,
+          "g": 100,
+          "hidden": false,
+          "l": 749.82,
+          "r": 949.18,
+          "t": 376.92,
+          "b": 402.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 50 · 油脂 100 → 41.7 min"
+        },
+        {
+          "n": "top-mid",
+          "s": 100,
+          "g": 50,
+          "hidden": false,
+          "l": 422.82,
+          "r": 622.18,
+          "t": 191.92,
+          "b": 217.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 100 · 油脂 50 → 41.7 min"
+        },
+        {
+          "n": "bottom-mid",
+          "s": 0,
+          "g": 50,
+          "hidden": false,
+          "l": 429.27,
+          "r": 615.73,
+          "t": 561.92,
+          "b": 587.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 0 · 油脂 50 → 25.0 min"
+        },
+        {
+          "n": "right-top",
+          "s": 100,
+          "g": 100,
+          "hidden": false,
+          "l": 743.1,
+          "r": 948.9,
+          "t": 191.92,
+          "b": 217.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 100 · 油脂 100 → 53.4 min"
+        },
+        {
+          "n": "left-bottom",
+          "s": 0,
+          "g": 0,
+          "hidden": false,
+          "l": 60.21,
+          "r": 233.79,
+          "t": 561.92,
+          "b": 587.11,
+          "iw": 1024,
+          "docW": 1009,
+          "text": "污泥 0 · 油脂 0 → 3.3 min"
+        }
+      ],
+      "after": {
+        "hidden": true,
+        "iw": 1024,
+        "docW": 1009
+      }
+    },
+    "tooltip_768": {
+      "base": {
+        "iw": 768,
+        "ih": 1024,
+        "docW": 753,
+        "bodyW": 753,
+        "cw": 753
+      },
+      "rows": [
+        {
+          "n": "left-mid",
+          "s": 50,
+          "g": 0,
+          "hidden": false,
+          "l": 59.77,
+          "r": 246.23,
+          "t": 505.14,
+          "b": 530.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 50 · 油脂 0 → 11.7 min"
+        },
+        {
+          "n": "right-mid",
+          "s": 50,
+          "g": 100,
+          "hidden": false,
+          "l": 493.82,
+          "r": 693.18,
+          "t": 505.14,
+          "b": 530.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 50 · 油脂 100 → 41.7 min"
+        },
+        {
+          "n": "top-mid",
+          "s": 100,
+          "g": 50,
+          "hidden": false,
+          "l": 294.82,
+          "r": 494.18,
+          "t": 320.14,
+          "b": 345.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 100 · 油脂 50 → 41.7 min"
+        },
+        {
+          "n": "bottom-mid",
+          "s": 0,
+          "g": 50,
+          "hidden": false,
+          "l": 301.27,
+          "r": 487.73,
+          "t": 690.14,
+          "b": 715.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 0 · 油脂 50 → 25.0 min"
+        },
+        {
+          "n": "right-top",
+          "s": 100,
+          "g": 100,
+          "hidden": false,
+          "l": 487.1,
+          "r": 692.9,
+          "t": 320.14,
+          "b": 345.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 100 · 油脂 100 → 53.4 min"
+        },
+        {
+          "n": "left-bottom",
+          "s": 0,
+          "g": 0,
+          "hidden": false,
+          "l": 60.21,
+          "r": 233.79,
+          "t": 690.14,
+          "b": 715.33,
+          "iw": 768,
+          "docW": 753,
+          "text": "污泥 0 · 油脂 0 → 3.3 min"
+        }
+      ],
+      "after": {
+        "hidden": true,
+        "iw": 768,
+        "docW": 753
+      }
+    },
+    "tooltip_390": {
+      "base": {
+        "iw": 390,
+        "ih": 844,
+        "docW": 390,
+        "bodyW": 390,
+        "cw": 390
+      },
+      "rows": [
+        {
+          "n": "left-mid",
+          "s": 50,
+          "g": 0,
+          "hidden": false,
+          "l": 33.77,
+          "r": 220.23,
+          "t": 414.58,
+          "b": 439.77,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 50 · 油脂 0 → 11.7 min"
+        },
+        {
+          "n": "right-mid",
+          "s": 50,
+          "g": 100,
+          "hidden": false,
+          "l": 156.82,
+          "r": 356.18,
+          "t": 414.58,
+          "b": 439.77,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 50 · 油脂 100 → 41.7 min"
+        },
+        {
+          "n": "top-mid",
+          "s": 100,
+          "g": 50,
+          "hidden": false,
+          "l": 111.32,
+          "r": 310.68,
+          "t": 276.08,
+          "b": 301.27,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 100 · 油脂 50 → 41.7 min"
+        },
+        {
+          "n": "bottom-mid",
+          "s": 0,
+          "g": 50,
+          "hidden": false,
+          "l": 117.77,
+          "r": 304.23,
+          "t": 553.08,
+          "b": 578.27,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 0 · 油脂 50 → 25.0 min"
+        },
+        {
+          "n": "right-top",
+          "s": 100,
+          "g": 100,
+          "hidden": false,
+          "l": 150.1,
+          "r": 355.9,
+          "t": 276.08,
+          "b": 301.27,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 100 · 油脂 100 → 53.4 min"
+        },
+        {
+          "n": "left-bottom",
+          "s": 0,
+          "g": 0,
+          "hidden": false,
+          "l": 34.21,
+          "r": 207.79,
+          "t": 553.08,
+          "b": 578.27,
+          "iw": 390,
+          "docW": 390,
+          "text": "污泥 0 · 油脂 0 → 3.3 min"
+        }
+      ],
+      "after": {
+        "hidden": true,
+        "iw": 390,
+        "docW": 390
+      }
+    },
+    "m390": {
+      "chips": [
+        {
+          "text": "刚弄脏一点",
+          "w": 88,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        },
+        {
+          "text": "日常换洗",
+          "w": 76,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        },
+        {
+          "text": "火锅溅一身",
+          "w": 88,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        },
+        {
+          "text": "工地搬砖",
+          "w": 76,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        },
+        {
+          "text": "▶ 自动演示",
+          "w": 91,
+          "h": 36,
+          "minH": "36px",
+          "display": "block"
+        }
+      ],
+      "speeds": [
+        {
+          "text": "1×",
+          "w": 39,
+          "h": 32,
+          "minH": "32px",
+          "display": "block"
+        },
+        {
+          "text": "2×",
+          "w": 40,
+          "h": 32,
+          "minH": "32px",
+          "display": "block"
+        },
+        {
+          "text": "4×",
+          "w": 40,
+          "h": 32,
+          "minH": "32px",
+          "display": "block"
+        }
+      ],
+      "footerLinks": [
+        {
+          "text": "模拟器",
+          "w": 36,
+          "h": 19,
+          "minH": "auto",
+          "display": "block"
+        },
+        {
+          "text": "推理过程",
+          "w": 48,
+          "h": 19,
+          "minH": "auto",
+          "display": "block"
+        },
+        {
+          "text": "控制面",
+          "w": 36,
+          "h": 19,
+          "minH": "auto",
+          "display": "block"
+        },
+        {
+          "text": "原理",
+          "w": 24,
+          "h": 19,
+          "minH": "auto",
+          "display": "block"
+        }
+      ],
+      "footerNav": {
+        "display": "flex",
+        "ariaLabel": "页脚导航",
+        "order": "5",
+        "width": 362
+      }
+    },
+    "scan390": {
+      "vw": 390,
+      "docW": 390,
+      "bodyW": 390,
+      "docH": 6682,
+      "offenders": [],
+      "clipped": [],
+      "targets": [
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "brand",
+          "text": "FuzzyWash 首页",
+          "w": 145,
+          "h": 38
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "source-link",
+          "text": "FuzzyControl ↗",
+          "w": 141,
+          "h": 34
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "is-on",
+          "text": "1×",
+          "w": 39,
+          "h": 32
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "",
+          "text": "2×",
+          "w": 40,
+          "h": 32
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "",
+          "text": "4×",
+          "w": 40,
+          "h": 32
+        },
+        {
+          "tag": "BUTTON",
+          "id": "resetBtn",
+          "cls": "btn",
+          "text": "重置",
+          "w": 60,
+          "h": 32
+        },
+        {
+          "tag": "INPUT",
+          "id": "sludgeRange",
+          "cls": "range",
+          "text": "污泥 sludge，0 到 100",
+          "w": 326,
+          "h": 34
+        },
+        {
+          "tag": "INPUT",
+          "id": "greaseRange",
+          "cls": "range",
+          "text": "油脂 grease，0 到 100",
+          "w": 326,
+          "h": 34
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "chip",
+          "text": "刚弄脏一点",
+          "w": 88,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "chip",
+          "text": "日常换洗",
+          "w": 76,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "chip",
+          "text": "火锅溅一身",
+          "w": 88,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "chip",
+          "text": "工地搬砖",
+          "w": 76,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "id": "demoBtn",
+          "cls": "chip",
+          "text": "▶ 自动演示",
+          "w": 91,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "id": "startBtn",
+          "cls": "btn",
+          "text": "开始洗涤 →",
+          "w": 326,
+          "h": 52
+        },
+        {
+          "tag": "SUMMARY",
+          "id": "",
+          "cls": "",
+          "text": "规则库 / RULES 那 9 条 IF-THE",
+          "w": 358,
+          "h": 80
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "nayooooo/FuzzyControl",
+          "w": 127,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "about-link",
+          "text": "去 GitHub 看看 ↗",
+          "w": 98,
+          "h": 23
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "模拟器",
+          "w": 36,
+          "h": 19
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "推理过程",
+          "w": 48,
+          "h": 19
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "控制面",
+          "w": 36,
+          "h": 19
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "原理",
+          "w": 24,
+          "h": 19
+        }
+      ]
+    },
+    "theory1024": {
+      "cols": "303px 303px 303px",
+      "count": 3,
+      "cards": [
+        {
+          "l": 28,
+          "t": 4937,
+          "w": 303,
+          "h": 407,
+          "r": 331
+        },
+        {
+          "l": 353,
+          "t": 4937,
+          "w": 303,
+          "h": 407,
+          "r": 656
+        },
+        {
+          "l": 678,
+          "t": 4937,
+          "w": 303,
+          "h": 407,
+          "r": 981
+        }
+      ],
+      "vw": 1024,
+      "docW": 1009,
+      "gridW": 953
+    },
+    "scan1024": {
+      "vw": 1024,
+      "docW": 1009,
+      "bodyW": 1009,
+      "docH": 5670,
+      "offenders": [],
+      "clipped": [],
+      "targets": [
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "brand",
+          "text": "FuzzyWash 首页",
+          "w": 145,
+          "h": 38
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "模拟器",
+          "w": 67,
+          "h": 38
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "推理过程",
+          "w": 80,
+          "h": 38
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "控制面",
+          "w": 67,
+          "h": 38
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "原理",
+          "w": 53,
+          "h": 38
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "source-link",
+          "text": "FuzzyControl ↗",
+          "w": 141,
+          "h": 34
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "is-on",
+          "text": "1×",
+          "w": 35,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "",
+          "text": "2×",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "",
+          "text": "4×",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "id": "resetBtn",
+          "cls": "btn",
+          "text": "重置",
+          "w": 60,
+          "h": 32
+        },
+        {
+          "tag": "INPUT",
+          "id": "sludgeRange",
+          "cls": "range",
+          "text": "污泥 sludge，0 到 100",
+          "w": 893,
+          "h": 34
+        },
+        {
+          "tag": "INPUT",
+          "id": "greaseRange",
+          "cls": "range",
+          "text": "油脂 grease，0 到 100",
+          "w": 893,
+          "h": 34
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "chip",
+          "text": "刚弄脏一点",
+          "w": 84,
+          "h": 29
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "chip",
+          "text": "日常换洗",
+          "w": 72,
+          "h": 29
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "chip",
+          "text": "火锅溅一身",
+          "w": 84,
+          "h": 29
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "chip",
+          "text": "工地搬砖",
+          "w": 72,
+          "h": 29
+        },
+        {
+          "tag": "BUTTON",
+          "id": "demoBtn",
+          "cls": "chip",
+          "text": "▶ 自动演示",
+          "w": 87,
+          "h": 29
+        },
+        {
+          "tag": "BUTTON",
+          "id": "startBtn",
+          "cls": "btn",
+          "text": "开始洗涤 →",
+          "w": 140,
+          "h": 52
+        },
+        {
+          "tag": "SUMMARY",
+          "id": "",
+          "cls": "",
+          "text": "规则库 / RULES 那 9 条 IF-THE",
+          "w": 949,
+          "h": 56
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "",
+          "text": "nayooooo/FuzzyControl",
+          "w": 127,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "cls": "about-link",
+          "text": "去 GitHub 看看 ↗",
+          "w": 98,
+          "h": 23
+        }
+      ]
+    },
+    "theory768": {
+      "cols": "697px",
+      "count": 1,
+      "cards": [
+        {
+          "l": 28,
+          "t": 4765,
+          "w": 697,
+          "h": 385
+        },
+        {
+          "l": 28,
+          "t": 5173,
+          "w": 697,
+          "h": 385
+        },
+        {
+          "l": 28,
+          "t": 5580,
+          "w": 697,
+          "h": 385
+        }
+      ],
+      "vw": 768,
+      "docW": 753
+    }
+  },
+  "shots": [
+    "qa-followup-tooltip-1024-left.png",
+    "qa-followup-tooltip-1024-right.png",
+    "qa-followup-tooltip-768-left.png",
+    "qa-followup-tooltip-768-right.png",
+    "qa-followup-tooltip-390-left.png",
+    "qa-followup-tooltip-390-right.png",
+    "qa-followup-mobile-390-footer.png",
+    "qa-followup-theory-1024.png"
+  ],
+  "notes": [],
+  "diag": {
+    "console": [],
+    "exceptions": [],
+    "log": [],
+    "loadingFailed": []
+  },
+  "summary": {
+    "pass": 72,
+    "fail": 0,
+    "total": 72
+  },
+  "finishedAt": "2026-12-26T04:40:47.058Z"
+}

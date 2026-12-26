@@ -1,0 +1,23 @@
+PASS [surface] canvas geometry sane (texture 1440)
+PASS [surface] tooltip hidden initially
+PASS [surface] hover shows tooltip at point 20/80 with matching value
+PASS [surface] tooltip is anchored above cursor point
+PASS [surface] interior tooltip fully inside viewport at 1440
+PASS [surface] moving into canvas padding (outside plot) hides tooltip
+PASS [surface] leaving canvas hides tooltip
+PASS [surface] click at plot (30/70) sets both inputs
+PASS [surface] click updates sliders / outputs / verdict
+PASS [surface] click clears preset chip active state; status stays idle
+PASS [surface] tooltip after click displays new rounded point and value
+PASS [surface] dragging changes inputs continuously to target (70/20)
+PASS [surface] during drag each intermediate state & tooltip agree
+PASS [surface] drag end verdict = engine
+PASS [surface] after pointerup, hovering does not drag inputs (values stay)
+PASS [surface] hover tooltip follows freely after drag (hover point 50/50, state unchanged)
+PASS [surface] tooltip hides again after drag hover leaves
+PASS [surface] clicking outside plot area (left padding) is ignored
+PASS [surface] surface grid sample (180 pts) equals evaluateFast
+PASS [surface] surface min/max = 3.3000 at (0,0), 53.3664 at (100,100)
+PASS [surface] top-left plot corner maps to sludge=100 grease=0
+SUMMARY {"pass":21,"fail":0,"total":21}
+DIAG 0 0 0 0

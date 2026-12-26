@@ -1,0 +1,269 @@
+/* ==========================================================================
+   WasherArt — 洗衣机主视觉模块（配套 washer-art.js）
+   Scoped under .wa-root. 配色：paper #f7f2e7 / ink #16313c / coral #ff6b4a /
+   teal #0b7a80 / sun #f4c95d / sky #cfeaf1
+   ========================================================================== */
+
+.wa-root {
+  --wa-paper: #f7f2e7;
+  --wa-ink: #16313c;
+  --wa-coral: #ff6b4a;
+  --wa-teal: #0b7a80;
+  --wa-sun: #f4c95d;
+  --wa-sky: #cfeaf1;
+
+  /* set by the controller: 0..1 numbers */
+  --sludge: .45;
+  --grease: .30;
+  --progress: 0;
+  /* effective (remaining) dirt: fades to 0 as progress reaches 1 */
+  --sludge-o: calc(var(--sludge) * (1 - var(--progress)));
+  --grease-o: calc(var(--grease) * (1 - var(--progress)));
+
+  position: relative;
+  width: 100%;
+  aspect-ratio: 600 / 680;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--wa-paper);
+  color: var(--wa-ink);
+  line-height: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.wa-root *,
+.wa-root *::before,
+.wa-root *::after { box-sizing: border-box; }
+
+/* a whisper of paper grain over the whole illustration */
+.wa-root::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  border-radius: inherit;
+  background-image: url("assets/art/texture-grain.svg");
+  background-size: 180px 180px;
+  mix-blend-mode: multiply;
+  opacity: .12;
+}
+
+.wa-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.wa-svg text {
+  font-family: "Bahnschrift", "DIN Alternate", "Aptos Display", "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+/* ── editorial type ─────────────────────────────────────────────────── */
+.wa-badge-text {
+  font-size: 8.3px;
+  font-weight: 700;
+  letter-spacing: 1.55px;
+  fill: var(--wa-paper);
+}
+.wa-headline {
+  font-family: Georgia, "Times New Roman", "Songti SC", "SimSun", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 33px;
+  letter-spacing: -.7px;
+  fill: var(--wa-ink);
+}
+.wa-side-label {
+  font-size: 7.8px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  fill: var(--wa-ink);
+  opacity: .72;
+}
+.wa-tagline {
+  font-size: 10.2px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+  fill: var(--wa-paper);
+}
+.wa-brand-text {
+  font-size: 7.4px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+  fill: var(--wa-paper);
+}
+.wa-panel-cap {
+  font-size: 6.2px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  fill: var(--wa-sky);
+  opacity: .55;
+}
+
+/* ── LED panel ──────────────────────────────────────────────────────── */
+.wa-led-label {
+  font-size: 7.4px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  fill: var(--wa-sky);
+  opacity: .62;
+}
+.wa-led-label--done { opacity: 0; fill: var(--wa-sun); }
+.wa-root.is-finished .wa-led-label--time { opacity: 0; }
+.wa-root.is-finished .wa-led-label--done { opacity: 1; }
+.wa-led-approx {
+  font-size: 17px;
+  font-weight: 400;
+  fill: var(--wa-sun);
+  opacity: .55;
+}
+.wa-led-digits {
+  font-family: "Bahnschrift", "DIN Alternate", "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -.4px;
+  fill: var(--wa-sun);
+  font-variant-numeric: tabular-nums;
+}
+.wa-led-unit {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .3px;
+  fill: var(--wa-sky);
+  opacity: .85;
+}
+.wa-root.is-running .wa-led-dot { animation: wa-blink 1.15s ease-in-out infinite; }
+.wa-root.is-finished .wa-led-dot { fill: #8fe3d0; animation: none; }
+@keyframes wa-blink { 0%, 100% { opacity: 1; } 50% { opacity: .22; } }
+
+/* play / pause glyph swap */
+.wa-icon-pause { opacity: 0; }
+.wa-root.is-running .wa-icon-play { opacity: 0; }
+.wa-root.is-running .wa-icon-pause { opacity: 1; }
+
+/* ── state-driven washes ────────────────────────────────────────────── */
+.wa-water-lift { transform: translateY(calc((1 - var(--progress)) * 16px)); }
+
+.wa-mud { opacity: calc(var(--sludge-o) * .96); }
+.wa-oil { opacity: calc(var(--grease-o) * .96); }
+.wa-water-mud { opacity: calc(var(--sludge-o) * .52); }
+.wa-water-mud--soft { opacity: calc(var(--sludge-o) * .30); }
+.wa-water-oil { opacity: calc(var(--grease-o) * .36); }
+.wa-flecks { opacity: calc(var(--sludge-o) * .85); }
+.wa-foam { opacity: calc(.45 + var(--progress) * .55); }
+.wa-clean-glint { opacity: calc(var(--progress) * .85); }
+
+.wa-progress-ring {
+  stroke-dasharray: 100;
+  stroke-dashoffset: calc(100 - var(--progress) * 100);
+  opacity: calc(var(--progress) * 40);
+}
+
+/* finished: everything is rinsed clean + warm aura, sparkle, seal */
+.wa-finish-aura { opacity: 0; transition: opacity .55s ease; }
+.wa-root.is-finished .wa-finish-aura { opacity: 1; }
+.wa-finish { opacity: 0; transition: opacity .35s ease; pointer-events: none; }
+.wa-root.is-finished .wa-finish { opacity: 1; }
+.wa-finish-water { opacity: 0; transition: opacity .4s ease; }
+.wa-root.is-finished .wa-finish-water { opacity: .14; }
+.wa-root.is-finished .wa-mud,
+.wa-root.is-finished .wa-oil,
+.wa-root.is-finished .wa-water-mud,
+.wa-root.is-finished .wa-water-oil,
+.wa-root.is-finished .wa-flecks { opacity: 0; }
+.wa-root.is-finished .wa-clean-glint { opacity: .95; }
+
+.wa-seal-small { font-size: 8.6px; font-weight: 700; letter-spacing: 2.4px; fill: var(--wa-ink); }
+.wa-seal-big { font-size: 15px; font-weight: 800; letter-spacing: .2px; fill: var(--wa-ink); }
+.wa-seal { transform-box: fill-box; transform-origin: 50% 50%; }
+.wa-root.is-finished .wa-seal { animation: wa-seal-pop .62s cubic-bezier(.2, 1.35, .4, 1) both; }
+@keyframes wa-seal-pop {
+  from { transform: scale(.55) rotate(-14deg); opacity: 0; }
+  to   { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.wa-twinkle { transform-box: fill-box; transform-origin: 50% 50%; }
+.wa-root.is-finished .wa-twinkle {
+  animation: wa-twinkle var(--dur, 2s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+@keyframes wa-twinkle {
+  0%, 100% { transform: scale(.72) rotate(-8deg); opacity: .5; }
+  50%      { transform: scale(1.12) rotate(8deg); opacity: 1; }
+}
+
+/* ── ambient / running motion ───────────────────────────────────────── */
+.wa-machine {
+  transform-origin: 300px 650px;
+  animation: wa-breathe 5.8s ease-in-out infinite;
+}
+.wa-root.is-running .wa-machine { animation: wa-shake .86s ease-in-out infinite; }
+@keyframes wa-breathe {
+  0%, 100% { transform: translateY(0px); }
+  50%      { transform: translateY(-2.4px); }
+}
+@keyframes wa-shake {
+  0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+  20%      { transform: translate(1px, -.8px) rotate(.16deg); }
+  40%      { transform: translate(-.9px, .5px) rotate(-.14deg); }
+  60%      { transform: translate(.6px, .9px) rotate(.1deg); }
+  80%      { transform: translate(-1px, -.5px) rotate(-.1deg); }
+}
+
+.wa-clothes-spin {
+  transform-origin: 300px 438px;
+  animation: wa-spin 19s linear infinite;
+  animation-play-state: paused;
+}
+.wa-root.is-running .wa-clothes-spin { animation-play-state: running; }
+@keyframes wa-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+.wa-wave-track {
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-play-state: paused;
+}
+.wa-wave-track--back { animation-name: wa-drift-back; animation-duration: 11s; }
+.wa-wave-track--front { animation-name: wa-drift-front; animation-duration: 7.6s; animation-direction: reverse; }
+.wa-root.is-running .wa-wave-track { animation-play-state: running; }
+@keyframes wa-drift-back { to { transform: translateX(-100px); } }
+@keyframes wa-drift-front { to { transform: translateX(-125px); } }
+
+.wa-foam {
+  animation: wa-bob 3.4s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+.wa-root.is-running .wa-foam { animation-play-state: running; }
+@keyframes wa-bob { from { transform: translateY(0px); } to { transform: translateY(-3.6px); } }
+
+.wa-bubble {
+  animation-name: wa-rise;
+  animation-duration: var(--dur, 6.2s);
+  animation-delay: var(--delay, 0s);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-play-state: paused;
+}
+.wa-root.is-running .wa-bubble { animation-play-state: running; }
+@keyframes wa-rise {
+  0%   { transform: translate(0px, 0px) scale(.55); opacity: 0; }
+  12%  { opacity: .95; }
+  70%  { opacity: .9; }
+  100% { transform: translate(var(--drift, 6px), calc(var(--rise, 80px) * -1)) scale(1.08); opacity: 0; }
+}
+
+/* ── reduced motion: static, fully legible state ────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .wa-root,
+  .wa-root *,
+  .wa-root *::before,
+  .wa-root *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

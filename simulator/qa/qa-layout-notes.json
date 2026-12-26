@@ -1,0 +1,109 @@
+{
+  "notes": {
+    "m1440": {
+      "insight": {
+        "top": 1265,
+        "bottom": 1343,
+        "h": 78,
+        "w": 529,
+        "left": 781
+      },
+      "cta": {
+        "top": 1552,
+        "bottom": 1622,
+        "h": 70,
+        "w": 529,
+        "left": 781
+      },
+      "gapAfterInsight": 209,
+      "stage": {
+        "top": 747,
+        "bottom": 1646,
+        "h": 898,
+        "w": 625,
+        "left": 100
+      },
+      "control": {
+        "top": 747,
+        "bottom": 1646,
+        "h": 898,
+        "w": 589,
+        "left": 751
+      },
+      "rows": 4,
+      "rowHeights": [
+        35,
+        72,
+        72,
+        72
+      ],
+      "cellW": 166
+    },
+    "m1024": {
+      "theory": [
+        {
+          "l": 28,
+          "t": 4892,
+          "w": 466,
+          "h": 385
+        },
+        {
+          "l": 516,
+          "t": 4892,
+          "w": 466,
+          "h": 385
+        },
+        {
+          "l": 28,
+          "t": 5299,
+          "w": 466,
+          "h": 385
+        }
+      ],
+      "theoryGridH": 793
+    },
+    "m768": {
+      "theory": [
+        {
+          "l": 28,
+          "t": 4700,
+          "w": 338,
+          "h": 407
+        },
+        {
+          "l": 388,
+          "t": 4700,
+          "w": 338,
+          "h": 407
+        },
+        {
+          "l": 28,
+          "t": 5130,
+          "w": 338,
+          "h": 407
+        }
+      ],
+      "theoryGridH": 836,
+      "h2Text": "拧旋钮，马上看答案",
+      "h2Rect": {
+        "w": 189,
+        "h": 69,
+        "fs": "30px"
+      },
+      "sectionHeadH": 97
+    },
+    "m390": {
+      "nav": "none",
+      "navLinks": 4,
+      "theoryGridCols": "362px",
+      "tiny": 10
+    }
+  },
+  "shots": [
+    "qa-rule-matrix-1440.png",
+    "qa-rule-matrix-only-1440.png",
+    "qa-surface-panel-768.png",
+    "qa-reason-390.png",
+    "qa-rule-matrix-390.png"
+  ]
+}

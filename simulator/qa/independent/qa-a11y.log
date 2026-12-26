@@ -1,0 +1,37 @@
+PASS [a11y-structure] lang=zh-CN, title, viewport meta present
+PASS [a11y-structure] exactly one h1; heading levels never skip
+PASS [a11y-structure] no duplicate ids
+PASS [a11y-structure] all aria-labelledby/describedby/controls/for references resolve
+PASS [a11y-structure] all <img> have alt; 3 diagram images have descriptive alt; icons decorative alt=""
+PASS [a11y-structure] both sliders have aria-label; min/max/step correct; no <label for> used
+PASS [a11y-structure] all buttons have non-empty accessible text/name
+PASS [a11y-structure] all links have accessible names and # targets exist
+PASS [a11y-structure] external links use target=_blank + rel=noopener
+PASS [a11y-structure] single main landmark; header/nav/footer landmarks present
+PASS [a11y-structure] no positive tabindex; no focusable inside aria-hidden
+PASS [a11y-structure] canvas have role=img + aria-label
+PASS [a11y-structure] aria-live region exists for rule insight
+PASS [a11y-structure] FIXED: rule table has 4 role=row wrappers (1 header + 3 data), 9 cells with aria-rowindex/colindex, aria-rowcount/colcount=4
+AX roles {"RootWebArea":1,"link":9,"banner":1,"main":1,"contentinfo":1,"StaticText":226,"generic":40,"region":5,"InlineTextBox":242,"navigation":1,"heading":13,"paragraph":22,"list":4,"complementary":2,"article":8,"group":2,"strong":9,"LineBreak":2,"code":5,"listitem":11,"sectionheader":4,"progressbar":1,"button":10,"status":2,"slider":2,"emphasis":3,"table":1,"figure":3,"DisclosureTriangle":1,"image":6,"subscript":4,"row":4,"Figcaption":3,"columnheader":4,"rowheader":3,"cell":9}
+AX buttons ["重置","开始洗涤","1×","2×","4×","刚弄脏一点","日常换洗","火锅溅一身","工地搬砖","▶ 自动演示"]
+AX sliders [{"name":"污泥 sludge，0 到 100","value":50,"props":{"invalid":"false","focusable":true,"settable":true,"orientation":"horizontal","valuemin":0,"valuemax":100,"valuetext":"50"}},{"name":"油脂 grease，0 到 100","value":50,"props":{"invalid":"false","focusable":true,"settable":true,"orientation":"horizontal","valuemin":0,"valuemax":100,"valuetext":"50"}}]
+AX progressbar [{"name":"洗涤进度","value":0,"props":{"valuemin":0,"valuemax":100,"valuetext":""}}]
+AX images [{"name":"滚筒洗衣机插画：圆窗里有水波、翻滚的衣物与泡泡，LED 屏显示预计洗涤时间。"},{"name":"Mamdani 合成隶属度曲线：面积中心 25.0 分钟"},{"name":"污泥与油脂输入对应的洗涤时间控制面热力图"},{"name":"污泥、油脂与洗涤时间的三角隶属函数曲线"},{"name":"模糊控制器核心：模糊化、模糊推理、清晰化"},{"name":"适配度示意图：激活强度与输出模糊集"}]
+AX table {"name":"3×3 规则激活矩阵","childRoles":["row:","row:","row:","row:"]}
+PASS [a11y-ax] every AX button has a non-empty accessible name
+PASS [a11y-ax] 2 sliders exposed with names + values in AX tree
+PASS [a11y-ax] progressbar exposed with name 洗涤进度 and value 0
+PASS [a11y-ax] AX tree exposes rule table → 4 rows → headers/cells
+PASS [a11y-ax] all 3 diagram + 2 icons + washer exposed as images (5 imgs + washer + canvases)
+pressedInfo [{"name":"2×","props":{"invalid":"false","focusable":true,"focused":true,"pressed":"true"}},{"name":"1×","props":{"invalid":"false","focusable":true,"pressed":"false"}},{"name":"火锅溅一身","props":{"invalid":"false","focusable":true,"pressed":"true"}},{"name":"日常换洗","props":{"invalid":"false","focusable":true,"pressed":"false"}},{"name":"▶ 自动演示","props":{"invalid":"false","focusable":true,"pressed":"false"}}]
+pressedAny ["true","false","true","false","false"] domPressed [{"name":"1×","pressed":"false","cls":""},{"name":"2×","pressed":"true","cls":"is-on"},{"name":"4×","pressed":"false","cls":""},{"name":"刚弄脏一点","pressed":"false","cls":"chip"},{"name":"日常换洗","pressed":"false","cls":"chip"},{"name":"火锅溅一身","pressed":"true","cls":"chip is-active"},{"name":"工地搬砖","pressed":"false","cls":"chip"}]
+PASS [a11y-state] FIXED: selected chip + active speed exposed as aria-pressed=true in AX tree (and others false)
+TAB ORDER ["A:跳到模拟器","A:FuzzyWa h 首页","A:模拟器","A:推理过程","A:控制面","A:原理","A:FuzzyControl\n↗","BUTTON:1×","BUTTON:2×","BUTTON:4×","BUTTON#resetBtn:重置","INPUT#sludgeRange:污泥  ludge，0 到 100","INPUT#greaseRange:油脂 grea e，0 到 100","BUTTON:刚弄脏一点","BUTTON:日常换洗","BUTTON:火锅溅一身","BUTTON:工地搬砖","BUTTON#demoBtn:▶ 自动演示","BUTTON#startBtn:开始洗涤\n→","SUMMARY:规则库 / RULES 那 9 条 IF","A:nayooooo/FuzzyContro","A:去 GitHub 看看 ↗","BODY:","A:跳到模拟器","A:FuzzyWa h 首页","A:模拟器"]
+PASS [a11y-keyboard] Tab order reaches all 22 focusable elements then cycles
+PASS [a11y-keyboard] every tabbed element shows :focus-visible and a solid outline >= 2px
+PASS [a11y-keyboard] first Tab lands on skip-link, then brand link
+PASS [a11y-keyboard] skip link is first tab stop and moves focus/log to #simulator
+PASS [a11y-keyboard] Tab after skip link lands inside #simulator
+PASS [a11y-keyboard] rules <details> opens via keyboard Enter and shows 9-rule code block
+SUMMARY {"pass":26,"fail":0,"total":26}
+DIAG 0 0 0 0

@@ -1,0 +1,585 @@
+{
+  "startedAt": "2026-12-26T04:33:42.686Z",
+  "checks": [
+    {
+      "group": "wash-start",
+      "name": "state running=true, finished=false",
+      "ok": true,
+      "detail": [
+        true,
+        false
+      ]
+    },
+    {
+      "group": "wash-start",
+      "name": "status 洗涤中 / data-state=running",
+      "ok": true,
+      "detail": [
+        "洗涤中",
+        "running"
+      ]
+    },
+    {
+      "group": "wash-start",
+      "name": "start button disabled, text 洗涤中…",
+      "ok": true,
+      "detail": [
+        true,
+        "洗涤中…"
+      ]
+    },
+    {
+      "group": "wash-start",
+      "name": "reset button becomes 停止 (enabled)",
+      "ok": true,
+      "detail": "停止"
+    },
+    {
+      "group": "wash-start",
+      "name": "both ranges disabled",
+      "ok": true,
+      "detail": [
+        true,
+        true
+      ]
+    },
+    {
+      "group": "wash-start",
+      "name": "all 5 chips incl demo disabled",
+      "ok": true,
+      "detail": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "group": "wash-start",
+      "name": "speed buttons remain enabled during run",
+      "ok": true,
+      "detail": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "wash-start",
+      "name": "body is-washing + wa class is-running (not idle)",
+      "ok": true,
+      "detail": [
+        true,
+        "wa-root is-running"
+      ]
+    },
+    {
+      "group": "wash-start",
+      "name": "progress label 洗涤中 / 还剩 … 分钟 & hint updated",
+      "ok": true,
+      "detail": [
+        "洗涤中 · 还剩 24.6 分钟",
+        "滚筒转起来啦！动画加速播放中，看看污渍一点点消失。"
+      ]
+    },
+    {
+      "group": "wash-start",
+      "name": "run.total=25.0000, 1× duration ≈ 5150 ms",
+      "ok": true,
+      "detail": {
+        "total": 25.00001335144043,
+        "base": 5150.001468658447,
+        "duration": 5150.001468658447,
+        "start": 969.5,
+        "elapsed": 107.59999996423721
+      }
+    },
+    {
+      "group": "wash-start",
+      "name": "run.start is now; progress consistent",
+      "ok": true,
+      "detail": {
+        "p": 0.016601937013092226,
+        "run": {
+          "total": 25.00001335144043,
+          "base": 5150.001468658447,
+          "duration": 5150.001468658447,
+          "start": 969.5,
+          "elapsed": 107.59999996423721
+        }
+      }
+    },
+    {
+      "group": "wash-start",
+      "name": "aria-valuenow / % / fill width match progress",
+      "ok": true,
+      "detail": {
+        "p": 0.016601937013092226,
+        "ariaNow": "2",
+        "pct": "2%",
+        "fill": "1.7%"
+      }
+    },
+    {
+      "group": "wash-start",
+      "name": "countdown text matches total*(1-progress)",
+      "ok": true,
+      "detail": {
+        "label": "洗涤中 · 还剩 24.6 分钟",
+        "expected": "24.6"
+      }
+    },
+    {
+      "group": "wash-start",
+      "name": "art --progress / ring dashoffset / opacity match progress",
+      "ok": true,
+      "detail": {
+        "wp": 0.0166,
+        "p": 0.016601937013092226,
+        "dash": "calc(98.34px)",
+        "ringOpacity": "0.664"
+      }
+    },
+    {
+      "group": "wash-progress",
+      "name": "progress advances after ~2 rAF windows",
+      "ok": true,
+      "detail": {
+        "before": 0.016601937013092226,
+        "after": 0.1784077161126215
+      }
+    },
+    {
+      "group": "wash-progress",
+      "name": "aria-valuenow / % / fill width match progress",
+      "ok": true,
+      "detail": {
+        "p": 0.1784077161126215,
+        "ariaNow": "18",
+        "pct": "18%",
+        "fill": "17.8%"
+      }
+    },
+    {
+      "group": "wash-progress",
+      "name": "countdown text matches total*(1-progress)",
+      "ok": true,
+      "detail": {
+        "label": "洗涤中 · 还剩 20.5 分钟",
+        "expected": "20.5"
+      }
+    },
+    {
+      "group": "wash-progress",
+      "name": "art --progress / ring dashoffset / opacity match progress",
+      "ok": true,
+      "detail": {
+        "wp": 0.1784,
+        "p": 0.1784077161126215,
+        "dash": "calc(82.16px)",
+        "ringOpacity": "1"
+      }
+    },
+    {
+      "group": "speed",
+      "name": "2× mid-run: state.speed=2, is-on switches",
+      "ok": true,
+      "detail": [
+        2,
+        [
+          "2"
+        ]
+      ]
+    },
+    {
+      "group": "speed",
+      "name": "2× mid-run: duration ≈ 2575 ms",
+      "ok": true,
+      "detail": 2575.0007343292236
+    },
+    {
+      "group": "speed",
+      "name": "2× mid-run: keeps running, progress not reset (continuity)",
+      "ok": true,
+      "detail": {
+        "pBefore": 0.1784077161126215,
+        "pAfter": 0.27176691279901205
+      }
+    },
+    {
+      "group": "speed",
+      "name": "2× mid-run: progress matches recalibrated elapsed/duration",
+      "ok": true,
+      "detail": {
+        "p": 0.27176691279901205,
+        "derived": 0.2779805032646818
+      }
+    },
+    {
+      "group": "speed",
+      "name": "2× progress advances faster (~0.1 in 300ms)",
+      "ok": true,
+      "detail": {
+        "before": 0.27176691279901205,
+        "after": 0.39475716898722973
+      }
+    },
+    {
+      "group": "speed",
+      "name": "aria-valuenow / % / fill width match progress",
+      "ok": true,
+      "detail": {
+        "p": 0.39475716898722973,
+        "ariaNow": "39",
+        "pct": "39%",
+        "fill": "39.5%"
+      }
+    },
+    {
+      "group": "speed",
+      "name": "countdown text matches total*(1-progress)",
+      "ok": true,
+      "detail": {
+        "label": "洗涤中 · 还剩 15.1 分钟",
+        "expected": "15.1"
+      }
+    },
+    {
+      "group": "speed",
+      "name": "art --progress / ring dashoffset / opacity match progress",
+      "ok": true,
+      "detail": {
+        "wp": 0.3948,
+        "p": 0.39475716898722973,
+        "dash": "calc(60.52px)",
+        "ringOpacity": "1"
+      }
+    },
+    {
+      "group": "speed",
+      "name": "4× mid-run: state.speed=4, is-on switches",
+      "ok": true,
+      "detail": [
+        4,
+        [
+          "4"
+        ]
+      ]
+    },
+    {
+      "group": "speed",
+      "name": "4× mid-run: duration ≈ 1287.5 ms",
+      "ok": true,
+      "detail": 1287.5003671646118
+    },
+    {
+      "group": "speed",
+      "name": "4× mid-run: running and progress continuous",
+      "ok": true,
+      "detail": {
+        "pBefore": 0.39475716898722973,
+        "pAfter": 0.5639221693168305
+      }
+    },
+    {
+      "group": "wash-finish",
+      "name": "running=false finished=true progress=1",
+      "ok": true,
+      "detail": [
+        false,
+        true,
+        1
+      ]
+    },
+    {
+      "group": "wash-finish",
+      "name": "status 洗净完成 / data-state=done",
+      "ok": true,
+      "detail": [
+        "洗净完成",
+        "done"
+      ]
+    },
+    {
+      "group": "wash-finish",
+      "name": "start button re-enabled, text 再洗一缸, reset 重置",
+      "ok": true,
+      "detail": [
+        false,
+        "再洗一缸",
+        "重置"
+      ]
+    },
+    {
+      "group": "wash-finish",
+      "name": "controls re-enabled (ranges/chips/speeds)",
+      "ok": true,
+      "detail": [
+        false,
+        false,
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "group": "wash-finish",
+      "name": "progress 100% / aria 100 / fill 100% / label 洗净完成",
+      "ok": true,
+      "detail": [
+        "100%",
+        "100",
+        "100%",
+        "洗净完成"
+      ]
+    },
+    {
+      "group": "wash-finish",
+      "name": "finish hint mentions 25.0 min and 再洗一缸",
+      "ok": true,
+      "detail": "这缸建议用时 25.0 分钟。想再来一缸，直接点「再洗一缸」。"
+    },
+    {
+      "group": "wash-finish",
+      "name": "body is-washing removed; wa-root is-finished + is-idle",
+      "ok": true,
+      "detail": [
+        false,
+        "wa-root is-idle is-finished"
+      ]
+    },
+    {
+      "group": "wash-finish",
+      "name": "art --progress 1, ring fully closed & visible, LED done label shown",
+      "ok": true,
+      "detail": {
+        "style": "--sludge: 0.5000; --grease: 0.5000; --progress: 1.0000;",
+        "dash": "0%",
+        "ringOp": "1",
+        "doneOp": "1",
+        "timeOp": "0"
+      }
+    },
+    {
+      "group": "wash-finish",
+      "name": "confetti launched on finish (48 pieces)",
+      "ok": true,
+      "detail": 48
+    },
+    {
+      "group": "wash-finish",
+      "name": "speed 4× selection persists after finish",
+      "ok": true,
+      "detail": [
+        4,
+        [
+          "4"
+        ]
+      ]
+    },
+    {
+      "group": "wash-finish",
+      "name": "confetti pieces cleaned up after ~2.6s",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "group": "again",
+      "name": "再洗一缸 restarts: running, finished=false, progress near 0",
+      "ok": true,
+      "detail": [
+        true,
+        false,
+        0.07487376506479565
+      ]
+    },
+    {
+      "group": "again",
+      "name": "second run speed 4× duration ≈ 1287.5ms; status & buttons reset",
+      "ok": true,
+      "detail": [
+        1287.5003671646118,
+        "洗涤中",
+        "洗涤中…"
+      ]
+    },
+    {
+      "group": "again",
+      "name": "second run finishes again: 再洗一缸 + 100% + confetti",
+      "ok": true,
+      "detail": [
+        true,
+        "再洗一缸",
+        "100%",
+        48
+      ]
+    },
+    {
+      "group": "after-finish",
+      "name": "changing slider after finish resets to idle",
+      "ok": true,
+      "detail": [
+        false,
+        false,
+        0,
+        "待机"
+      ]
+    },
+    {
+      "group": "after-finish",
+      "name": "progress UI reset (0% / aria 0 / label 待机中) & start text 开始洗涤",
+      "ok": true,
+      "detail": [
+        "0%",
+        "0",
+        "0%",
+        "待机中",
+        "开始洗涤"
+      ]
+    },
+    {
+      "group": "after-finish",
+      "name": "verdict after slider change = 27.5",
+      "ok": true,
+      "detail": [
+        60,
+        40,
+        "27.5"
+      ]
+    },
+    {
+      "group": "after-finish",
+      "name": "wa-root back to is-idle, controls enabled",
+      "ok": true,
+      "detail": [
+        "wa-root is-idle",
+        false,
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "group": "reset",
+      "name": "reset at idle keeps idle state and inputs",
+      "ok": true,
+      "detail": [
+        "待机",
+        60,
+        40
+      ]
+    },
+    {
+      "group": "reset",
+      "name": "idle speed change to 4× works",
+      "ok": true,
+      "detail": [
+        4,
+        [
+          "4"
+        ]
+      ]
+    },
+    {
+      "group": "reset",
+      "name": "mid-wash running before reset",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "group": "reset",
+      "name": "reset mid-wash: stops, progress 0, status 待机, start 开始洗涤",
+      "ok": true,
+      "detail": {
+        "running": false,
+        "finished": false,
+        "progress": 0,
+        "status": "待机",
+        "startText": "开始洗涤"
+      }
+    },
+    {
+      "group": "reset",
+      "name": "reset mid-wash: controls re-enabled, body class removed, art idle",
+      "ok": true,
+      "detail": [
+        false,
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        false,
+        "wa-root is-idle"
+      ]
+    },
+    {
+      "group": "reset",
+      "name": "no stray rAF resurrects the wash after reset (700ms later)",
+      "ok": true,
+      "detail": [
+        false,
+        0,
+        false
+      ]
+    },
+    {
+      "group": "reset",
+      "name": "finished again at 4× for reset-from-finished test",
+      "ok": true,
+      "detail": [
+        true,
+        "再洗一缸"
+      ]
+    },
+    {
+      "group": "reset",
+      "name": "reset after finish returns idle (status, 0%, 开始洗涤, art idle)",
+      "ok": true,
+      "detail": [
+        false,
+        "待机",
+        "0%",
+        "开始洗涤",
+        "wa-root is-idle"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "confettiAfterSliderChange": 48
+    }
+  ],
+  "shots": [
+    "qa-running-1440.png",
+    "qa-finished-1440.png"
+  ],
+  "diag": {
+    "console": [],
+    "exceptions": [],
+    "log": [],
+    "loadingFailed": []
+  },
+  "summary": {
+    "pass": 55,
+    "fail": 0,
+    "total": 55
+  },
+  "finishedAt": "2026-12-26T04:33:56.219Z"
+}

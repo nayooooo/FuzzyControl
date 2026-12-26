@@ -1,0 +1,129 @@
+PASS [init] defaults: sludge=50 grease=50
+PASS [init] defaults: speed=1 idle progress=0
+PASS [init] all four displays = 25.0
+PASS [init] status idle + button labels
+PASS [init] initial stats 150.0 / 3750 / 1 of 9
+PASS [init] initial progress 0% + aria 0 + fill 0%
+PASS [init] initial art class is-idle; digits 25.0; --progress 0
+PASS [init] surface ready in reasonable time
+PASS [init] surface min/max text 3.3 / 53.4 matches engine
+PASS [init] surfaceHint says 10,201 and ms
+PASS [numeric] 50/50 verdictTime = engine centroid (25.0)
+PASS [numeric] 50/50 matches C reference-grid within 5e-5
+PASS [numeric] 50/50 state.result.centroid equals engine
+PASS [numeric] 50/50 Σμ display = engine area.toFixed(1)
+PASS [numeric] 50/50 Σv·μ display = (centroid*area).toFixed(0)
+PASS [numeric] 50/50 displayed Σμ ≈ sum(samples.mu)
+PASS [numeric] 50/50 displayed fraction echoes centroid (<=0.02)
+PASS [numeric] 50/50 surfaceState.values equals evaluateFast
+PASS [numeric] 50/50 membership values & bars match engine
+PASS [numeric] 50/50 9 rule pcts = round(min(μs,μg)*100); labels/bars match
+PASS [numeric] 50/50 insight count matches engine active count (1)
+PASS [numeric] 72/92 verdictTime = engine centroid (40.5)
+PASS [numeric] 72/92 matches C reference-grid within 5e-5
+PASS [numeric] 72/92 state.result.centroid equals engine
+PASS [numeric] 72/92 Σμ display = engine area.toFixed(1)
+PASS [numeric] 72/92 Σv·μ display = (centroid*area).toFixed(0)
+PASS [numeric] 72/92 displayed Σμ ≈ sum(samples.mu)
+PASS [numeric] 72/92 displayed fraction echoes centroid (<=0.02)
+PASS [numeric] 72/92 surfaceState.values equals evaluateFast
+PASS [numeric] 72/92 membership values & bars match engine
+PASS [numeric] 72/92 9 rule pcts = round(min(μs,μg)*100); labels/bars match
+PASS [numeric] 72/92 insight count matches engine active count (4)
+PASS [numeric] 0/0 verdictTime = engine centroid (3.3)
+PASS [numeric] 0/0 matches C reference-grid within 5e-5
+PASS [numeric] 0/0 state.result.centroid equals engine
+PASS [numeric] 0/0 Σμ display = engine area.toFixed(1)
+PASS [numeric] 0/0 Σv·μ display = (centroid*area).toFixed(0)
+PASS [numeric] 0/0 displayed Σμ ≈ sum(samples.mu)
+PASS [numeric] 0/0 displayed fraction echoes centroid (<=0.02)
+PASS [numeric] 0/0 surfaceState.values equals evaluateFast
+PASS [numeric] 0/0 membership values & bars match engine
+PASS [numeric] 0/0 9 rule pcts = round(min(μs,μg)*100); labels/bars match
+PASS [numeric] 0/0 insight count matches engine active count (1)
+PASS [numeric] 100/100 verdictTime = engine centroid (53.4)
+PASS [numeric] 100/100 matches C reference-grid within 5e-5
+PASS [numeric] 100/100 state.result.centroid equals engine
+PASS [numeric] 100/100 Σμ display = engine area.toFixed(1)
+PASS [numeric] 100/100 Σv·μ display = (centroid*area).toFixed(0)
+PASS [numeric] 100/100 displayed Σμ ≈ sum(samples.mu)
+PASS [numeric] 100/100 displayed fraction echoes centroid (<=0.02)
+PASS [numeric] 100/100 surfaceState.values equals evaluateFast
+PASS [numeric] 100/100 membership values & bars match engine
+PASS [numeric] 100/100 9 rule pcts = round(min(μs,μg)*100); labels/bars match
+PASS [numeric] 100/100 insight count matches engine active count (1)
+PASS [numeric] 25/71 verdictTime = engine centroid (33.9)
+PASS [numeric] 25/71 matches C reference-grid within 5e-5
+PASS [numeric] 25/71 state.result.centroid equals engine
+PASS [numeric] 25/71 Σμ display = engine area.toFixed(1)
+PASS [numeric] 25/71 Σv·μ display = (centroid*area).toFixed(0)
+PASS [numeric] 25/71 displayed Σμ ≈ sum(samples.mu)
+PASS [numeric] 25/71 displayed fraction echoes centroid (<=0.02)
+PASS [numeric] 25/71 surfaceState.values equals evaluateFast
+PASS [numeric] 25/71 membership values & bars match engine
+PASS [numeric] 25/71 9 rule pcts = round(min(μs,μg)*100); labels/bars match
+PASS [numeric] 25/71 insight count matches engine active count (4)
+PASS [numeric] 12/8 verdictTime = engine centroid (13.9)
+PASS [numeric] 12/8 matches C reference-grid within 5e-5
+PASS [numeric] 12/8 state.result.centroid equals engine
+PASS [numeric] 12/8 Σμ display = engine area.toFixed(1)
+PASS [numeric] 12/8 Σv·μ display = (centroid*area).toFixed(0)
+PASS [numeric] 12/8 displayed Σμ ≈ sum(samples.mu)
+PASS [numeric] 12/8 displayed fraction echoes centroid (<=0.02)
+PASS [numeric] 12/8 surfaceState.values equals evaluateFast
+PASS [numeric] 12/8 membership values & bars match engine
+PASS [numeric] 12/8 9 rule pcts = round(min(μs,μg)*100); labels/bars match
+PASS [numeric] 12/8 insight count matches engine active count (4)
+PASS [numeric] 45/40 verdictTime = engine centroid (22.5)
+PASS [numeric] 45/40 matches C reference-grid within 5e-5
+PASS [numeric] 45/40 state.result.centroid equals engine
+PASS [numeric] 45/40 Σμ display = engine area.toFixed(1)
+PASS [numeric] 45/40 Σv·μ display = (centroid*area).toFixed(0)
+PASS [numeric] 45/40 displayed Σμ ≈ sum(samples.mu)
+PASS [numeric] 45/40 displayed fraction echoes centroid (<=0.02)
+PASS [numeric] 45/40 surfaceState.values equals evaluateFast
+PASS [numeric] 45/40 membership values & bars match engine
+PASS [numeric] 45/40 9 rule pcts = round(min(μs,μg)*100); labels/bars match
+PASS [numeric] 45/40 insight count matches engine active count (4)
+PASS [numeric] 96/58 verdictTime = engine centroid (40.4)
+PASS [numeric] 96/58 matches C reference-grid within 5e-5
+PASS [numeric] 96/58 state.result.centroid equals engine
+PASS [numeric] 96/58 Σμ display = engine area.toFixed(1)
+PASS [numeric] 96/58 Σv·μ display = (centroid*area).toFixed(0)
+PASS [numeric] 96/58 displayed Σμ ≈ sum(samples.mu)
+PASS [numeric] 96/58 displayed fraction echoes centroid (<=0.02)
+PASS [numeric] 96/58 surfaceState.values equals evaluateFast
+PASS [numeric] 96/58 membership values & bars match engine
+PASS [numeric] 96/58 9 rule pcts = round(min(μs,μg)*100); labels/bars match
+PASS [numeric] 96/58 insight count matches engine active count (4)
+PASS [slider] sludge range receives programmatic focus
+PASS [slider] ArrowRight: 50 -> 51, verdict recalculated
+PASS [slider] ArrowLeft: 51 -> 50
+PASS [slider] End: sludge -> 100, verdict recalculated to 41.7, slider --fill 100%
+PASS [slider] Home: sludge -> 0, verdict recalculated to 25.0 (50 grease)
+PASS [slider] grease End: 0/100 verdict=41.7 and outputs synced
+PASS [slider] grease Home returns to 0/0, verdict 3.3
+PASS [slider] mouse click on grease track changes value & recomputes
+PASS [slider] slider input clears chip is-active state
+PASS [chips] 刚弄脏一点 -> 12/8 verdict 13.9
+PASS [chips] 刚弄脏一点 gets is-active only
+PASS [chips] 刚弄脏一点 stats match engine area
+PASS [chips] 日常换洗 -> 45/40 verdict 22.5
+PASS [chips] 日常换洗 gets is-active only
+PASS [chips] 日常换洗 stats match engine area
+PASS [chips] 火锅溅一身 -> 72/92 verdict 40.5
+PASS [chips] 火锅溅一身 gets is-active only
+PASS [chips] 火锅溅一身 stats match engine area
+PASS [chips] 工地搬砖 -> 96/58 verdict 40.4
+PASS [chips] 工地搬砖 gets is-active only
+PASS [chips] 工地搬砖 stats match engine area
+PASS [chips] FIXED: active chip has aria-pressed=true, other chips false
+PASS [chips] keyboard Enter on focused 日常换洗 chip applies 45/40
+PASS [auto] clicking auto demo sets aria-pressed=true, is-on, text 停止
+PASS [auto] auto demo visits 4 preset scenes in order and loops (12,8 -> ... -> 96,58 -> 12,8)
+PASS [auto] mid-tween state is a valid in-between input whose verdict updates
+PASS [auto] second click stops demo (aria false, text ▶ 自动演示, values frozen)
+PASS [auto] clicking 开始洗涤 while auto is on stops demo and starts wash
+PASS [auto] reset after that returns to idle & re-enables demo
+SUMMARY {"pass":127,"fail":0,"total":127}
+DIAG console=0 exc=0 log=0 failed=0

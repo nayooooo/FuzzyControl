@@ -1,0 +1,235 @@
+{
+  "startedAt": "2026-12-26T04:33:17.073Z",
+  "checks": [
+    {
+      "group": "copy",
+      "name": "the 9 displayed rules match FuzzyEngine.RULES exactly, in order",
+      "ok": true,
+      "detail": {
+        "ruleLines": [
+          "IF sludge-SD AND grease-SG THEN time-VS",
+          "IF sludge-SD AND grease-MG THEN time-M",
+          "IF sludge-SD AND grease-LG THEN time-L",
+          "IF sludge-MD AND grease-SG THEN time-S",
+          "IF sludge-MD AND grease-MG THEN time-M",
+          "IF sludge-MD AND grease-LG THEN time-L",
+          "IF sludge-LD AND grease-SG THEN time-M",
+          "IF sludge-LD AND grease-MG THEN time-L",
+          "IF sludge-LD AND grease-LG THEN time-VL"
+        ],
+        "engRules": [
+          "IF sludge-SD AND grease-SG THEN time-VS",
+          "IF sludge-SD AND grease-MG THEN time-M",
+          "IF sludge-SD AND grease-LG THEN time-L",
+          "IF sludge-MD AND grease-SG THEN time-S",
+          "IF sludge-MD AND grease-MG THEN time-M",
+          "IF sludge-MD AND grease-LG THEN time-L",
+          "IF sludge-LD AND grease-SG THEN time-M",
+          "IF sludge-LD AND grease-MG THEN time-L",
+          "IF sludge-LD AND grease-LG THEN time-VL"
+        ]
+      }
+    },
+    {
+      "group": "copy",
+      "name": "engine has 9 rules, 3 input sets each, 5 output sets",
+      "ok": true,
+      "detail": {
+        "rules": 9,
+        "inSets": [
+          3,
+          3
+        ],
+        "outSets": 5
+      }
+    },
+    {
+      "group": "copy",
+      "name": "output universe 0–60 and step 0.1 match page claim",
+      "ok": true,
+      "detail": {
+        "min": 0,
+        "max": 60,
+        "step": 0.1
+      }
+    },
+    {
+      "group": "copy",
+      "name": "claim 污泥=50 → MD=1 SD=LD=0 is true",
+      "ok": true,
+      "detail": {
+        "SD": 0,
+        "MD": 1,
+        "LD": 0
+      }
+    },
+    {
+      "group": "copy",
+      "name": "page says 9 rules / 101×101 / 10,201 / 3×3 and structure agrees",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "group": "copy",
+      "name": "quirk claim numbers (25→26, grease≈71: 33.86→33.73) match engine",
+      "ok": true,
+      "detail": {
+        "claim": [
+          "33.86",
+          "33.73"
+        ],
+        "actual": [
+          "33.86",
+          "33.73"
+        ]
+      }
+    },
+    {
+      "group": "copy",
+      "name": "surface min 3.3 / max 53.4 labels match engine extremes",
+      "ok": true,
+      "detail": {
+        "mn": 3.3000006675720215,
+        "mnpt": [
+          0,
+          0
+        ],
+        "mx": 53.366424560546875,
+        "mxpt": [
+          100,
+          100
+        ]
+      }
+    },
+    {
+      "group": "copy",
+      "name": "claim \"油脂方向单调\" holds over all 101×101 adjacent integer steps",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "group": "copy",
+      "name": "claim \"污泥方向不严格单调\" holds (there are negative adjacent steps)",
+      "ok": true,
+      "detail": 1611
+    },
+    {
+      "group": "copy",
+      "name": "no naive monotonic claim like \"污泥越多时间越长\"; \"不严格单调\" only in negated quirk note",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "copy",
+      "name": "no undefined/NaN/null/TODO/placeholder text in visible page",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "copy",
+      "name": "no mixed wrong unit: time shown in 分钟/min only (no 秒 for verdict)",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "directional-copy-wrong-on-narrow",
+      "severity": "low",
+      "text": "Layout-dependent copy (\"右边两个旋钮\", \"左边是…右边…\") remains at <=1120px where panels are stacked (controls below, not right)",
+      "detail": {
+        "dirM": [
+          "调好右边两个旋钮",
+          "左边是 3×3 的规则激活矩阵",
+          "右边把激活的规则合成一条曲线"
+        ],
+        "layoutMobile": {
+          "stageTop": 1057,
+          "controlTop": 1772,
+          "ruleTop": 2720,
+          "defuzzTop": 3174,
+          "sameCol": true,
+          "stacked": true
+        }
+      }
+    },
+    {
+      "id": "readme-auto-wording",
+      "severity": "polish",
+      "text": "README says auto demo \"在 4 个场景间往返\", actual observed sequence is one-way cycle 12/8→45/40→72/92→96/58→12/8 (no reverse pass)",
+      "detail": "往返"
+    }
+  ],
+  "notes": [
+    {
+      "quirkClaim": "污泥 25→26、油脂 ≈71 时，时间会从 33.86 掉到 33.73 分钟",
+      "actual": [
+        25,
+        71,
+        33.864013671875,
+        26,
+        71,
+        33.73042297363281
+      ]
+    },
+    {
+      "surfaceMin": [
+        3.3000006675720215,
+        [
+          0,
+          0
+        ]
+      ],
+      "surfaceMax": [
+        53.366424560546875,
+        [
+          100,
+          100
+        ]
+      ]
+    },
+    {
+      "negativeGreaseSteps": 0,
+      "negativeSludgeSteps": 1611,
+      "negativeSludgeStepsOver005": 603
+    },
+    {
+      "quirkLines": [
+        "小怪癖：污泥方向并不严格单调——污泥 25→26、油脂 ≈71 时，时间会从 33.86 掉到 33.73 分钟。规则在交界处打架，C 库真值也如此。"
+      ]
+    },
+    {
+      "directionalCopyDesktop": [
+        "调好右边两个旋钮",
+        "左边是 3×3 的规则激活矩阵",
+        "右边把激活的规则合成一条曲线"
+      ]
+    },
+    {
+      "directionalCopyMobile": [
+        "调好右边两个旋钮",
+        "左边是 3×3 的规则激活矩阵",
+        "右边把激活的规则合成一条曲线"
+      ]
+    },
+    {
+      "membershipContainers": [
+        {
+          "id": "sludgeMembership",
+          "role": null,
+          "ariaLabel": "污泥隶属度"
+        },
+        {
+          "id": "greaseMembership",
+          "role": null,
+          "ariaLabel": "油脂隶属度"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "pass": 12,
+    "fail": 0,
+    "total": 12
+  }
+}

@@ -1,0 +1,31 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { connect, PAGE_URL, QA_DIR, sleep } from './cdp.mjs';
+const here = path.dirname(fileURLToPath(import.meta.url));
+const R = { notes: {}, shots: [] };
+const c = await connect(); await c.enable(); await c.viewport(1440, 1000); await c.goto(PAGE_URL);
+async function shotEl(sel, name, pad) {
+  const rc = await c.evaluate('(function(){var e=document.querySelector(' + JSON.stringify(sel) + ');var r=e.getBoundingClientRect();return {x:r.left+scrollX,y:r.top+scrollY,width:r.width,height:r.height};})()');
+  await c.shot(name, { clip: { x: Math.max(0, rc.x - pad), y: Math.max(0, rc.y - pad), width: rc.width + pad * 2, height: rc.height + pad * 2 } });
+  R.shots.push(name);
+}
+await shotEl('.rule-panel', 'qa-rule-matrix-1440.png', 16);
+await shotEl('#ruleMatrix', 'qa-rule-matrix-only-1440.png', 10);
+const m1440 = await c.evaluate('(function(){var g=function(sel){var e=document.querySelector(sel);var r=e.getBoundingClientRect();return {top:Math.round(r.top+scrollY),bottom:Math.round(r.bottom+scrollY),h:Math.round(r.height),w:Math.round(r.width),left:Math.round(r.left)};};var ins=g("#insight");var cta=g(".cta-row");var stage=g(".stage-card");var ctrl=g(".control-card");return {insight:ins,cta:cta,gapAfterInsight:cta.top-ins.bottom,stage:stage,control:ctrl,rows:document.querySelectorAll("#ruleMatrix .rm-row").length,rowHeights:Array.prototype.map.call(document.querySelectorAll("#ruleMatrix .rm-row"),function(e){return Math.round(e.getBoundingClientRect().height);}),cellW:Math.round(document.querySelector(".rule-cell").getBoundingClientRect().width)};})()');
+R.notes.m1440 = m1440; console.log('1440', JSON.stringify(m1440));
+await c.viewport(1024, 768); await c.goto(PAGE_URL);
+const m1024 = await c.evaluate('(function(){var cards=document.querySelectorAll(".theory-card");var rs=Array.prototype.map.call(cards,function(e){var r=e.getBoundingClientRect();return {l:Math.round(r.left),t:Math.round(r.top+scrollY),w:Math.round(r.width),h:Math.round(r.height)};});return {theory:rs, theoryGridH:Math.round(document.querySelector(".theory-grid").getBoundingClientRect().height)};})()');
+R.notes.m1024 = m1024; console.log('1024', JSON.stringify(m1024));
+await c.viewport(768, 1024); await c.goto(PAGE_URL); await sleep(100);
+const m768 = await c.evaluate('(function(){var cards=document.querySelectorAll(".theory-card");var rs=Array.prototype.map.call(cards,function(e){var r=e.getBoundingClientRect();return {l:Math.round(r.left),t:Math.round(r.top+scrollY),w:Math.round(r.width),h:Math.round(r.height)};});var sh=document.querySelector(".section-head").getBoundingClientRect();var h2=document.querySelector(".section-head h2");return {theory:rs, theoryGridH:Math.round(document.querySelector(".theory-grid").getBoundingClientRect().height), h2Text:h2.innerText, h2Rect:{w:Math.round(h2.getBoundingClientRect().width),h:Math.round(h2.getBoundingClientRect().height),fs:getComputedStyle(h2).fontSize}, sectionHeadH:Math.round(sh.height)};})()');
+R.notes.m768 = m768; console.log('768', JSON.stringify(m768));
+await shotEl('.surface-panel', 'qa-surface-panel-768.png', 10);
+await c.viewport(390, 844, { mobile: true }); await c.goto(PAGE_URL); await sleep(100);
+const m390 = await c.evaluate('(function(){return {nav:getComputedStyle(document.querySelector(".main-nav")).display, navLinks:document.querySelectorAll(".main-nav a").length, theoryGridCols:getComputedStyle(document.querySelector(".theory-grid")).gridTemplateColumns, tiny:Array.prototype.filter.call(document.querySelectorAll("button, a[href], summary"), function(e){var r=e.getBoundingClientRect();return r.height>0&&r.height<30;}).length};})()');
+R.notes.m390 = m390; console.log('390', JSON.stringify(m390));
+await shotEl('.reason-grid', 'qa-reason-390.png', 0);
+await shotEl('.rule-panel', 'qa-rule-matrix-390.png', 0);
+R.shots.forEach(s => console.log('SHOT', s));
+fs.writeFileSync(path.join(QA_DIR, 'qa-layout-notes.json'), JSON.stringify(R, null, 2));
+await c.close();

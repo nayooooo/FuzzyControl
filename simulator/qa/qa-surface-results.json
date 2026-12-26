@@ -1,0 +1,350 @@
+{
+  "startedAt": "2026-12-26T04:33:56.322Z",
+  "checks": [
+    {
+      "group": "surface",
+      "name": "canvas geometry sane (texture 1440)",
+      "ok": true,
+      "detail": {
+        "left": 120.5,
+        "top": 330.828125,
+        "width": 912,
+        "height": 430,
+        "pad": {
+          "l": 52,
+          "r": 16,
+          "t": 14,
+          "b": 46
+        },
+        "pw": 844,
+        "ph": 370,
+        "scrollY": 2038,
+        "dpr": 1
+      }
+    },
+    {
+      "group": "surface",
+      "name": "tooltip hidden initially",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "group": "surface",
+      "name": "hover shows tooltip at point 20/80 with matching value",
+      "ok": true,
+      "detail": {
+        "hidden": false,
+        "text": "污泥 20 · 油脂 80 → 35.7 min",
+        "expect": 35.66666793823242
+      }
+    },
+    {
+      "group": "surface",
+      "name": "tooltip is anchored above cursor point",
+      "ok": true,
+      "detail": {
+        "rect": {
+          "l": 751.234375,
+          "t": 603.640625,
+          "r": 944.140625,
+          "b": 628.828125,
+          "w": 192.90625,
+          "h": 25.1875
+        },
+        "p": {
+          "x": 847.7,
+          "y": 640.828125
+        }
+      }
+    },
+    {
+      "group": "surface",
+      "name": "interior tooltip fully inside viewport at 1440",
+      "ok": true,
+      "detail": {
+        "l": 751.234375,
+        "t": 603.640625,
+        "r": 944.140625,
+        "b": 628.828125,
+        "w": 192.90625,
+        "h": 25.1875
+      }
+    },
+    {
+      "group": "surface",
+      "name": "moving into canvas padding (outside plot) hides tooltip",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "group": "surface",
+      "name": "leaving canvas hides tooltip",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "group": "surface",
+      "name": "click at plot (30/70) sets both inputs",
+      "ok": true,
+      "detail": {
+        "got": [
+          30,
+          70
+        ],
+        "expected": {
+          "grease": 70,
+          "sludge": 30
+        }
+      }
+    },
+    {
+      "group": "surface",
+      "name": "click updates sliders / outputs / verdict",
+      "ok": true,
+      "detail": {
+        "s": 30,
+        "g": 70,
+        "verdict": "33.1",
+        "slRange": "30",
+        "grRange": "70",
+        "slOut": "30",
+        "grOut": "70",
+        "activeChips": [],
+        "status": "待机",
+        "centroid": 33.112464904785156,
+        "running": false,
+        "finished": false
+      }
+    },
+    {
+      "group": "surface",
+      "name": "click clears preset chip active state; status stays idle",
+      "ok": true,
+      "detail": [
+        [],
+        "待机"
+      ]
+    },
+    {
+      "group": "surface",
+      "name": "tooltip after click displays new rounded point and value",
+      "ok": true,
+      "detail": "污泥 30 · 油脂 70 → 33.1 min"
+    },
+    {
+      "group": "surface",
+      "name": "dragging changes inputs continuously to target (70/20)",
+      "ok": true,
+      "detail": {
+        "got": [
+          70,
+          20
+        ],
+        "expected": {
+          "grease": 20,
+          "sludge": 70
+        },
+        "dragStates": [
+          {
+            "i": 1,
+            "s": 30,
+            "g": 68,
+            "tip": "污泥 30 · 油脂 68 → 32.7 min",
+            "hidden": false
+          },
+          {
+            "i": 2,
+            "s": 40,
+            "g": 56,
+            "tip": "污泥 40 · 油脂 56 → 28.4 min",
+            "hidden": false
+          },
+          {
+            "i": 3,
+            "s": 50,
+            "g": 44,
+            "tip": "污泥 50 · 油脂 44 → 23.5 min",
+            "hidden": false
+          },
+          {
+            "i": 4,
+            "s": 60,
+            "g": 32,
+            "tip": "污泥 60 · 油脂 32 → 26.0 min",
+            "hidden": false
+          },
+          {
+            "i": 5,
+            "s": 70,
+            "g": 20,
+            "tip": "污泥 70 · 油脂 20 → 27.2 min",
+            "hidden": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "surface",
+      "name": "during drag each intermediate state & tooltip agree",
+      "ok": true,
+      "detail": [
+        {
+          "i": 1,
+          "s": 30,
+          "g": 68,
+          "tip": "污泥 30 · 油脂 68 → 32.7 min",
+          "hidden": false
+        },
+        {
+          "i": 2,
+          "s": 40,
+          "g": 56,
+          "tip": "污泥 40 · 油脂 56 → 28.4 min",
+          "hidden": false
+        },
+        {
+          "i": 3,
+          "s": 50,
+          "g": 44,
+          "tip": "污泥 50 · 油脂 44 → 23.5 min",
+          "hidden": false
+        },
+        {
+          "i": 4,
+          "s": 60,
+          "g": 32,
+          "tip": "污泥 60 · 油脂 32 → 26.0 min",
+          "hidden": false
+        },
+        {
+          "i": 5,
+          "s": 70,
+          "g": 20,
+          "tip": "污泥 70 · 油脂 20 → 27.2 min",
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "group": "surface",
+      "name": "drag end verdict = engine",
+      "ok": true,
+      "detail": "27.2"
+    },
+    {
+      "group": "surface",
+      "name": "after pointerup, hovering does not drag inputs (values stay)",
+      "ok": true,
+      "detail": {
+        "before": [
+          70,
+          20
+        ],
+        "now": [
+          70,
+          20
+        ]
+      }
+    },
+    {
+      "group": "surface",
+      "name": "hover tooltip follows freely after drag (hover point 50/50, state unchanged)",
+      "ok": true,
+      "detail": {
+        "text": "污泥 50 · 油脂 50 → 25.0 min",
+        "state": [
+          70,
+          20
+        ],
+        "afterDrag": [
+          70,
+          20
+        ]
+      }
+    },
+    {
+      "group": "surface",
+      "name": "tooltip hides again after drag hover leaves",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "group": "surface",
+      "name": "clicking outside plot area (left padding) is ignored",
+      "ok": true,
+      "detail": {
+        "before": [
+          70,
+          20
+        ],
+        "after": [
+          70,
+          20
+        ]
+      }
+    },
+    {
+      "group": "surface",
+      "name": "surface grid sample (180 pts) equals evaluateFast",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "surface",
+      "name": "surface min/max = 3.3000 at (0,0), 53.3664 at (100,100)",
+      "ok": true,
+      "detail": {
+        "n": 180,
+        "bad": [],
+        "mn": 3.3000006675720215,
+        "mx": 53.366424560546875,
+        "mnpt": [
+          0,
+          0
+        ],
+        "mxpt": [
+          100,
+          100
+        ],
+        "minTxt": "3.3",
+        "maxTxt": "53.4",
+        "hint": "全图 10,201 次推理 · JS 用时 36 ms · 点击 / 拖动改变输入"
+      }
+    },
+    {
+      "group": "surface",
+      "name": "top-left plot corner maps to sludge=100 grease=0",
+      "ok": true,
+      "detail": {
+        "s": 100,
+        "g": 0,
+        "verdict": "25.0",
+        "slRange": "100",
+        "grRange": "0",
+        "slOut": "100",
+        "grOut": "0",
+        "activeChips": [],
+        "status": "待机",
+        "centroid": 25.00001335144043,
+        "running": false,
+        "finished": false
+      }
+    }
+  ],
+  "notes": [],
+  "shots": [
+    "qa-surface-tooltip-1440.png"
+  ],
+  "diag": {
+    "console": [],
+    "exceptions": [],
+    "log": [],
+    "loadingFailed": []
+  },
+  "summary": {
+    "pass": 21,
+    "fail": 0,
+    "total": 21
+  },
+  "finishedAt": "2026-12-26T04:34:00.351Z"
+}

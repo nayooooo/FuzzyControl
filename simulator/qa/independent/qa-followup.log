@@ -1,0 +1,81 @@
+PASS [tooltip-1024] left-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-1024] left-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-1024] left-mid: text/value correct
+PASS [tooltip-1024] right-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-1024] right-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-1024] right-mid: text/value correct
+PASS [tooltip-1024] top-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-1024] top-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-1024] top-mid: text/value correct
+PASS [tooltip-1024] bottom-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-1024] bottom-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-1024] bottom-mid: text/value correct
+PASS [tooltip-1024] right-top: visible, fully inside viewport (no clip)
+PASS [tooltip-1024] right-top: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-1024] right-top: text/value correct
+PASS [tooltip-1024] left-bottom: visible, fully inside viewport (no clip)
+PASS [tooltip-1024] left-bottom: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-1024] left-bottom: text/value correct
+PASS [tooltip-1024] after pointer leaves: tooltip hidden & width stays baseline
+TOOLTIP 1024 [{"n":"left-mid","l":59.77,"r":246.23,"iw":1024,"docW":1009},{"n":"right-mid","l":749.82,"r":949.18,"iw":1024,"docW":1009},{"n":"top-mid","l":422.82,"r":622.18,"iw":1024,"docW":1009},{"n":"bottom-mid","l":429.27,"r":615.73,"iw":1024,"docW":1009},{"n":"right-top","l":743.1,"r":948.9,"iw":1024,"docW":1009},{"n":"left-bottom","l":60.21,"r":233.79,"iw":1024,"docW":1009}]
+PASS [tooltip-768] left-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-768] left-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-768] left-mid: text/value correct
+PASS [tooltip-768] right-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-768] right-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-768] right-mid: text/value correct
+PASS [tooltip-768] top-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-768] top-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-768] top-mid: text/value correct
+PASS [tooltip-768] bottom-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-768] bottom-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-768] bottom-mid: text/value correct
+PASS [tooltip-768] right-top: visible, fully inside viewport (no clip)
+PASS [tooltip-768] right-top: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-768] right-top: text/value correct
+PASS [tooltip-768] left-bottom: visible, fully inside viewport (no clip)
+PASS [tooltip-768] left-bottom: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-768] left-bottom: text/value correct
+PASS [tooltip-768] after pointer leaves: tooltip hidden & width stays baseline
+TOOLTIP 768 [{"n":"left-mid","l":59.77,"r":246.23,"iw":768,"docW":753},{"n":"right-mid","l":493.82,"r":693.18,"iw":768,"docW":753},{"n":"top-mid","l":294.82,"r":494.18,"iw":768,"docW":753},{"n":"bottom-mid","l":301.27,"r":487.73,"iw":768,"docW":753},{"n":"right-top","l":487.1,"r":692.9,"iw":768,"docW":753},{"n":"left-bottom","l":60.21,"r":233.79,"iw":768,"docW":753}]
+PASS [tooltip-390] left-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-390] left-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-390] left-mid: text/value correct
+PASS [tooltip-390] right-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-390] right-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-390] right-mid: text/value correct
+PASS [tooltip-390] top-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-390] top-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-390] top-mid: text/value correct
+PASS [tooltip-390] bottom-mid: visible, fully inside viewport (no clip)
+PASS [tooltip-390] bottom-mid: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-390] bottom-mid: text/value correct
+PASS [tooltip-390] right-top: visible, fully inside viewport (no clip)
+PASS [tooltip-390] right-top: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-390] right-top: text/value correct
+PASS [tooltip-390] left-bottom: visible, fully inside viewport (no clip)
+PASS [tooltip-390] left-bottom: layout viewport / scrollWidth unchanged while tip visible
+PASS [tooltip-390] left-bottom: text/value correct
+PASS [tooltip-390] after pointer leaves: tooltip hidden & width stays baseline
+TOOLTIP 390 [{"n":"left-mid","l":33.77,"r":220.23,"iw":390,"docW":390},{"n":"right-mid","l":156.82,"r":356.18,"iw":390,"docW":390},{"n":"top-mid","l":111.32,"r":310.68,"iw":390,"docW":390},{"n":"bottom-mid","l":117.77,"r":304.23,"iw":390,"docW":390},{"n":"right-top","l":150.1,"r":355.9,"iw":390,"docW":390},{"n":"left-bottom","l":34.21,"r":207.79,"iw":390,"docW":390}]
+M390 {"chips":[{"text":"刚弄脏一点","w":88,"h":36,"minH":"36px","display":"block"},{"text":"日常换洗","w":76,"h":36,"minH":"36px","display":"block"},{"text":"火锅溅一身","w":88,"h":36,"minH":"36px","display":"block"},{"text":"工地搬砖","w":76,"h":36,"minH":"36px","display":"block"},{"text":"▶ 自动演示","w":91,"h":36,"minH":"36px","display":"block"}],"speeds":[{"text":"1×","w":39,"h":32,"minH":"32px","display":"block"},{"text":"2×","w":40,"h":32,"minH":"32px","display":"block"},{"text":"4×","w":40,"h":32,"minH":"32px","display":"block"}],"footerLinks":[{"text":"模拟器","w":36,"h":19,"minH":"auto","display":"block"},{"text":"推理过程","w":48,"h":19,"minH":"auto","display":"block"},{"text":"控制面","w":36,"h":19,"minH":"auto","display":"block"},{"text":"原理","w":24,"h":19,"minH":"auto","display":"block"}],"footerNav":{"display":"flex","ariaLabel":"页脚导航","order":"5","width":362}}
+PASS [390-target] all 4 preset chips min-height >= 36 on mobile
+PASS [390-target] all 3 speed buttons min-height >= 32 on mobile
+PASS [390-target] mobile footer nav is visible (display:flex) with 4 named anchor links
+PASS [390-target] 390: no document-level horizontal overflow after new elements (docW<=390)
+PASS [390-target] 390: no viewport-horizontal element overflow / no clipped text
+TINY390 [{"tag":"A","id":"","cls":"","text":"nayooooo/FuzzyControl","w":127,"h":16},{"tag":"A","id":"","cls":"about-link","text":"去 GitHub 看看 ↗","w":98,"h":23},{"tag":"A","id":"","cls":"","text":"模拟器","w":36,"h":19},{"tag":"A","id":"","cls":"","text":"推理过程","w":48,"h":19},{"tag":"A","id":"","cls":"","text":"控制面","w":36,"h":19},{"tag":"A","id":"","cls":"","text":"原理","w":24,"h":19}]
+PASS [390-target] new footer nav link 控制面 jumps to #surface
+THEORY1024 {"cols":"303px 303px 303px","count":3,"cards":[{"l":28,"t":4937,"w":303,"h":407,"r":331},{"l":353,"t":4937,"w":303,"h":407,"r":656},{"l":678,"t":4937,"w":303,"h":407,"r":981}],"vw":1024,"docW":1009,"gridW":953}
+PASS [theory-1024] theory grid is 3 columns at 1024
+PASS [theory-1024] 3 cards side by side: equal width, same top, each ~300px, last right within viewport
+PASS [theory-1024] 1024 page has no horizontal overflow after theory change
+PASS [theory-1024] 1024: no viewport-horizontal element overflow / no clipped text
+THEORY768 {"cols":"697px","count":1,"cards":[{"l":28,"t":4765,"w":697,"h":385},{"l":28,"t":5173,"w":697,"h":385},{"l":28,"t":5580,"w":697,"h":385}],"vw":768,"docW":753}
+PASS [theory-768] 768 theory grid is single column (cards stacked, same left)
+PASS [theory-768] 768 page has no horizontal overflow
+PASS [theory-768] 768: no viewport-horizontal element overflow / no clipped text
+PASS [copy-L1] old left/right directional copy removed at 768
+PASS [copy-L1] new neutral wording present at 390
+SUMMARY {"pass":72,"fail":0,"total":72}
+DIAG 0 0 0 0

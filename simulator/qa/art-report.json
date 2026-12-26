@@ -1,0 +1,298 @@
+{
+  "startedAt": "2026-12-26T04:21:49.824Z",
+  "screenshots": [
+    {
+      "file": "simulator/qa/art-idle.png",
+      "bytes": 420252,
+      "scene": "idle",
+      "animations": 15,
+      "freezeMs": 1200
+    },
+    {
+      "file": "simulator/qa/art-washing.png",
+      "bytes": 436413,
+      "scene": "washing",
+      "animations": 16,
+      "freezeMs": 1800
+    },
+    {
+      "file": "simulator/qa/art-heavy.png",
+      "bytes": 434530,
+      "scene": "heavy",
+      "animations": 16,
+      "freezeMs": 1400
+    },
+    {
+      "file": "simulator/qa/art-rinse.png",
+      "bytes": 436797,
+      "scene": "rinse",
+      "animations": 16,
+      "freezeMs": 1500
+    },
+    {
+      "file": "simulator/qa/art-clean.png",
+      "bytes": 435863,
+      "scene": "clean",
+      "animations": 16,
+      "freezeMs": 1500
+    },
+    {
+      "file": "simulator/qa/art-finished.png",
+      "bytes": 446778,
+      "scene": "finished",
+      "animations": 25,
+      "freezeMs": 1500
+    },
+    {
+      "file": "simulator/qa/art-preview.png",
+      "bytes": 436413,
+      "note": "main 900x1000 preview (copy of art-washing.png)"
+    },
+    {
+      "file": "simulator/qa/art-narrow-560.png",
+      "bytes": 343340
+    },
+    {
+      "file": "simulator/qa/_spin-0000.png",
+      "bytes": 418351
+    },
+    {
+      "file": "simulator/qa/_spin-2600.png",
+      "bytes": 425774
+    },
+    {
+      "file": "simulator/qa/_spin-5200.png",
+      "bytes": 433958
+    },
+    {
+      "file": "simulator/qa/_spin-7800.png",
+      "bytes": 437123
+    },
+    {
+      "file": "simulator/qa/_spin-10400.png",
+      "bytes": 437093
+    },
+    {
+      "file": "simulator/qa/art-preview-sheet.png",
+      "bytes": 520654,
+      "fullPage": {
+        "width": 1120,
+        "height": 1160
+      }
+    },
+    {
+      "file": "simulator/qa/art-icons.png",
+      "bytes": 25130
+    },
+    {
+      "file": "simulator/qa/art-reduced-motion.png",
+      "bytes": 418102
+    },
+    {
+      "file": "simulator/qa/page-simulator-1440.png",
+      "bytes": 891941
+    },
+    {
+      "file": "simulator/qa/page-full-1440.png",
+      "bytes": 1394324,
+      "fullPage": {
+        "width": 1440,
+        "height": 3700
+      }
+    },
+    {
+      "file": "simulator/qa/page-mobile-390.png",
+      "bytes": 296807
+    },
+    {
+      "file": "simulator/qa/page-simulator-mobile-390.png",
+      "bytes": 211051
+    }
+  ],
+  "tests": {
+    "api": {
+      "global": true,
+      "version": "1.0.0",
+      "defaults": {
+        "sludge": 45,
+        "grease": 30,
+        "time": 25,
+        "progress": 0,
+        "running": false,
+        "finished": false
+      },
+      "previewRootExists": true,
+      "previewRootRole": "img",
+      "previewRootLabel": "滚筒洗衣机插画：圆窗里有水波、翻滚的衣物与泡泡，LED 屏显示预计洗涤时间。",
+      "defaultState": {
+        "sludge": 45,
+        "grease": 30,
+        "time": 25,
+        "progress": 0,
+        "running": false,
+        "finished": false
+      },
+      "defaultVarValues": {
+        "sludge": "0.4500",
+        "grease": "0.3000",
+        "progress": "0.0000"
+      },
+      "defaultClass": "wa-root is-idle",
+      "rootChildCount": 434,
+      "keepAfterUndefined": {
+        "sludge": 77,
+        "grease": 12,
+        "time": 33.4,
+        "progress": 0.2,
+        "running": false,
+        "finished": false
+      },
+      "keepLed": "33.4",
+      "clampedHigh": {
+        "sludge": 0,
+        "grease": 100,
+        "time": 60,
+        "progress": 1,
+        "running": false,
+        "finished": false
+      },
+      "clampedLed": "60.0",
+      "clampedLow": {
+        "sludge": 0,
+        "grease": 100,
+        "time": 0,
+        "progress": 0,
+        "running": false,
+        "finished": false
+      },
+      "led0": "0.0",
+      "led725": "7.3",
+      "led60": "60.0",
+      "led1234": "12.3",
+      "runningClass": "wa-root is-running",
+      "finishedClass": "wa-root is-idle is-finished",
+      "domStability": {
+        "nodesBefore": 434,
+        "nodesAfter": 434,
+        "sameSvgElement": true,
+        "mutations": {
+          "childList": 0,
+          "characterData": 0,
+          "attributes": 358
+        }
+      },
+      "instances": 3,
+      "idCount": 18,
+      "uniqueIds": true,
+      "secondState": {
+        "sludge": 50,
+        "grease": 30,
+        "time": 12.3,
+        "progress": 0,
+        "running": true,
+        "finished": false
+      },
+      "secondClass": "wa-root is-running",
+      "secondLed": "12.3",
+      "secondVarValues": {
+        "sludge": "0.5000",
+        "grease": "0.3000",
+        "progress": "0.0000"
+      },
+      "remountRootsInHost": 1,
+      "remountState": {
+        "sludge": 45,
+        "grease": 30,
+        "time": 1,
+        "progress": 0,
+        "running": false,
+        "finished": false
+      },
+      "afterDestroyInHost": 0,
+      "setStateAfterDestroyThrows": false,
+      "afterDestroyC": 0,
+      "previewStillThere": true,
+      "cssLinks": [
+        "washer-art.css"
+      ],
+      "bench": {
+        "calls": 3000,
+        "totalMs": 17.6,
+        "avgMs": 0.0059
+      }
+    },
+    "autoCss": {
+      "hasRoot": true,
+      "injectedLinks": [
+        "file:///E:/Agent/DSH/Projects/FuzzyControl/simulator/washer-art.css"
+      ],
+      "borderRadius": "24px",
+      "rootWidth": 520,
+      "spinAnimation": "wa-spin",
+      "led": "18.5",
+      "state": {
+        "sludge": 60,
+        "grease": 40,
+        "time": 18.5,
+        "progress": 0.3,
+        "running": true,
+        "finished": false
+      }
+    },
+    "reducedMotion": {
+      "matches": true,
+      "spinAnimation": "none",
+      "bubbleAnimation": "none",
+      "machineAnimation": "none",
+      "animationCount": 0,
+      "runningClass": "wa-root is-running"
+    },
+    "pageProbe": {
+      "hasArt": true,
+      "hasRoot": true,
+      "rootRect": {
+        "x": 128,
+        "y": 805,
+        "width": 569,
+        "height": 645
+      },
+      "stageRect": {
+        "x": 128,
+        "y": 805,
+        "width": 569,
+        "height": 645
+      },
+      "led": "25.0",
+      "rootClass": "wa-root is-idle",
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "stageMinHeight": "400px",
+      "docHeight": 3700
+    },
+    "pageReducedMotion": {
+      "matches": true,
+      "spin": "none",
+      "bubble": "none",
+      "machine": "none"
+    },
+    "pageMobile": {
+      "rootWidth": 326,
+      "rootHeight": 369,
+      "stageWidth": 326,
+      "scrollWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "consoleErrors": [],
+  "narrowRect": {
+    "w": 516,
+    "h": 585
+  },
+  "iconsMeta": {
+    "x": 76,
+    "y": 913.09375,
+    "w": 968,
+    "h": 98.5
+  },
+  "finishedAt": "2026-12-26T04:22:04.669Z"
+}

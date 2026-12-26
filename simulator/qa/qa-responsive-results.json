@@ -1,0 +1,2483 @@
+{
+  "startedAt": "2026-12-26T04:34:00.441Z",
+  "viewports": [
+    {
+      "name": "1440",
+      "w": 1440,
+      "h": 1000,
+      "mobile": false,
+      "scan": {
+        "vw": 1440,
+        "vh": 1000,
+        "docW": 1425,
+        "docH": 3700,
+        "bodyW": 1425,
+        "docClientW": 1425,
+        "scrollbar": 15,
+        "offenders": [],
+        "clipped": [],
+        "smallText": [
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "0"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "50"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "100"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "1.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "0"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "50"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "100"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "1.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "insight-count",
+            "px": 9.5,
+            "text": "1 / 9 条激活"
+          },
+          {
+            "tag": "span",
+            "cls": "i-pct",
+            "px": 9.5,
+            "text": "100%"
+          },
+          {
+            "tag": "sub",
+            "cls": "",
+            "px": 7.2,
+            "text": "污泥"
+          },
+          {
+            "tag": "sub",
+            "cls": "",
+            "px": 7.2,
+            "text": "油脂"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "少油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "中油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "多油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "少泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "极短"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "中泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "短"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "100%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "多泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "极长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          }
+        ],
+        "smallTextCount": 49,
+        "tinyTargets": [
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "is-on",
+            "w": 35,
+            "h": 21,
+            "text": "1×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "",
+            "w": 36,
+            "h": 21,
+            "text": "2×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "",
+            "w": 36,
+            "h": 21,
+            "text": "4×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 84,
+            "h": 29,
+            "text": "刚弄脏一点"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 72,
+            "h": 29,
+            "text": "日常换洗"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 84,
+            "h": 29,
+            "text": "火锅溅一身"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 72,
+            "h": 29,
+            "text": "工地搬砖"
+          },
+          {
+            "tag": "button",
+            "id": "demoBtn",
+            "cls": "chip chip-demo",
+            "w": 87,
+            "h": 29,
+            "text": "▶ 自动演示"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "cls": "",
+            "w": 127,
+            "h": 16,
+            "text": "nayooooo/FuzzyControl"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "cls": "about-link",
+            "w": 98,
+            "h": 23,
+            "text": "去 GitHub 看看 ↗"
+          }
+        ],
+        "imgs": [
+          {
+            "src": "assets/art/icon-mud.svg",
+            "complete": true,
+            "nw": 64,
+            "nh": 64,
+            "w": 31,
+            "h": 31,
+            "alt": ""
+          },
+          {
+            "src": "assets/art/icon-oil.svg",
+            "complete": true,
+            "nw": 64,
+            "nh": 64,
+            "w": 31,
+            "h": 31,
+            "alt": ""
+          },
+          {
+            "src": "assets/diagrams/memberships.png",
+            "complete": true,
+            "nw": 1763,
+            "nh": 788,
+            "w": 371,
+            "h": 186,
+            "alt": "污泥、油脂与洗涤时间的三角隶属函数曲线"
+          },
+          {
+            "src": "assets/diagrams/controller-core.jpg",
+            "complete": true,
+            "nw": 916,
+            "nh": 561,
+            "w": 371,
+            "h": 186,
+            "alt": "模糊控制器核心：模糊化、模糊推理、清晰化"
+          },
+          {
+            "src": "assets/diagrams/fit.jpg",
+            "complete": true,
+            "nw": 607,
+            "nh": 240,
+            "w": 371,
+            "h": 186,
+            "alt": "适配度示意图：激活强度与输出模糊集"
+          }
+        ],
+        "overlaps": [],
+        "key": {
+          ".hero-copy": {
+            "l": 93,
+            "t": 137,
+            "w": 689,
+            "h": 398
+          },
+          ".hero-flow": {
+            "l": 923,
+            "t": 187,
+            "w": 410,
+            "h": 297
+          },
+          ".bench": {
+            "l": 93,
+            "t": 747,
+            "w": 1240,
+            "h": 898
+          },
+          ".stage-card": {
+            "l": 93,
+            "t": 747,
+            "w": 625,
+            "h": 898
+          },
+          ".control-card": {
+            "l": 744,
+            "t": 747,
+            "w": 589,
+            "h": 898
+          },
+          ".reason-grid": {
+            "l": 93,
+            "t": 1792,
+            "w": 1240,
+            "h": 409
+          },
+          ".rule-panel": {
+            "l": 93,
+            "t": 1792,
+            "w": 619,
+            "h": 409
+          },
+          ".defuzz-panel": {
+            "l": 738,
+            "t": 1792,
+            "w": 595,
+            "h": 409
+          },
+          ".surface-panel": {
+            "l": 93,
+            "t": 2347,
+            "w": 1240,
+            "h": 474
+          },
+          "#surfaceCanvas": {
+            "l": 121,
+            "t": 2369,
+            "w": 912,
+            "h": 430
+          },
+          ".theory-grid": {
+            "l": 93,
+            "t": 2967,
+            "w": 1240,
+            "h": 407
+          },
+          ".site-header .header-inner": {
+            "l": 93,
+            "t": 0,
+            "w": 1240,
+            "h": 72
+          },
+          ".footer-inner": {
+            "l": 93,
+            "t": 3630,
+            "w": 1240,
+            "h": 70
+          }
+        },
+        "headerH": 73,
+        "navDisplay": "flex",
+        "h1": {
+          "fs": "96px",
+          "w": 689,
+          "sw": 689
+        }
+      },
+      "tooltipEdges": [
+        {
+          "name": "right-edge",
+          "hidden": false,
+          "text": "污泥 50 · 油脂 100 → 41.7 min",
+          "l": 916.8203125,
+          "t": 492.640625,
+          "r": 1116.1796875,
+          "b": 517.828125,
+          "w": 199.359375,
+          "h": 25.1875,
+          "cv": {
+            "l": 120.5,
+            "r": 1032.5,
+            "t": 330.828125,
+            "b": 760.828125
+          },
+          "vw": 1440,
+          "vh": 1000,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "left-edge",
+          "hidden": false,
+          "text": "污泥 50 · 油脂 0 → 11.7 min",
+          "l": 79.265625,
+          "t": 492.640625,
+          "r": 265.734375,
+          "b": 517.828125,
+          "w": 186.46875,
+          "h": 25.1875,
+          "cv": {
+            "l": 120.5,
+            "r": 1032.5,
+            "t": 330.828125,
+            "b": 760.828125
+          },
+          "vw": 1440,
+          "vh": 1000,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "top-edge",
+          "hidden": false,
+          "text": "污泥 100 · 油脂 50 → 41.7 min",
+          "l": 494.8203125,
+          "t": 307.640625,
+          "r": 694.1796875,
+          "b": 332.828125,
+          "w": 199.359375,
+          "h": 25.1875,
+          "cv": {
+            "l": 120.5,
+            "r": 1032.5,
+            "t": 330.828125,
+            "b": 760.828125
+          },
+          "vw": 1440,
+          "vh": 1000,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "bottom-edge",
+          "hidden": false,
+          "text": "污泥 0 · 油脂 50 → 25.0 min",
+          "l": 501.265625,
+          "t": 677.640625,
+          "r": 687.734375,
+          "b": 702.828125,
+          "w": 186.46875,
+          "h": 25.1875,
+          "cv": {
+            "l": 120.5,
+            "r": 1032.5,
+            "t": 330.828125,
+            "b": 760.828125
+          },
+          "vw": 1440,
+          "vh": 1000,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        }
+      ]
+    },
+    {
+      "name": "1024",
+      "w": 1024,
+      "h": 768,
+      "mobile": false,
+      "scan": {
+        "vw": 1024,
+        "vh": 768,
+        "docW": 1009,
+        "docH": 6010,
+        "bodyW": 1009,
+        "docClientW": 1009,
+        "scrollbar": 15,
+        "offenders": [],
+        "clipped": [],
+        "smallText": [
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "0"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "50"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "100"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "1.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "0"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "50"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "100"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "1.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "insight-count",
+            "px": 9.5,
+            "text": "1 / 9 条激活"
+          },
+          {
+            "tag": "span",
+            "cls": "i-pct",
+            "px": 9.5,
+            "text": "100%"
+          },
+          {
+            "tag": "sub",
+            "cls": "",
+            "px": 7.2,
+            "text": "污泥"
+          },
+          {
+            "tag": "sub",
+            "cls": "",
+            "px": 7.2,
+            "text": "油脂"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "少油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "中油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "多油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "少泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "极短"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "中泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "短"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "100%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "多泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "极长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          }
+        ],
+        "smallTextCount": 49,
+        "tinyTargets": [
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "is-on",
+            "w": 35,
+            "h": 21,
+            "text": "1×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "",
+            "w": 36,
+            "h": 21,
+            "text": "2×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "",
+            "w": 36,
+            "h": 21,
+            "text": "4×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 84,
+            "h": 29,
+            "text": "刚弄脏一点"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 72,
+            "h": 29,
+            "text": "日常换洗"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 84,
+            "h": 29,
+            "text": "火锅溅一身"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 72,
+            "h": 29,
+            "text": "工地搬砖"
+          },
+          {
+            "tag": "button",
+            "id": "demoBtn",
+            "cls": "chip chip-demo",
+            "w": 87,
+            "h": 29,
+            "text": "▶ 自动演示"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "cls": "",
+            "w": 127,
+            "h": 16,
+            "text": "nayooooo/FuzzyControl"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "cls": "about-link",
+            "w": 98,
+            "h": 23,
+            "text": "去 GitHub 看看 ↗"
+          }
+        ],
+        "imgs": [
+          {
+            "src": "assets/art/icon-mud.svg",
+            "complete": true,
+            "nw": 64,
+            "nh": 64,
+            "w": 31,
+            "h": 31,
+            "alt": ""
+          },
+          {
+            "src": "assets/art/icon-oil.svg",
+            "complete": true,
+            "nw": 64,
+            "nh": 64,
+            "w": 31,
+            "h": 31,
+            "alt": ""
+          },
+          {
+            "src": "assets/diagrams/memberships.png",
+            "complete": true,
+            "nw": 1763,
+            "nh": 788,
+            "w": 438,
+            "h": 186,
+            "alt": "污泥、油脂与洗涤时间的三角隶属函数曲线"
+          },
+          {
+            "src": "assets/diagrams/controller-core.jpg",
+            "complete": true,
+            "nw": 916,
+            "nh": 561,
+            "w": 438,
+            "h": 186,
+            "alt": "模糊控制器核心：模糊化、模糊推理、清晰化"
+          },
+          {
+            "src": "assets/diagrams/fit.jpg",
+            "complete": true,
+            "nw": 607,
+            "nh": 240,
+            "w": 438,
+            "h": 186,
+            "alt": "适配度示意图：激活强度与输出模糊集"
+          }
+        ],
+        "overlaps": [],
+        "key": {
+          ".hero-copy": {
+            "l": 28,
+            "t": 123,
+            "w": 953,
+            "h": 346
+          },
+          ".hero-flow": {
+            "l": 28,
+            "t": 509,
+            "w": 480,
+            "h": 297
+          },
+          ".bench": {
+            "l": 28,
+            "t": 990,
+            "w": 953,
+            "h": 1985
+          },
+          ".stage-card": {
+            "l": 28,
+            "t": 990,
+            "w": 953,
+            "h": 1270
+          },
+          ".control-card": {
+            "l": 28,
+            "t": 2286,
+            "w": 953,
+            "h": 689
+          },
+          ".reason-grid": {
+            "l": 28,
+            "t": 3111,
+            "w": 953,
+            "h": 793
+          },
+          ".rule-panel": {
+            "l": 28,
+            "t": 3111,
+            "w": 953,
+            "h": 390
+          },
+          ".defuzz-panel": {
+            "l": 28,
+            "t": 3527,
+            "w": 953,
+            "h": 377
+          },
+          ".surface-panel": {
+            "l": 28,
+            "t": 4040,
+            "w": 953,
+            "h": 717
+          },
+          "#surfaceCanvas": {
+            "l": 56,
+            "t": 4062,
+            "w": 897,
+            "h": 430
+          },
+          ".theory-grid": {
+            "l": 28,
+            "t": 4892,
+            "w": 953,
+            "h": 793
+          },
+          ".site-header .header-inner": {
+            "l": 28,
+            "t": 0,
+            "w": 953,
+            "h": 72
+          },
+          ".footer-inner": {
+            "l": 28,
+            "t": 5940,
+            "w": 953,
+            "h": 70
+          }
+        },
+        "headerH": 73,
+        "navDisplay": "flex",
+        "h1": {
+          "fs": "70.656px",
+          "w": 953,
+          "sw": 953
+        }
+      },
+      "tooltipEdges": [
+        {
+          "name": "right-edge",
+          "hidden": false,
+          "text": "污泥 50 · 油脂 100 → 41.7 min",
+          "l": 837.3203125,
+          "t": 376.375,
+          "r": 1036.6796875,
+          "b": 401.5625,
+          "w": 199.359375,
+          "h": 25.1875,
+          "cv": {
+            "l": 56,
+            "r": 953,
+            "t": 214.5625,
+            "b": 644.5625
+          },
+          "vw": 1024,
+          "vh": 768,
+          "clipL": 0,
+          "clipR": 13,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "left-edge",
+          "hidden": false,
+          "text": "污泥 50 · 油脂 0 → 11.7 min",
+          "l": 14.765625,
+          "t": 376.375,
+          "r": 201.234375,
+          "b": 401.5625,
+          "w": 186.46875,
+          "h": 25.1875,
+          "cv": {
+            "l": 56,
+            "r": 953,
+            "t": 214.5625,
+            "b": 644.5625
+          },
+          "vw": 1024,
+          "vh": 768,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "top-edge",
+          "hidden": false,
+          "text": "污泥 100 · 油脂 50 → 41.7 min",
+          "l": 422.8203125,
+          "t": 191.375,
+          "r": 622.1796875,
+          "b": 216.5625,
+          "w": 199.359375,
+          "h": 25.1875,
+          "cv": {
+            "l": 56,
+            "r": 953,
+            "t": 214.5625,
+            "b": 644.5625
+          },
+          "vw": 1024,
+          "vh": 768,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "bottom-edge",
+          "hidden": false,
+          "text": "污泥 0 · 油脂 50 → 25.0 min",
+          "l": 429.265625,
+          "t": 561.375,
+          "r": 615.734375,
+          "b": 586.5625,
+          "w": 186.46875,
+          "h": 25.1875,
+          "cv": {
+            "l": 56,
+            "r": 953,
+            "t": 214.5625,
+            "b": 644.5625
+          },
+          "vw": 1024,
+          "vh": 768,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        }
+      ]
+    },
+    {
+      "name": "768",
+      "w": 768,
+      "h": 1024,
+      "mobile": false,
+      "scan": {
+        "vw": 768,
+        "vh": 1024,
+        "docW": 753,
+        "docH": 5862,
+        "bodyW": 753,
+        "docClientW": 753,
+        "scrollbar": 15,
+        "offenders": [],
+        "clipped": [],
+        "smallText": [
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "0"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "50"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "100"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "1.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "0"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "50"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "100"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "1.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "insight-count",
+            "px": 9.5,
+            "text": "1 / 9 条激活"
+          },
+          {
+            "tag": "span",
+            "cls": "i-pct",
+            "px": 9.5,
+            "text": "100%"
+          },
+          {
+            "tag": "sub",
+            "cls": "",
+            "px": 7.2,
+            "text": "污泥"
+          },
+          {
+            "tag": "sub",
+            "cls": "",
+            "px": 7.2,
+            "text": "油脂"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "少油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "中油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "多油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "少泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "极短"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "中泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "短"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "100%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "多泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "极长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          }
+        ],
+        "smallTextCount": 49,
+        "tinyTargets": [
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "is-on",
+            "w": 35,
+            "h": 21,
+            "text": "1×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "",
+            "w": 36,
+            "h": 21,
+            "text": "2×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "",
+            "w": 36,
+            "h": 21,
+            "text": "4×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 84,
+            "h": 29,
+            "text": "刚弄脏一点"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 72,
+            "h": 29,
+            "text": "日常换洗"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 84,
+            "h": 29,
+            "text": "火锅溅一身"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 72,
+            "h": 29,
+            "text": "工地搬砖"
+          },
+          {
+            "tag": "button",
+            "id": "demoBtn",
+            "cls": "chip chip-demo",
+            "w": 87,
+            "h": 29,
+            "text": "▶ 自动演示"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "cls": "",
+            "w": 127,
+            "h": 16,
+            "text": "nayooooo/FuzzyControl"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "cls": "about-link",
+            "w": 98,
+            "h": 23,
+            "text": "去 GitHub 看看 ↗"
+          }
+        ],
+        "imgs": [
+          {
+            "src": "assets/art/icon-mud.svg",
+            "complete": true,
+            "nw": 64,
+            "nh": 64,
+            "w": 31,
+            "h": 31,
+            "alt": ""
+          },
+          {
+            "src": "assets/art/icon-oil.svg",
+            "complete": true,
+            "nw": 64,
+            "nh": 64,
+            "w": 31,
+            "h": 31,
+            "alt": ""
+          },
+          {
+            "src": "assets/diagrams/memberships.png",
+            "complete": true,
+            "nw": 1763,
+            "nh": 788,
+            "w": 310,
+            "h": 186,
+            "alt": "污泥、油脂与洗涤时间的三角隶属函数曲线"
+          },
+          {
+            "src": "assets/diagrams/controller-core.jpg",
+            "complete": true,
+            "nw": 916,
+            "nh": 561,
+            "w": 310,
+            "h": 186,
+            "alt": "模糊控制器核心：模糊化、模糊推理、清晰化"
+          },
+          {
+            "src": "assets/diagrams/fit.jpg",
+            "complete": true,
+            "nw": 607,
+            "nh": 240,
+            "w": 310,
+            "h": 186,
+            "alt": "适配度示意图：激活强度与输出模糊集"
+          }
+        ],
+        "overlaps": [],
+        "key": {
+          ".hero-copy": {
+            "l": 28,
+            "t": 123,
+            "w": 697,
+            "h": 310
+          },
+          ".hero-flow": {
+            "l": 28,
+            "t": 473,
+            "w": 480,
+            "h": 297
+          },
+          ".bench": {
+            "l": 28,
+            "t": 983,
+            "w": 697,
+            "h": 1695
+          },
+          ".stage-card": {
+            "l": 28,
+            "t": 983,
+            "w": 697,
+            "h": 980
+          },
+          ".control-card": {
+            "l": 28,
+            "t": 1989,
+            "w": 697,
+            "h": 689
+          },
+          ".reason-grid": {
+            "l": 28,
+            "t": 2843,
+            "w": 697,
+            "h": 812
+          },
+          ".rule-panel": {
+            "l": 28,
+            "t": 2843,
+            "w": 697,
+            "h": 409
+          },
+          ".defuzz-panel": {
+            "l": 28,
+            "t": 3278,
+            "w": 697,
+            "h": 377
+          },
+          ".surface-panel": {
+            "l": 28,
+            "t": 3819,
+            "w": 697,
+            "h": 717
+          },
+          "#surfaceCanvas": {
+            "l": 56,
+            "t": 3841,
+            "w": 641,
+            "h": 430
+          },
+          ".theory-grid": {
+            "l": 28,
+            "t": 4700,
+            "w": 697,
+            "h": 836
+          },
+          ".site-header .header-inner": {
+            "l": 28,
+            "t": 0,
+            "w": 697,
+            "h": 72
+          },
+          ".footer-inner": {
+            "l": 28,
+            "t": 5792,
+            "w": 697,
+            "h": 70
+          }
+        },
+        "headerH": 73,
+        "navDisplay": "flex",
+        "h1": {
+          "fs": "52.992px",
+          "w": 697,
+          "sw": 697
+        }
+      },
+      "tooltipEdges": [
+        {
+          "name": "right-edge",
+          "hidden": false,
+          "text": "污泥 50 · 油脂 100 → 41.7 min",
+          "l": 581.3203125,
+          "t": 505.046875,
+          "r": 780.6796875,
+          "b": 530.234375,
+          "w": 199.359375,
+          "h": 25.1875,
+          "cv": {
+            "l": 56,
+            "r": 697,
+            "t": 343.234375,
+            "b": 773.234375
+          },
+          "vw": 768,
+          "vh": 1024,
+          "clipL": 0,
+          "clipR": 13,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "left-edge",
+          "hidden": false,
+          "text": "污泥 50 · 油脂 0 → 11.7 min",
+          "l": 14.765625,
+          "t": 505.046875,
+          "r": 201.234375,
+          "b": 530.234375,
+          "w": 186.46875,
+          "h": 25.1875,
+          "cv": {
+            "l": 56,
+            "r": 697,
+            "t": 343.234375,
+            "b": 773.234375
+          },
+          "vw": 768,
+          "vh": 1024,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "top-edge",
+          "hidden": false,
+          "text": "污泥 100 · 油脂 50 → 41.7 min",
+          "l": 294.8203125,
+          "t": 320.046875,
+          "r": 494.1796875,
+          "b": 345.234375,
+          "w": 199.359375,
+          "h": 25.1875,
+          "cv": {
+            "l": 56,
+            "r": 697,
+            "t": 343.234375,
+            "b": 773.234375
+          },
+          "vw": 768,
+          "vh": 1024,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "bottom-edge",
+          "hidden": false,
+          "text": "污泥 0 · 油脂 50 → 25.0 min",
+          "l": 301.265625,
+          "t": 690.046875,
+          "r": 487.734375,
+          "b": 715.234375,
+          "w": 186.46875,
+          "h": 25.1875,
+          "cv": {
+            "l": 56,
+            "r": 697,
+            "t": 343.234375,
+            "b": 773.234375
+          },
+          "vw": 768,
+          "vh": 1024,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        }
+      ]
+    },
+    {
+      "name": "390",
+      "w": 390,
+      "h": 844,
+      "mobile": true,
+      "scan": {
+        "vw": 390,
+        "vh": 844,
+        "docW": 390,
+        "docH": 6551,
+        "bodyW": 390,
+        "docClientW": 390,
+        "scrollbar": 0,
+        "offenders": [],
+        "clipped": [],
+        "smallText": [
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "0"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "50"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "100"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "1.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "0"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "50"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "px": 9.5,
+            "text": "100"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "1.00"
+          },
+          {
+            "tag": "span",
+            "cls": "mem-val",
+            "px": 9.5,
+            "text": "0.00"
+          },
+          {
+            "tag": "span",
+            "cls": "insight-count",
+            "px": 9.5,
+            "text": "1 / 9 条激活"
+          },
+          {
+            "tag": "span",
+            "cls": "i-pct",
+            "px": 9.5,
+            "text": "100%"
+          },
+          {
+            "tag": "sub",
+            "cls": "",
+            "px": 7.2,
+            "text": "污泥"
+          },
+          {
+            "tag": "sub",
+            "cls": "",
+            "px": 7.2,
+            "text": "油脂"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "少油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "中油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "多油"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "少泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "极短"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "中泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "短"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "100%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "small",
+            "cls": "",
+            "px": 9,
+            "text": "多泥"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "中"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-cn",
+            "px": 9.5,
+            "text": "极长"
+          },
+          {
+            "tag": "span",
+            "cls": "rc-act",
+            "px": 9.5,
+            "text": "0%"
+          }
+        ],
+        "smallTextCount": 49,
+        "tinyTargets": [
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "is-on",
+            "w": 35,
+            "h": 21,
+            "text": "1×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "",
+            "w": 36,
+            "h": 21,
+            "text": "2×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "",
+            "w": 36,
+            "h": 21,
+            "text": "4×"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 84,
+            "h": 29,
+            "text": "刚弄脏一点"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 72,
+            "h": 29,
+            "text": "日常换洗"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 84,
+            "h": 29,
+            "text": "火锅溅一身"
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "w": 72,
+            "h": 29,
+            "text": "工地搬砖"
+          },
+          {
+            "tag": "button",
+            "id": "demoBtn",
+            "cls": "chip chip-demo",
+            "w": 87,
+            "h": 29,
+            "text": "▶ 自动演示"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "cls": "",
+            "w": 127,
+            "h": 16,
+            "text": "nayooooo/FuzzyControl"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "cls": "about-link",
+            "w": 98,
+            "h": 23,
+            "text": "去 GitHub 看看 ↗"
+          }
+        ],
+        "imgs": [
+          {
+            "src": "assets/art/icon-mud.svg",
+            "complete": true,
+            "nw": 64,
+            "nh": 64,
+            "w": 31,
+            "h": 31,
+            "alt": ""
+          },
+          {
+            "src": "assets/art/icon-oil.svg",
+            "complete": true,
+            "nw": 64,
+            "nh": 64,
+            "w": 31,
+            "h": 31,
+            "alt": ""
+          },
+          {
+            "src": "assets/diagrams/memberships.png",
+            "complete": true,
+            "nw": 1763,
+            "nh": 788,
+            "w": 334,
+            "h": 186,
+            "alt": "污泥、油脂与洗涤时间的三角隶属函数曲线"
+          },
+          {
+            "src": "assets/diagrams/controller-core.jpg",
+            "complete": true,
+            "nw": 916,
+            "nh": 561,
+            "w": 334,
+            "h": 186,
+            "alt": "模糊控制器核心：模糊化、模糊推理、清晰化"
+          },
+          {
+            "src": "assets/diagrams/fit.jpg",
+            "complete": true,
+            "nw": 607,
+            "nh": 240,
+            "w": 334,
+            "h": 186,
+            "alt": "适配度示意图：激活强度与输出模糊集"
+          }
+        ],
+        "overlaps": [],
+        "key": {
+          ".hero-copy": {
+            "l": 14,
+            "t": 113,
+            "w": 362,
+            "h": 361
+          },
+          ".hero-flow": {
+            "l": 14,
+            "t": 514,
+            "w": 351,
+            "h": 288
+          },
+          ".bench": {
+            "l": 14,
+            "t": 1057,
+            "w": 362,
+            "h": 1465
+          },
+          ".stage-card": {
+            "l": 14,
+            "t": 1057,
+            "w": 362,
+            "h": 689
+          },
+          ".control-card": {
+            "l": 14,
+            "t": 1772,
+            "w": 362,
+            "h": 750
+          },
+          ".reason-grid": {
+            "l": 14,
+            "t": 2720,
+            "w": 362,
+            "h": 883
+          },
+          ".rule-panel": {
+            "l": 14,
+            "t": 2720,
+            "w": 362,
+            "h": 428
+          },
+          ".defuzz-panel": {
+            "l": 14,
+            "t": 3174,
+            "w": 362,
+            "h": 429
+          },
+          ".surface-panel": {
+            "l": 14,
+            "t": 3800,
+            "w": 362,
+            "h": 703
+          },
+          "#surfaceCanvas": {
+            "l": 30,
+            "t": 3816,
+            "w": 330,
+            "h": 330
+          },
+          ".theory-grid": {
+            "l": 14,
+            "t": 4735,
+            "w": 362,
+            "h": 1266
+          },
+          ".site-header .header-inner": {
+            "l": 14,
+            "t": 0,
+            "w": 362,
+            "h": 62
+          },
+          ".footer-inner": {
+            "l": 14,
+            "t": 6422,
+            "w": 362,
+            "h": 128
+          }
+        },
+        "headerH": 63,
+        "navDisplay": "none",
+        "h1": {
+          "fs": "50.7px",
+          "w": 362,
+          "sw": 362
+        }
+      },
+      "tooltipEdges": [
+        {
+          "name": "right-edge",
+          "hidden": false,
+          "text": "污泥 50 · 油脂 100 → 41.7 min",
+          "l": 250.3203125,
+          "t": 414.4375,
+          "r": 449.6796875,
+          "b": 439.625,
+          "w": 199.359375,
+          "h": 25.1875,
+          "cv": {
+            "l": 30,
+            "r": 360,
+            "t": 303.125,
+            "b": 633.125
+          },
+          "vw": 450,
+          "vh": 974,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "left-edge",
+          "hidden": false,
+          "text": "污泥 50 · 油脂 0 → 11.7 min",
+          "l": -21.234375,
+          "t": 414.4375,
+          "r": 165.234375,
+          "b": 439.625,
+          "w": 186.46875,
+          "h": 25.1875,
+          "cv": {
+            "l": 30,
+            "r": 360,
+            "t": 303.125,
+            "b": 633.125
+          },
+          "vw": 390,
+          "vh": 844,
+          "clipL": 21,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "top-edge",
+          "hidden": false,
+          "text": "污泥 100 · 油脂 50 → 41.7 min",
+          "l": 111.3203125,
+          "t": 275.9375,
+          "r": 310.6796875,
+          "b": 301.125,
+          "w": 199.359375,
+          "h": 25.1875,
+          "cv": {
+            "l": 30,
+            "r": 360,
+            "t": 303.125,
+            "b": 633.125
+          },
+          "vw": 390,
+          "vh": 844,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        },
+        {
+          "name": "bottom-edge",
+          "hidden": false,
+          "text": "污泥 0 · 油脂 50 → 25.0 min",
+          "l": 117.765625,
+          "t": 552.9375,
+          "r": 304.234375,
+          "b": 578.125,
+          "w": 186.46875,
+          "h": 25.1875,
+          "cv": {
+            "l": 30,
+            "r": 360,
+            "t": 303.125,
+            "b": 633.125
+          },
+          "vw": 390,
+          "vh": 844,
+          "clipL": 0,
+          "clipR": 0,
+          "clipT": 0,
+          "clipB": 0
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "group": "responsive-1440",
+      "name": "no document-level horizontal overflow (scrollWidth <= innerWidth)",
+      "ok": true,
+      "detail": {
+        "docW": 1425,
+        "vw": 1440,
+        "bodyW": 1425,
+        "clientW": 1425
+      }
+    },
+    {
+      "group": "responsive-1440",
+      "name": "all images loaded (complete, naturalWidth>0, rendered >0)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-1440",
+      "name": "no main-block overlap",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-1440",
+      "name": "no unexpected viewport-horizontal element overflow",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-1440",
+      "name": "no clipped text (except allowed ellipsis cases)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-1024",
+      "name": "no document-level horizontal overflow (scrollWidth <= innerWidth)",
+      "ok": true,
+      "detail": {
+        "docW": 1009,
+        "vw": 1024,
+        "bodyW": 1009,
+        "clientW": 1009
+      }
+    },
+    {
+      "group": "responsive-1024",
+      "name": "all images loaded (complete, naturalWidth>0, rendered >0)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-1024",
+      "name": "no main-block overlap",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-1024",
+      "name": "no unexpected viewport-horizontal element overflow",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-1024",
+      "name": "no clipped text (except allowed ellipsis cases)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-768",
+      "name": "no document-level horizontal overflow (scrollWidth <= innerWidth)",
+      "ok": true,
+      "detail": {
+        "docW": 753,
+        "vw": 768,
+        "bodyW": 753,
+        "clientW": 753
+      }
+    },
+    {
+      "group": "responsive-768",
+      "name": "all images loaded (complete, naturalWidth>0, rendered >0)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-768",
+      "name": "no main-block overlap",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-768",
+      "name": "no unexpected viewport-horizontal element overflow",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-768",
+      "name": "no clipped text (except allowed ellipsis cases)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-390",
+      "name": "no document-level horizontal overflow (scrollWidth <= innerWidth)",
+      "ok": true,
+      "detail": {
+        "docW": 390,
+        "vw": 390,
+        "bodyW": 390,
+        "clientW": 390
+      }
+    },
+    {
+      "group": "responsive-390",
+      "name": "all images loaded (complete, naturalWidth>0, rendered >0)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-390",
+      "name": "no main-block overlap",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-390",
+      "name": "no unexpected viewport-horizontal element overflow",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "responsive-390",
+      "name": "no clipped text (except allowed ellipsis cases)",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "notes": [
+    {
+      "vp": "1440",
+      "clippedCount": 0,
+      "offenders": 0,
+      "smallTextCount": 49,
+      "tinyTargets": 10
+    },
+    {
+      "vp": "1024",
+      "clippedCount": 0,
+      "offenders": 0,
+      "smallTextCount": 49,
+      "tinyTargets": 10
+    },
+    {
+      "vp": "768",
+      "clippedCount": 0,
+      "offenders": 0,
+      "smallTextCount": 49,
+      "tinyTargets": 10
+    },
+    {
+      "vp": "390",
+      "clippedCount": 0,
+      "offenders": 0,
+      "smallTextCount": 49,
+      "tinyTargets": 10
+    }
+  ],
+  "shots": [
+    "qa-1440.png",
+    "qa-1440-full.png",
+    "qa-1024.png",
+    "qa-1024-full.png",
+    "qa-768.png",
+    "qa-768-full.png",
+    "qa-390.png",
+    "qa-390-full.png"
+  ],
+  "diag": {
+    "console": [],
+    "exceptions": [],
+    "log": [],
+    "loadingFailed": []
+  },
+  "summary": {
+    "pass": 20,
+    "fail": 0,
+    "total": 20
+  },
+  "finishedAt": "2026-12-26T04:34:14.085Z"
+}

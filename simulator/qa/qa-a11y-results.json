@@ -1,0 +1,1794 @@
+{
+  "startedAt": "2026-12-26T04:40:50.108Z",
+  "checks": [
+    {
+      "group": "a11y-structure",
+      "name": "lang=zh-CN, title, viewport meta present",
+      "ok": true,
+      "detail": [
+        "zh-CN",
+        "FuzzyWash · 模糊洗衣实验室",
+        "width=device-width, initial-scale=1"
+      ]
+    },
+    {
+      "group": "a11y-structure",
+      "name": "exactly one h1; heading levels never skip",
+      "ok": true,
+      "detail": {
+        "h1Count": 1,
+        "skipped": [],
+        "headings": [
+          {
+            "tag": "H1",
+            "level": 1,
+            "id": "hero-title",
+            "text": "这缸衣服， 该洗多久？"
+          },
+          {
+            "tag": "H2",
+            "level": 2,
+            "id": "simulator-title",
+            "text": "拧旋钮，马上看答案"
+          },
+          {
+            "tag": "H3",
+            "level": 3,
+            "id": "",
+            "text": "污泥 sludge"
+          },
+          {
+            "tag": "H3",
+            "level": 3,
+            "id": "",
+            "text": "油脂 grease"
+          },
+          {
+            "tag": "H2",
+            "level": 2,
+            "id": "reasoning-title",
+            "text": "一次判断，两步看懂"
+          },
+          {
+            "tag": "H3",
+            "level": 3,
+            "id": "rule-panel-title",
+            "text": "规则激活矩阵"
+          },
+          {
+            "tag": "H3",
+            "level": 3,
+            "id": "defuzz-panel-title",
+            "text": "Mamdani 合成 + 面积中心"
+          },
+          {
+            "tag": "H2",
+            "level": 2,
+            "id": "surface-title",
+            "text": "101×101 个输入，一眼看全"
+          },
+          {
+            "tag": "H2",
+            "level": 2,
+            "id": "theory-title",
+            "text": "把「好像有点脏」翻译成分钟"
+          },
+          {
+            "tag": "H3",
+            "level": 3,
+            "id": "",
+            "text": "模糊化 fuzzify"
+          },
+          {
+            "tag": "H3",
+            "level": 3,
+            "id": "",
+            "text": "模糊推理 infer"
+          },
+          {
+            "tag": "H3",
+            "level": 3,
+            "id": "",
+            "text": "清晰化 defuzzify"
+          },
+          {
+            "tag": "H3",
+            "level": 3,
+            "id": "",
+            "text": "关于这个库"
+          }
+        ]
+      }
+    },
+    {
+      "group": "a11y-structure",
+      "name": "no duplicate ids",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "a11y-structure",
+      "name": "all aria-labelledby/describedby/controls/for references resolve",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "a11y-structure",
+      "name": "all <img> have alt; 3 diagram images have descriptive alt; icons decorative alt=\"\"",
+      "ok": true,
+      "detail": [
+        {
+          "src": "assets/art/icon-mud.svg",
+          "alt": "",
+          "hasAlt": true,
+          "altLen": 0,
+          "role": null,
+          "w": 31
+        },
+        {
+          "src": "assets/art/icon-oil.svg",
+          "alt": "",
+          "hasAlt": true,
+          "altLen": 0,
+          "role": null,
+          "w": 31
+        },
+        {
+          "src": "assets/diagrams/memberships.png",
+          "alt": "污泥、油脂与洗涤时间的三角隶属函数曲线",
+          "hasAlt": true,
+          "altLen": 19,
+          "role": null,
+          "w": 371
+        },
+        {
+          "src": "assets/diagrams/controller-core.jpg",
+          "alt": "模糊控制器核心：模糊化、模糊推理、清晰化",
+          "hasAlt": true,
+          "altLen": 20,
+          "role": null,
+          "w": 371
+        },
+        {
+          "src": "assets/diagrams/fit.jpg",
+          "alt": "适配度示意图：激活强度与输出模糊集",
+          "hasAlt": true,
+          "altLen": 17,
+          "role": null,
+          "w": 371
+        }
+      ]
+    },
+    {
+      "group": "a11y-structure",
+      "name": "both sliders have aria-label; min/max/step correct; no <label for> used",
+      "ok": true,
+      "detail": [
+        {
+          "tag": "INPUT",
+          "id": "sludgeRange",
+          "type": "range",
+          "min": "0",
+          "max": "100",
+          "step": "1",
+          "value": "50",
+          "ariaLabel": "污泥 sludge，0 到 100",
+          "labels": 0,
+          "ariaValueText": null
+        },
+        {
+          "tag": "INPUT",
+          "id": "greaseRange",
+          "type": "range",
+          "min": "0",
+          "max": "100",
+          "step": "1",
+          "value": "50",
+          "ariaLabel": "油脂 grease，0 到 100",
+          "labels": 0,
+          "ariaValueText": null
+        }
+      ]
+    },
+    {
+      "group": "a11y-structure",
+      "name": "all buttons have non-empty accessible text/name",
+      "ok": true,
+      "detail": {
+        "count": 10,
+        "noName": []
+      }
+    },
+    {
+      "group": "a11y-structure",
+      "name": "all links have accessible names and # targets exist",
+      "ok": true,
+      "detail": {
+        "noName": [],
+        "badHash": []
+      }
+    },
+    {
+      "group": "a11y-structure",
+      "name": "external links use target=_blank + rel=noopener",
+      "ok": true,
+      "detail": [
+        {
+          "text": "FuzzyControl ↗",
+          "href": "https://github.com/nayooooo/FuzzyControl",
+          "target": "_blank",
+          "rel": "noopener",
+          "hashOk": null
+        },
+        {
+          "text": "nayooooo/FuzzyControl",
+          "href": "https://github.com/nayooooo/FuzzyControl",
+          "target": "_blank",
+          "rel": "noopener",
+          "hashOk": null
+        },
+        {
+          "text": "去 GitHub 看看 ↗",
+          "href": "https://github.com/nayooooo/FuzzyControl",
+          "target": "_blank",
+          "rel": "noopener",
+          "hashOk": null
+        }
+      ]
+    },
+    {
+      "group": "a11y-structure",
+      "name": "single main landmark; header/nav/footer landmarks present",
+      "ok": true,
+      "detail": [
+        {
+          "tag": "HEADER",
+          "id": "",
+          "ariaLabel": null
+        },
+        {
+          "tag": "NAV",
+          "id": "",
+          "ariaLabel": "页面导航"
+        },
+        {
+          "tag": "MAIN",
+          "id": "top",
+          "ariaLabel": null
+        },
+        {
+          "tag": "HEADER",
+          "id": "",
+          "ariaLabel": null
+        },
+        {
+          "tag": "HEADER",
+          "id": "",
+          "ariaLabel": null
+        },
+        {
+          "tag": "HEADER",
+          "id": "",
+          "ariaLabel": null
+        },
+        {
+          "tag": "HEADER",
+          "id": "",
+          "ariaLabel": null
+        },
+        {
+          "tag": "FOOTER",
+          "id": "",
+          "ariaLabel": null
+        },
+        {
+          "tag": "NAV",
+          "id": "",
+          "ariaLabel": "页脚导航"
+        }
+      ]
+    },
+    {
+      "group": "a11y-structure",
+      "name": "no positive tabindex; no focusable inside aria-hidden",
+      "ok": true,
+      "detail": {
+        "tabindexPos": [],
+        "hiddenFocusable": []
+      }
+    },
+    {
+      "group": "a11y-structure",
+      "name": "canvas have role=img + aria-label",
+      "ok": true,
+      "detail": [
+        {
+          "id": "defuzzCanvas",
+          "role": "img",
+          "label": "Mamdani 合成隶属度曲线：面积中心 25.0 分钟"
+        },
+        {
+          "id": "surfaceCanvas",
+          "role": "img",
+          "label": "污泥与油脂输入对应的洗涤时间控制面热力图"
+        }
+      ]
+    },
+    {
+      "group": "a11y-structure",
+      "name": "aria-live region exists for rule insight",
+      "ok": true,
+      "detail": [
+        {
+          "id": "insight",
+          "live": "polite",
+          "atomic": null,
+          "text": "当前最卖力的规则 1 / 9 条激活 污泥-MD ∧ 油脂-MG → 时间-M 100% 其余 8 条规则激活度为 0，"
+        }
+      ]
+    },
+    {
+      "group": "a11y-structure",
+      "name": "FIXED: rule table has 4 role=row wrappers (1 header + 3 data), 9 cells with aria-rowindex/colindex, aria-rowcount/colcount=4",
+      "ok": true,
+      "detail": {
+        "tableDirectRoles": [
+          "row",
+          "row",
+          "row",
+          "row"
+        ],
+        "tableRows": 4,
+        "tableRowWrapCount": 4,
+        "aria": [
+          "4",
+          "4"
+        ],
+        "cells": [
+          "2:2",
+          "2:3",
+          "2:4",
+          "3:2",
+          "3:3",
+          "3:4",
+          "4:2",
+          "4:3",
+          "4:4"
+        ],
+        "heads": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "group": "a11y-ax",
+      "name": "every AX button has a non-empty accessible name",
+      "ok": true,
+      "detail": [
+        {
+          "name": "重置",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          }
+        },
+        {
+          "name": "开始洗涤",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          }
+        },
+        {
+          "name": "1×",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "true"
+          }
+        },
+        {
+          "name": "2×",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          }
+        },
+        {
+          "name": "4×",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          }
+        },
+        {
+          "name": "刚弄脏一点",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          }
+        },
+        {
+          "name": "日常换洗",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          }
+        },
+        {
+          "name": "火锅溅一身",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          }
+        },
+        {
+          "name": "工地搬砖",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          }
+        },
+        {
+          "name": "▶ 自动演示",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          }
+        }
+      ]
+    },
+    {
+      "group": "a11y-ax",
+      "name": "2 sliders exposed with names + values in AX tree",
+      "ok": true,
+      "detail": [
+        {
+          "name": "污泥 sludge，0 到 100",
+          "value": 50,
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "settable": true,
+            "orientation": "horizontal",
+            "valuemin": 0,
+            "valuemax": 100,
+            "valuetext": "50"
+          }
+        },
+        {
+          "name": "油脂 grease，0 到 100",
+          "value": 50,
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "settable": true,
+            "orientation": "horizontal",
+            "valuemin": 0,
+            "valuemax": 100,
+            "valuetext": "50"
+          }
+        }
+      ]
+    },
+    {
+      "group": "a11y-ax",
+      "name": "progressbar exposed with name 洗涤进度 and value 0",
+      "ok": true,
+      "detail": [
+        {
+          "name": "洗涤进度",
+          "value": 0,
+          "props": {
+            "valuemin": 0,
+            "valuemax": 100,
+            "valuetext": ""
+          }
+        }
+      ]
+    },
+    {
+      "group": "a11y-ax",
+      "name": "AX tree exposes rule table → 4 rows → headers/cells",
+      "ok": true,
+      "detail": {
+        "name": "3×3 规则激活矩阵",
+        "childRoles": [
+          "row:",
+          "row:",
+          "row:",
+          "row:"
+        ]
+      }
+    },
+    {
+      "group": "a11y-ax",
+      "name": "all 3 diagram + 2 icons + washer exposed as images (5 imgs + washer + canvases)",
+      "ok": true,
+      "detail": [
+        {
+          "name": "滚筒洗衣机插画：圆窗里有水波、翻滚的衣物与泡泡，LED 屏显示预计洗涤时间。"
+        },
+        {
+          "name": "Mamdani 合成隶属度曲线：面积中心 25.0 分钟"
+        },
+        {
+          "name": "污泥与油脂输入对应的洗涤时间控制面热力图"
+        },
+        {
+          "name": "污泥、油脂与洗涤时间的三角隶属函数曲线"
+        },
+        {
+          "name": "模糊控制器核心：模糊化、模糊推理、清晰化"
+        },
+        {
+          "name": "适配度示意图：激活强度与输出模糊集"
+        }
+      ]
+    },
+    {
+      "group": "a11y-state",
+      "name": "FIXED: selected chip + active speed exposed as aria-pressed=true in AX tree (and others false)",
+      "ok": true,
+      "detail": {
+        "pressedInfo": [
+          {
+            "name": "2×",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "focused": true,
+              "pressed": "true"
+            }
+          },
+          {
+            "name": "1×",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "pressed": "false"
+            }
+          },
+          {
+            "name": "火锅溅一身",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "pressed": "true"
+            }
+          },
+          {
+            "name": "日常换洗",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "pressed": "false"
+            }
+          },
+          {
+            "name": "▶ 自动演示",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "pressed": "false"
+            }
+          }
+        ],
+        "domPressed": [
+          {
+            "name": "1×",
+            "pressed": "false",
+            "cls": ""
+          },
+          {
+            "name": "2×",
+            "pressed": "true",
+            "cls": "is-on"
+          },
+          {
+            "name": "4×",
+            "pressed": "false",
+            "cls": ""
+          },
+          {
+            "name": "刚弄脏一点",
+            "pressed": "false",
+            "cls": "chip"
+          },
+          {
+            "name": "日常换洗",
+            "pressed": "false",
+            "cls": "chip"
+          },
+          {
+            "name": "火锅溅一身",
+            "pressed": "true",
+            "cls": "chip is-active"
+          },
+          {
+            "name": "工地搬砖",
+            "pressed": "false",
+            "cls": "chip"
+          }
+        ]
+      }
+    },
+    {
+      "group": "a11y-keyboard",
+      "name": "Tab order reaches all 22 focusable elements then cycles",
+      "ok": true,
+      "detail": {
+        "uniq": 23,
+        "expected": 22,
+        "seen": [
+          "跳到模拟器",
+          "FuzzyWa h 首页",
+          "模拟器",
+          "推理过程",
+          "控制面",
+          "原理",
+          "FuzzyControl\n↗",
+          "1×",
+          "2×",
+          "4×",
+          "resetBtn",
+          "sludgeRange",
+          "greaseRange",
+          "刚弄脏一点",
+          "日常换洗",
+          "火锅溅一身",
+          "工地搬砖",
+          "demoBtn",
+          "startBtn",
+          "规则库 / RULES 那 9 条 IF-THEN 规则长什么样？\n▾",
+          "nayooooo/FuzzyControl",
+          "去 GitHub 看看 ↗",
+          "BODY"
+        ]
+      }
+    },
+    {
+      "group": "a11y-keyboard",
+      "name": "every tabbed element shows :focus-visible and a solid outline >= 2px",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "group": "a11y-keyboard",
+      "name": "first Tab lands on skip-link, then brand link",
+      "ok": true,
+      "detail": [
+        {
+          "tag": "A",
+          "id": "",
+          "text": "跳到模拟器",
+          "fv": true,
+          "outline": "solid 3px",
+          "top": -2,
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "text": "FuzzyWa h 首页",
+          "fv": true,
+          "outline": "solid 3px",
+          "top": 17,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "group": "a11y-keyboard",
+      "name": "skip link is first tab stop and moves focus/log to #simulator",
+      "ok": true,
+      "detail": {
+        "sk1": {
+          "id": "",
+          "text": "跳到模拟器"
+        },
+        "sk2": {
+          "hash": "#simulator",
+          "y": 509,
+          "active": "BODY"
+        }
+      }
+    },
+    {
+      "group": "a11y-keyboard",
+      "name": "Tab after skip link lands inside #simulator",
+      "ok": true,
+      "detail": {
+        "id": "",
+        "ok": true,
+        "text": "1×"
+      }
+    },
+    {
+      "group": "a11y-keyboard",
+      "name": "rules <details> opens via keyboard Enter and shows 9-rule code block",
+      "ok": true,
+      "detail": {
+        "open": true,
+        "preH": 215,
+        "preSW": 613,
+        "preCW": 613
+      }
+    }
+  ],
+  "notes": [],
+  "shots": [],
+  "dom": {
+    "lang": "zh-CN",
+    "title": "FuzzyWash · 模糊洗衣实验室",
+    "metaViewport": "width=device-width, initial-scale=1",
+    "dupIds": [],
+    "missingRefs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "level": 1,
+        "id": "hero-title",
+        "text": "这缸衣服， 该洗多久？"
+      },
+      {
+        "tag": "H2",
+        "level": 2,
+        "id": "simulator-title",
+        "text": "拧旋钮，马上看答案"
+      },
+      {
+        "tag": "H3",
+        "level": 3,
+        "id": "",
+        "text": "污泥 sludge"
+      },
+      {
+        "tag": "H3",
+        "level": 3,
+        "id": "",
+        "text": "油脂 grease"
+      },
+      {
+        "tag": "H2",
+        "level": 2,
+        "id": "reasoning-title",
+        "text": "一次判断，两步看懂"
+      },
+      {
+        "tag": "H3",
+        "level": 3,
+        "id": "rule-panel-title",
+        "text": "规则激活矩阵"
+      },
+      {
+        "tag": "H3",
+        "level": 3,
+        "id": "defuzz-panel-title",
+        "text": "Mamdani 合成 + 面积中心"
+      },
+      {
+        "tag": "H2",
+        "level": 2,
+        "id": "surface-title",
+        "text": "101×101 个输入，一眼看全"
+      },
+      {
+        "tag": "H2",
+        "level": 2,
+        "id": "theory-title",
+        "text": "把「好像有点脏」翻译成分钟"
+      },
+      {
+        "tag": "H3",
+        "level": 3,
+        "id": "",
+        "text": "模糊化 fuzzify"
+      },
+      {
+        "tag": "H3",
+        "level": 3,
+        "id": "",
+        "text": "模糊推理 infer"
+      },
+      {
+        "tag": "H3",
+        "level": 3,
+        "id": "",
+        "text": "清晰化 defuzzify"
+      },
+      {
+        "tag": "H3",
+        "level": 3,
+        "id": "",
+        "text": "关于这个库"
+      }
+    ],
+    "skippedHeadings": [],
+    "imgs": [
+      {
+        "src": "assets/art/icon-mud.svg",
+        "alt": "",
+        "hasAlt": true,
+        "altLen": 0,
+        "role": null,
+        "w": 31
+      },
+      {
+        "src": "assets/art/icon-oil.svg",
+        "alt": "",
+        "hasAlt": true,
+        "altLen": 0,
+        "role": null,
+        "w": 31
+      },
+      {
+        "src": "assets/diagrams/memberships.png",
+        "alt": "污泥、油脂与洗涤时间的三角隶属函数曲线",
+        "hasAlt": true,
+        "altLen": 19,
+        "role": null,
+        "w": 371
+      },
+      {
+        "src": "assets/diagrams/controller-core.jpg",
+        "alt": "模糊控制器核心：模糊化、模糊推理、清晰化",
+        "hasAlt": true,
+        "altLen": 20,
+        "role": null,
+        "w": 371
+      },
+      {
+        "src": "assets/diagrams/fit.jpg",
+        "alt": "适配度示意图：激活强度与输出模糊集",
+        "hasAlt": true,
+        "altLen": 17,
+        "role": null,
+        "w": 371
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "INPUT",
+        "id": "sludgeRange",
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "step": "1",
+        "value": "50",
+        "ariaLabel": "污泥 sludge，0 到 100",
+        "labels": 0,
+        "ariaValueText": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "greaseRange",
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "step": "1",
+        "value": "50",
+        "ariaLabel": "油脂 grease，0 到 100",
+        "labels": 0,
+        "ariaValueText": null
+      }
+    ],
+    "buttons": [
+      {
+        "id": "",
+        "text": "1×",
+        "ariaPressed": "true",
+        "ariaExpanded": null,
+        "disabled": false
+      },
+      {
+        "id": "",
+        "text": "2×",
+        "ariaPressed": "false",
+        "ariaExpanded": null,
+        "disabled": false
+      },
+      {
+        "id": "",
+        "text": "4×",
+        "ariaPressed": "false",
+        "ariaExpanded": null,
+        "disabled": false
+      },
+      {
+        "id": "resetBtn",
+        "text": "重置",
+        "ariaPressed": null,
+        "ariaExpanded": null,
+        "disabled": false
+      },
+      {
+        "id": "",
+        "text": "刚弄脏一点",
+        "ariaPressed": "false",
+        "ariaExpanded": null,
+        "disabled": false
+      },
+      {
+        "id": "",
+        "text": "日常换洗",
+        "ariaPressed": "false",
+        "ariaExpanded": null,
+        "disabled": false
+      },
+      {
+        "id": "",
+        "text": "火锅溅一身",
+        "ariaPressed": "false",
+        "ariaExpanded": null,
+        "disabled": false
+      },
+      {
+        "id": "",
+        "text": "工地搬砖",
+        "ariaPressed": "false",
+        "ariaExpanded": null,
+        "disabled": false
+      },
+      {
+        "id": "demoBtn",
+        "text": "▶ 自动演示",
+        "ariaPressed": "false",
+        "ariaExpanded": null,
+        "disabled": false
+      },
+      {
+        "id": "startBtn",
+        "text": "开始洗涤 →",
+        "ariaPressed": null,
+        "ariaExpanded": null,
+        "disabled": false
+      }
+    ],
+    "noNameButtons": [],
+    "links": [
+      {
+        "text": "跳到模拟器",
+        "href": "#simulator",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      },
+      {
+        "text": "FuzzyWash 首页",
+        "href": "#top",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      },
+      {
+        "text": "模拟器",
+        "href": "#simulator",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      },
+      {
+        "text": "推理过程",
+        "href": "#reasoning",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      },
+      {
+        "text": "控制面",
+        "href": "#surface",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      },
+      {
+        "text": "原理",
+        "href": "#theory",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      },
+      {
+        "text": "FuzzyControl ↗",
+        "href": "https://github.com/nayooooo/FuzzyControl",
+        "target": "_blank",
+        "rel": "noopener",
+        "hashOk": null
+      },
+      {
+        "text": "nayooooo/FuzzyControl",
+        "href": "https://github.com/nayooooo/FuzzyControl",
+        "target": "_blank",
+        "rel": "noopener",
+        "hashOk": null
+      },
+      {
+        "text": "去 GitHub 看看 ↗",
+        "href": "https://github.com/nayooooo/FuzzyControl",
+        "target": "_blank",
+        "rel": "noopener",
+        "hashOk": null
+      },
+      {
+        "text": "模拟器",
+        "href": "#simulator",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      },
+      {
+        "text": "推理过程",
+        "href": "#reasoning",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      },
+      {
+        "text": "控制面",
+        "href": "#surface",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      },
+      {
+        "text": "原理",
+        "href": "#theory",
+        "target": null,
+        "rel": null,
+        "hashOk": true
+      }
+    ],
+    "badHash": [],
+    "noNameLinks": [],
+    "tabindexPos": [],
+    "focusableCount": 22,
+    "focusables": [
+      {
+        "tag": "A",
+        "id": "",
+        "text": "跳到模拟器"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "FuzzyWash 首页"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "模拟器"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "推理过程"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "控制面"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "原理"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "FuzzyControl ↗"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "1×"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "2×"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "4×"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "resetBtn",
+        "text": "重置"
+      },
+      {
+        "tag": "INPUT",
+        "id": "sludgeRange",
+        "text": "污泥 sludge，0 到 100"
+      },
+      {
+        "tag": "INPUT",
+        "id": "greaseRange",
+        "text": "油脂 grease，0 到 100"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "刚弄脏一点"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "日常换洗"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "火锅溅一身"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "工地搬砖"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "demoBtn",
+        "text": "▶ 自动演示"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "startBtn",
+        "text": "开始洗涤 →"
+      },
+      {
+        "tag": "SUMMARY",
+        "id": "",
+        "text": "规则库 / RULES 那 9 条 IF-THEN 规则长什么样？ ▾"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "nayooooo/FuzzyControl"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "去 GitHub 看看 ↗"
+      }
+    ],
+    "hiddenFocusable": [],
+    "live": [
+      {
+        "id": "insight",
+        "live": "polite",
+        "atomic": null,
+        "text": "当前最卖力的规则 1 / 9 条激活 污泥-MD ∧ 油脂-MG → 时间-M 100% 其余 8 条规则激活度为 0，"
+      }
+    ],
+    "tableDirectRoles": [
+      "row",
+      "row",
+      "row",
+      "row"
+    ],
+    "tableRows": 4,
+    "landmarks": [
+      {
+        "tag": "HEADER",
+        "id": "",
+        "ariaLabel": null
+      },
+      {
+        "tag": "NAV",
+        "id": "",
+        "ariaLabel": "页面导航"
+      },
+      {
+        "tag": "MAIN",
+        "id": "top",
+        "ariaLabel": null
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "ariaLabel": null
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "ariaLabel": null
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "ariaLabel": null
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "ariaLabel": null
+      },
+      {
+        "tag": "FOOTER",
+        "id": "",
+        "ariaLabel": null
+      },
+      {
+        "tag": "NAV",
+        "id": "",
+        "ariaLabel": "页脚导航"
+      }
+    ],
+    "canvas": [
+      {
+        "id": "defuzzCanvas",
+        "role": "img",
+        "label": "Mamdani 合成隶属度曲线：面积中心 25.0 分钟"
+      },
+      {
+        "id": "surfaceCanvas",
+        "role": "img",
+        "label": "污泥与油脂输入对应的洗涤时间控制面热力图"
+      }
+    ],
+    "tableAriaRowCount": "4",
+    "tableAriaColCount": "4",
+    "tableRowWrapCount": 4,
+    "tableCellsIndexed": [
+      "2:2",
+      "2:3",
+      "2:4",
+      "3:2",
+      "3:3",
+      "3:4",
+      "4:2",
+      "4:3",
+      "4:4"
+    ],
+    "tableHeadCount": 4,
+    "tableRowHeadCount": 3,
+    "mainCount": 1,
+    "h1Count": 1,
+    "selectionText": "",
+    "ariaHiddenCount": 20,
+    "summaryCount": 1,
+    "detailsOpen": false,
+    "labelForCount": 0
+  },
+  "axSummary": {
+    "total": 665,
+    "roles": {
+      "RootWebArea": 1,
+      "link": 9,
+      "banner": 1,
+      "main": 1,
+      "contentinfo": 1,
+      "StaticText": 226,
+      "generic": 40,
+      "region": 5,
+      "InlineTextBox": 242,
+      "navigation": 1,
+      "heading": 13,
+      "paragraph": 22,
+      "list": 4,
+      "complementary": 2,
+      "article": 8,
+      "group": 2,
+      "strong": 9,
+      "LineBreak": 2,
+      "code": 5,
+      "listitem": 11,
+      "sectionheader": 4,
+      "progressbar": 1,
+      "button": 10,
+      "status": 2,
+      "slider": 2,
+      "emphasis": 3,
+      "table": 1,
+      "figure": 3,
+      "DisclosureTriangle": 1,
+      "image": 6,
+      "subscript": 4,
+      "row": 4,
+      "Figcaption": 3,
+      "columnheader": 4,
+      "rowheader": 3,
+      "cell": 9
+    }
+  },
+  "ax": {
+    "axButtons": [
+      {
+        "name": "重置",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        }
+      },
+      {
+        "name": "开始洗涤",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        }
+      },
+      {
+        "name": "1×",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "true"
+        }
+      },
+      {
+        "name": "2×",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "name": "4×",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "name": "刚弄脏一点",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "name": "日常换洗",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "name": "火锅溅一身",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "name": "工地搬砖",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "name": "▶ 自动演示",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        }
+      }
+    ],
+    "axSliders": [
+      {
+        "name": "污泥 sludge，0 到 100",
+        "value": 50,
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "settable": true,
+          "orientation": "horizontal",
+          "valuemin": 0,
+          "valuemax": 100,
+          "valuetext": "50"
+        }
+      },
+      {
+        "name": "油脂 grease，0 到 100",
+        "value": 50,
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "settable": true,
+          "orientation": "horizontal",
+          "valuemin": 0,
+          "valuemax": 100,
+          "valuetext": "50"
+        }
+      }
+    ],
+    "axHeadings": [
+      {
+        "name": "这缸衣服， 该洗多久？",
+        "level": 1
+      },
+      {
+        "name": "拧旋钮，马上看答案",
+        "level": 2
+      },
+      {
+        "name": "一次判断，两步看懂",
+        "level": 2
+      },
+      {
+        "name": "101×101 个输入，一眼看全",
+        "level": 2
+      },
+      {
+        "name": "把「好像有点脏」翻译成分钟",
+        "level": 2
+      },
+      {
+        "name": "关于这个库",
+        "level": 3
+      },
+      {
+        "name": "污泥 sludge",
+        "level": 3
+      },
+      {
+        "name": "油脂 grease",
+        "level": 3
+      },
+      {
+        "name": "模糊化 fuzzify",
+        "level": 3
+      },
+      {
+        "name": "模糊推理 infer",
+        "level": 3
+      },
+      {
+        "name": "清晰化 defuzzify",
+        "level": 3
+      },
+      {
+        "name": "规则激活矩阵",
+        "level": 3
+      },
+      {
+        "name": "Mamdani 合成 + 面积中心",
+        "level": 3
+      }
+    ],
+    "axImgs": [
+      {
+        "name": "滚筒洗衣机插画：圆窗里有水波、翻滚的衣物与泡泡，LED 屏显示预计洗涤时间。"
+      },
+      {
+        "name": "Mamdani 合成隶属度曲线：面积中心 25.0 分钟"
+      },
+      {
+        "name": "污泥与油脂输入对应的洗涤时间控制面热力图"
+      },
+      {
+        "name": "污泥、油脂与洗涤时间的三角隶属函数曲线"
+      },
+      {
+        "name": "模糊控制器核心：模糊化、模糊推理、清晰化"
+      },
+      {
+        "name": "适配度示意图：激活强度与输出模糊集"
+      }
+    ],
+    "axPb": [
+      {
+        "name": "洗涤进度",
+        "value": 0,
+        "props": {
+          "valuemin": 0,
+          "valuemax": 100,
+          "valuetext": ""
+        }
+      }
+    ],
+    "axTableInfo": {
+      "name": "3×3 规则激活矩阵",
+      "childRoles": [
+        "row:",
+        "row:",
+        "row:",
+        "row:"
+      ]
+    }
+  },
+  "pressedInfo": [
+    {
+      "name": "2×",
+      "props": {
+        "invalid": "false",
+        "focusable": true,
+        "focused": true,
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "1×",
+      "props": {
+        "invalid": "false",
+        "focusable": true,
+        "pressed": "false"
+      }
+    },
+    {
+      "name": "火锅溅一身",
+      "props": {
+        "invalid": "false",
+        "focusable": true,
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "日常换洗",
+      "props": {
+        "invalid": "false",
+        "focusable": true,
+        "pressed": "false"
+      }
+    },
+    {
+      "name": "▶ 自动演示",
+      "props": {
+        "invalid": "false",
+        "focusable": true,
+        "pressed": "false"
+      }
+    }
+  ],
+  "tabOrder": [
+    {
+      "tag": "A",
+      "id": "",
+      "text": "跳到模拟器",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": -2,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "FuzzyWa h 首页",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 17,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "模拟器",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 17,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "推理过程",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 17,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "控制面",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 17,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "原理",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 17,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "FuzzyControl\n↗",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 19,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "1×",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 1504,
+      "visible": false
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "2×",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 897,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "4×",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 645,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "resetBtn",
+      "text": "重置",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 554,
+      "visible": true
+    },
+    {
+      "tag": "INPUT",
+      "id": "sludgeRange",
+      "text": "污泥  ludge，0 到 100",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": -125,
+      "visible": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "greaseRange",
+      "text": "油脂 grea e，0 到 100",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 93,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "刚弄脏一点",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 255,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "日常换洗",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 255,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "火锅溅一身",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 255,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "工地搬砖",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 255,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "demoBtn",
+      "text": "▶ 自动演示",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 255,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "startBtn",
+      "text": "开始洗涤\n→",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 604,
+      "visible": true
+    },
+    {
+      "tag": "SUMMARY",
+      "id": "",
+      "text": "规则库 / RULES 那 9 条 IF-THEN 规则长什么样？\n▾",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 2384,
+      "visible": false
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "nayooooo/FuzzyControl",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 1760,
+      "visible": false
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "去 GitHub 看看 ↗",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 1169,
+      "visible": false
+    },
+    {
+      "tag": "BODY"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "跳到模拟器",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": -9,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "FuzzyWa h 首页",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 17,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "模拟器",
+      "fv": true,
+      "outline": "solid 3px",
+      "top": 17,
+      "visible": true
+    }
+  ],
+  "diag": {
+    "console": [],
+    "exceptions": [],
+    "log": [],
+    "loadingFailed": []
+  },
+  "summary": {
+    "pass": 26,
+    "fail": 0,
+    "total": 26
+  }
+}

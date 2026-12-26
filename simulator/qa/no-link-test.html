@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WasherArt · auto CSS injection test</title>
+</head>
+<body style="margin:0;background:#e6ddca">
+  <!-- Deliberately NO <link rel="stylesheet">: washer-art.js must inject it. -->
+  <div id="mount" style="width:520px;margin:24px auto"></div>
+  <script src="../washer-art.js"></script>
+  <script>
+    window.controller = window.WasherArt.mount(document.getElementById("mount"), {
+      sludge: 60, grease: 40, time: 18.5, progress: 0.3, running: true
+    });
+  </script>
+</body>
+</html>

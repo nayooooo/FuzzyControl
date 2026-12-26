@@ -1,0 +1,262 @@
+{
+  "startedAt": "2026-12-26T04:34:14.179Z",
+  "checks": [
+    {
+      "group": "url-run",
+      "name": "query values applied: 72/92, verdict 40.5",
+      "ok": true,
+      "detail": [
+        72,
+        92,
+        "40.5"
+      ]
+    },
+    {
+      "group": "url-run",
+      "name": "speed=4 selected at load",
+      "ok": true,
+      "detail": [
+        4,
+        [
+          "4"
+        ]
+      ]
+    },
+    {
+      "group": "url-run",
+      "name": "run=1 starts washing (running, 洗涤中, controls disabled)",
+      "ok": true,
+      "detail": [
+        true,
+        "洗涤中",
+        "洗涤中…"
+      ]
+    },
+    {
+      "group": "url-run",
+      "name": "run.duration = (2400 + 40.4896×110)/4 ≈ 1713.5ms at 4×",
+      "ok": true,
+      "detail": {
+        "total": 40.48956298828125,
+        "duration": 1713.4629821777344,
+        "start": 541.8999999761581,
+        "elapsed": 1.800000011920929
+      }
+    },
+    {
+      "group": "url-run",
+      "name": "run=1 reaches finished: 再洗一缸, 100%, confetti",
+      "ok": true,
+      "detail": [
+        true,
+        "再洗一缸",
+        "100%",
+        48
+      ]
+    },
+    {
+      "group": "url-auto",
+      "name": "auto=1 turns on demo (aria-pressed=true, text 停止演示)",
+      "ok": true,
+      "detail": [
+        true,
+        "true",
+        "■ 停止演示"
+      ]
+    },
+    {
+      "group": "url-auto",
+      "name": "auto=1 actually begins changing inputs after load",
+      "ok": true,
+      "detail": {
+        "s": 49,
+        "g": 49,
+        "v": "24.7"
+      }
+    },
+    {
+      "group": "url-auto",
+      "name": "auto=1 changed state verdict matches engine",
+      "ok": true,
+      "detail": {
+        "s": 49,
+        "g": 49,
+        "v": "24.7"
+      }
+    },
+    {
+      "group": "url-auto",
+      "name": "clicking demo stops auto=1 and values freeze",
+      "ok": true,
+      "detail": [
+        "false",
+        [
+          34,
+          32
+        ],
+        [
+          34,
+          32
+        ]
+      ]
+    },
+    {
+      "group": "url-auto",
+      "name": "sludge/grease query + auto=1: starts at 45/40 before auto moves",
+      "ok": true,
+      "detail": [
+        45,
+        40
+      ]
+    },
+    {
+      "group": "url-auto",
+      "name": "README example ?sludge=45&grease=40&auto=1 activates demo",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "group": "url-at",
+      "name": "at=0.4 starts mid-run (progress >= 0.4, < 0.95)",
+      "ok": true,
+      "detail": {
+        "p": 0.41188349173822175,
+        "run": {
+          "total": 25.00001335144043,
+          "duration": 1287.5003671646118,
+          "start": -162.90014684200287,
+          "elapsed": 539.4001468420029
+        },
+        "pImmediate": 0.41188349173822175
+      }
+    },
+    {
+      "group": "url-at",
+      "name": "at=0.4 run still reaches finished",
+      "ok": true,
+      "detail": [
+        true,
+        "100%"
+      ]
+    },
+    {
+      "group": "url-robust",
+      "name": "out-of-range sludge=150/grease=-5 clamp to 100/0; invalid speed=3 ignored (stays 1)",
+      "ok": true,
+      "detail": {
+        "s": 100,
+        "g": 0,
+        "speed": 1,
+        "running": false,
+        "finished": false,
+        "progress": 0,
+        "verdict": "25.0",
+        "status": "待机",
+        "startText": "开始洗涤",
+        "startDisabled": false,
+        "pct": "0%",
+        "label": "待机中",
+        "speedOn": [
+          "1"
+        ],
+        "demoPressed": "false",
+        "demoText": "▶ 自动演示",
+        "confetti": 0,
+        "slVal": "100",
+        "grVal": "0",
+        "run": null
+      }
+    },
+    {
+      "group": "url-robust",
+      "name": "clamped state verdict matches engine (100/0)",
+      "ok": true,
+      "detail": "25.0"
+    },
+    {
+      "group": "url-robust",
+      "name": "non-numeric sludge/grease fall back to 50/50; speed=2 is honored",
+      "ok": true,
+      "detail": {
+        "s": 50,
+        "g": 50,
+        "speed": 2,
+        "running": false,
+        "finished": false,
+        "progress": 0,
+        "verdict": "25.0",
+        "status": "待机",
+        "startText": "开始洗涤",
+        "startDisabled": false,
+        "pct": "0%",
+        "label": "待机中",
+        "speedOn": [
+          "2"
+        ],
+        "demoPressed": "false",
+        "demoText": "▶ 自动演示",
+        "confetti": 0,
+        "slVal": "50",
+        "grVal": "50",
+        "run": null
+      }
+    },
+    {
+      "group": "url-robust",
+      "name": "?sludge=25&grease=71 idle → 33.9",
+      "ok": true,
+      "detail": [
+        25,
+        71,
+        "33.9"
+      ]
+    },
+    {
+      "group": "reduced-motion",
+      "name": "prefers-reduced-motion is honored (media matches, animations ~0ms, smooth scroll off)",
+      "ok": true,
+      "detail": {
+        "mq": true,
+        "dur": "0s",
+        "sb": "auto"
+      }
+    },
+    {
+      "group": "reduced-motion",
+      "name": "reduced-motion wash duration ≈ 800ms (min(900, 300+25*20))",
+      "ok": true,
+      "detail": {
+        "total": 25.00001335144043,
+        "duration": 800.0002670288086,
+        "start": 633.6999999880791,
+        "elapsed": 201.10000002384186
+      }
+    },
+    {
+      "group": "reduced-motion",
+      "name": "reduced-motion finish completes, but no confetti",
+      "ok": true,
+      "detail": [
+        true,
+        "再洗一缸",
+        0
+      ]
+    }
+  ],
+  "shots": [
+    "qa-url-run-running.png",
+    "qa-url-run-finished.png"
+  ],
+  "notes": [],
+  "diag": {
+    "console": [],
+    "exceptions": [],
+    "log": [],
+    "loadingFailed": []
+  },
+  "summary": {
+    "pass": 20,
+    "fail": 0,
+    "total": 20
+  }
+}

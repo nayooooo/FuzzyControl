@@ -1,0 +1,31 @@
+
+import { connect, PAGE_URL, sleep } from './cdp.mjs';
+const c = await connect();
+await c.enable(); await c.viewport(1440,1000); await c.goto(PAGE_URL);
+await c.evaluate('(function(){window.__ev=[]; var el=document.getElementById("greaseRange"); ["pointerdown","pointerup","input","change","mousedown","mouseup","click"].forEach(function(t){el.addEventListener(t,function(e){window.__ev.push(t+":"+el.value);});});})()');
+await c.evaluate('document.getElementById("greaseRange").scrollIntoView({block:"center",behavior:"instant"})');
+await sleep(200);
+const info = await c.evaluate('(function(){var el=document.getElementById("greaseRange");var r=el.getBoundingClientRect();var x=r.left+r.width*0.72, y=r.top+r.height/2;var at=document.elementFromPoint(x,y);return {rect:{l:r.left,t:r.top,w:r.width,h:r.height}, x:x,y:y, at: at&&at.id||at&&at.tagName, atCls: at&&at.className, scrollY: window.scrollY, dpr: devicePixelRatio, val:el.value, disabled:el.disabled, css: getComputedStyle(el).pointerEvents};})()');
+console.log('INFO', JSON.stringify(info));
+await c.send('Input.dispatchMouseEvent', {type:'mouseMoved', x: info.x, y: info.y});
+await sleep(100);
+await c.send('Input.dispatchMouseEvent', {type:'mousePressed', x: info.x, y: info.y, button:'left', buttons:1, clickCount:1});
+await sleep(200);
+console.log('after press val', await c.evaluate('document.getElementById("greaseRange").value'), await c.evaluate('JSON.stringify(window.__ev)'));
+await c.send('Input.dispatchMouseEvent', {type:'mouseReleased', x: info.x, y: info.y, button:'left', buttons:0, clickCount:1});
+await sleep(200);
+console.log('after release val', await c.evaluate('document.getElementById("greaseRange").value'), await c.evaluate('JSON.stringify(window.__ev)'));
+console.log('state', await c.evaluate('JSON.stringify({s:__fuzzyWash.state.sludge,g:__fuzzyWash.state.grease})'));
+// try drag: press on thumb then move
+const info2 = await c.evaluate('(function(){var el=document.getElementById("greaseRange");var r=el.getBoundingClientRect();return {l:r.left,t:r.top,w:r.width,h:r.height,val:el.value};})()');
+const thumbX = info2.l + 13 + (info2.w-26) * (Number(info2.val)/100);
+await c.send('Input.dispatchMouseEvent', {type:'mouseMoved', x: thumbX, y: info2.t+info2.h/2});
+await c.send('Input.dispatchMouseEvent', {type:'mousePressed', x: thumbX, y: info2.t+info2.h/2, button:'left', buttons:1, clickCount:1});
+await c.send('Input.dispatchMouseEvent', {type:'mouseMoved', x: info2.l + info2.w*0.72, y: info2.t+info2.h/2, button:'left', buttons:1});
+await sleep(100);
+console.log('during drag', await c.evaluate('document.getElementById("greaseRange").value'), await c.evaluate('JSON.stringify(window.__ev)'));
+await c.send('Input.dispatchMouseEvent', {type:'mouseReleased', x: info2.l + info2.w*0.72, y: info2.t+info2.h/2, button:'left', buttons:0, clickCount:1});
+await sleep(100);
+console.log('after drag', await c.evaluate('document.getElementById("greaseRange").value'), await c.evaluate('JSON.stringify(window.__ev)'));
+console.log('state2', await c.evaluate('JSON.stringify({s:__fuzzyWash.state.sludge,g:__fuzzyWash.state.grease})'));
+await c.close();

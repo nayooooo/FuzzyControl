@@ -1,0 +1,28 @@
+{
+  "default": {
+    "insightBottom": 1343,
+    "verdictTop": 1353,
+    "verdictBottom": 1408,
+    "verdictH": 55,
+    "ctaTop": 1552,
+    "gap": 144,
+    "gapFromInsight": 209,
+    "text": "一句话1 条规则被激活，最强的是 污泥-MD ∧ 油脂-MG → 时间-M（100%）。输出曲线取并集后，面积重心落在 25.0 min。",
+    "docW": 1425,
+    "vw": 1440,
+    "scrollH": 3700
+  },
+  "at7292": {
+    "insightBottom": 1383,
+    "verdictTop": 1393,
+    "verdictBottom": 1448,
+    "verdictH": 55,
+    "ctaTop": 1552,
+    "gap": 104,
+    "gapFromInsight": 169,
+    "text": "一句话4 条规则被激活，最强的是 污泥-MD ∧ 油脂-LG → 时间-L（56%）。输出曲线取并集后，面积重心落在 40.5 min。",
+    "docW": 1425,
+    "vw": 1440,
+    "scrollH": 3700
+  }
+}
