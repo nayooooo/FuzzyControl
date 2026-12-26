@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="wa-bubble-title">
+  <title id="wa-bubble-title">泡泡</title>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="16" fill="#0b7a80" stroke="#16313c" stroke-width="3.5"/>
+  <g fill="#f7f2e7" opacity=".28">
+    <circle cx="11" cy="13" r="1.4"/><circle cx="16" cy="9.5" r="1.4"/><circle cx="55" cy="54" r="1.4"/><circle cx="50" cy="57" r="1.4"/>
+  </g>
+  <!-- small bubbles -->
+  <circle cx="47.5" cy="20.5" r="8.2" fill="#cfeaf1" stroke="#16313c" stroke-width="3.2"/>
+  <path d="M 42.8 20.5 Q 43.5 16.5 46.5 15.2" fill="none" stroke="#0b7a80" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="48.5" cy="45.5" r="6.6" fill="#f4c95d" stroke="#16313c" stroke-width="3.2"/>
+  <path d="M 44.6 44.6 Q 45.2 41.8 47.2 40.8" fill="none" stroke="#f7f2e7" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="15.5" cy="51.5" r="4.2" fill="#cfeaf1" stroke="#16313c" stroke-width="2.8"/>
+  <!-- hero bubble -->
+  <circle cx="28" cy="32" r="17.5" fill="#f7f2e7" stroke="#16313c" stroke-width="3.5"/>
+  <path d="M 17.5 30 Q 19 22.3 26 19.4" fill="none" stroke="#0b7a80" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="21.8" cy="36.6" r="2.3" fill="#cfeaf1"/>
+  <path d="M 35.5 47 Q 39.8 44 41.8 39.6" fill="none" stroke="#0b7a80" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  <!-- tiny sparkle -->
+  <path d="M 11 27.5 C 11.5 30.5 12.5 31.5 15.5 32 C 12.5 32.5 11.5 33.5 11 36.5 C 10.5 33.5 9.5 32.5 6.5 32 C 9.5 31.5 10.5 30.5 11 27.5 Z" fill="#f4c95d"/>
+</svg>

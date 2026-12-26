@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FuzzyWash · 模糊洗衣实验室</title>
+  <meta name="description" content="把污泥和油脂拧进两个旋钮，看 9 条模糊规则如何替洗衣机决定这缸衣服该洗多久。">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="washer-art.css">
+</head>
+<body>
+  <a class="skip-link" href="#simulator">跳到模拟器</a>
+
+  <div class="page-bg" aria-hidden="true">
+    <span class="bg-blob bg-blob-1"></span>
+    <span class="bg-blob bg-blob-2"></span>
+    <span class="bg-dots"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="FuzzyWash 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="presentation">
+            <rect x="3" y="3" width="42" height="42" rx="14" fill="#16313c"/>
+            <circle cx="19" cy="25" r="7.5" fill="none" stroke="#f7f2e7" stroke-width="2.6"/>
+            <circle cx="33" cy="16" r="4.2" fill="#ff6b4a"/>
+            <circle cx="35.5" cy="30" r="5.5" fill="none" stroke="#f4c95d" stroke-width="2.2"/>
+            <circle cx="16" cy="14" r="2.3" fill="#cfeaf1"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>FuzzyWash</strong>
+          <span>模糊洗衣实验室</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="页面导航">
+        <a href="#simulator">模拟器</a>
+        <a href="#reasoning">推理过程</a>
+        <a href="#surface">控制面</a>
+        <a href="#theory">原理</a>
+      </nav>
+
+      <a class="source-link" href="https://github.com/nayooooo/FuzzyControl" target="_blank" rel="noopener">
+        <span class="source-dot" aria-hidden="true"></span>
+        <span>FuzzyControl</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ─────────────────────────── HERO ─────────────────────────── -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dash" aria-hidden="true"></span>FuzzyControl 互动示例 · 洗衣机</p>
+        <h1 id="hero-title">这缸衣服，<br><span class="hero-em">该洗多久？</span></h1>
+        <p class="hero-lede">
+          不用解方程，也不用背规则表。拧两下「污泥」和「油脂」——9 条
+          <code>IF … THEN …</code> 模糊规则，加上一次面积中心计算，就会替洗衣机拿主意。
+        </p>
+        <ul class="hero-facts" aria-label="这个示例的几个数字">
+          <li><b>2</b><span>模糊输入</span></li>
+          <li><b>9</b><span>IF-THEN 规则</span></li>
+          <li><b>101×101</b><span>推理控制面</span></li>
+          <li><b>1</b><span>输出 · 分钟</span></li>
+        </ul>
+      </div>
+
+      <aside class="hero-flow" aria-label="模糊推理三步">
+        <div class="flow-card">
+          <span class="flow-tag">一次推理 · 三步</span>
+          <ol class="flow-list">
+            <li>
+              <span class="flow-num">01</span>
+              <div><strong>模糊化</strong><small>0–100 的清晰值 → 3 个隶属度</small></div>
+              <span class="flow-glyph" aria-hidden="true">μ</span>
+            </li>
+            <li>
+              <span class="flow-num">02</span>
+              <div><strong>规则推理</strong><small>9 条规则，激活强度取 min</small></div>
+              <span class="flow-glyph" aria-hidden="true">∧</span>
+            </li>
+            <li>
+              <span class="flow-num">03</span>
+              <div><strong>清晰化</strong><small>合成 Mamdani 曲线 → 面积中心</small></div>
+              <span class="flow-glyph" aria-hidden="true">∫</span>
+            </li>
+          </ol>
+          <div class="flow-result">
+            <span>当前输出</span>
+            <b id="flowResult">25.0</b>
+            <small>min</small>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ─────────────────────────── SIMULATOR ─────────────────────────── -->
+    <section class="section wrap" id="simulator" aria-labelledby="simulator-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">01 / 模拟器</p>
+          <h2 id="simulator-title">拧旋钮，马上看答案</h2>
+        </div>
+        <p class="section-sub">调整「污泥」和「油脂」的脏污程度，洗涤时间会实时重算。按下「开始洗涤」，还能看一缸带声音的……哦不，带动画的。</p>
+      </div>
+
+      <div class="bench">
+        <!-- washer stage -->
+        <article class="panel stage-card" aria-label="洗衣机动画舞台">
+          <header class="card-head">
+            <span class="kicker">洗衣机 / washer</span>
+            <span class="status-chip" id="statusChip"><i aria-hidden="true"></i><span id="statusText">待机</span></span>
+          </header>
+
+          <div id="washerStage" class="washer-stage"></div>
+
+          <div class="stage-readout">
+            <div class="readout-main">
+              <span class="readout-cap">模糊控制器建议</span>
+              <div class="readout-time">
+                <strong id="verdictTime">25.0</strong><span>分钟</span>
+              </div>
+              <span class="readout-sub">按当前污泥 / 油脂输入实时计算</span>
+            </div>
+            <div class="readout-side">
+              <div class="progress-meta">
+                <span id="progressLabel">待机中</span>
+                <b id="progressPct">0%</b>
+              </div>
+              <div class="progress-track" id="progressTrack" role="progressbar" aria-label="洗涤进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <i id="progressFill"></i>
+              </div>
+              <p class="readout-hint" id="readoutHint">先调「污泥」「油脂」两个旋钮，再点「开始洗涤」。</p>
+            </div>
+          </div>
+
+          <div class="stage-foot">
+            <div class="speed-box">
+              <span>动画速度</span>
+              <div class="segmented" role="group" aria-label="动画速度">
+                <button type="button" data-speed="1" class="is-on" aria-pressed="true">1×</button>
+                <button type="button" data-speed="2" aria-pressed="false">2×</button>
+                <button type="button" data-speed="4" aria-pressed="false">4×</button>
+              </div>
+            </div>
+            <button type="button" class="btn btn-ghost" id="resetBtn">重置</button>
+          </div>
+        </article>
+
+        <!-- controls -->
+        <article class="panel control-card" aria-label="输入旋钮">
+          <header class="card-head">
+            <span class="kicker">输入 / 拧旋钮</span>
+            <span class="head-note">范围 0 — 100</span>
+          </header>
+
+          <div class="control-block" data-input="sludge">
+            <div class="control-head">
+              <span class="control-icon"><img src="assets/art/icon-mud.svg" alt="" width="36" height="36"></span>
+              <div class="control-name">
+                <h3>污泥 <span>sludge</span></h3>
+                <p>泥渍有多重</p>
+              </div>
+              <output class="control-value" id="sludgeValue" for="sludgeRange">50</output>
+            </div>
+            <input class="range" type="range" id="sludgeRange" min="0" max="100" step="1" value="50" aria-label="污泥 sludge，0 到 100">
+            <div class="range-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
+            <div class="membership" id="sludgeMembership" aria-label="污泥隶属度"></div>
+          </div>
+
+          <div class="control-block" data-input="grease">
+            <div class="control-head">
+              <span class="control-icon"><img src="assets/art/icon-oil.svg" alt="" width="36" height="36"></span>
+              <div class="control-name">
+                <h3>油脂 <span>grease</span></h3>
+                <p>油渍有多黏</p>
+              </div>
+              <output class="control-value" id="greaseValue" for="greaseRange">50</output>
+            </div>
+            <input class="range" type="range" id="greaseRange" min="0" max="100" step="1" value="50" aria-label="油脂 grease，0 到 100">
+            <div class="range-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
+            <div class="membership" id="greaseMembership" aria-label="油脂隶属度"></div>
+          </div>
+
+          <div class="presets">
+            <span class="presets-label">快捷场景</span>
+            <div class="chip-row" id="presetRow">
+              <button type="button" class="chip" data-sludge="12" data-grease="8" aria-pressed="false">刚弄脏一点</button>
+              <button type="button" class="chip" data-sludge="45" data-grease="40" aria-pressed="false">日常换洗</button>
+              <button type="button" class="chip" data-sludge="72" data-grease="92" aria-pressed="false">火锅溅一身</button>
+              <button type="button" class="chip" data-sludge="96" data-grease="58" aria-pressed="false">工地搬砖</button>
+              <button type="button" class="chip chip-demo" id="demoBtn" aria-pressed="false">▶ 自动演示</button>
+            </div>
+          </div>
+
+          <div class="insight" id="insight" aria-live="polite">
+            <div class="insight-head">
+              <span class="insight-kicker">当前最卖力的规则</span>
+              <span class="insight-count" id="insightCount">1 / 9 条激活</span>
+            </div>
+            <ul class="insight-list" id="insightList"></ul>
+            <p class="insight-foot" id="insightFoot"></p>
+          </div>
+
+          <p class="verdict-line" id="verdictLine"></p>
+
+          <div class="cta-row">
+            <button type="button" class="btn btn-primary" id="startBtn">
+              <span id="startBtnText">开始洗涤</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <p class="cta-note" id="ctaNote">按 <strong id="ctaTime">25.0</strong> 分钟模拟一缸；动画会加速播放，不耽误你喝杯茶。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── REASONING ─────────────────────────── -->
+    <section class="section wrap" id="reasoning" aria-labelledby="reasoning-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">02 / 推理过程</p>
+          <h2 id="reasoning-title">一次判断，<em>两步看懂</em></h2>
+        </div>
+        <p class="section-sub">规则激活矩阵里，格子越亮，这条规则越「说了算」。把所有激活的规则合成一条 Mamdani 曲线，再取它的面积中心，就得到那一个数字。</p>
+      </div>
+
+      <div class="reason-grid">
+        <article class="panel rule-panel" aria-labelledby="rule-panel-title">
+          <header class="panel-head">
+            <h3 id="rule-panel-title">规则激活矩阵</h3>
+            <span class="mini-legend"><i class="legend-swatch" aria-hidden="true"></i>激活 = min(μ<sub>污泥</sub>, μ<sub>油脂</sub>)</span>
+          </header>
+          <div id="ruleMatrix" class="rule-matrix" role="table" aria-label="3×3 规则激活矩阵" aria-rowcount="4" aria-colcount="4"></div>
+          <p class="panel-note">每一格对应一条 <code>IF 污泥-… AND 油脂-… THEN 时间-…</code> 的规则。数字 = 这条规则的激活强度。色块越接近珊瑚色，它对最终答案的话语权越大。</p>
+        </article>
+
+        <article class="panel defuzz-panel" aria-labelledby="defuzz-panel-title">
+          <header class="panel-head">
+            <h3 id="defuzz-panel-title">Mamdani 合成 + 面积中心</h3>
+            <span class="mini-legend">μ(v) = max<sub>规则</sub> min(激活, μ<sub>时间</sub>(v))</span>
+          </header>
+          <div class="chart-shell">
+            <canvas id="defuzzCanvas" role="img" aria-label="Mamdani 合成隶属度曲线与面积中心"></canvas>
+          </div>
+          <div class="defuzz-meta">
+            <div class="formula-line">
+              <span class="formula-tag">u*</span>
+              <span>=</span>
+              <span class="frac"><span>Σ v · μ(v)</span><span>Σ μ(v)</span></span>
+              <span>=</span>
+              <strong id="defuzzValue">25.0</strong>
+              <span class="formula-unit">min</span>
+            </div>
+            <div class="defuzz-stats" id="defuzzStats"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── SURFACE ─────────────────────────── -->
+    <section class="section wrap" id="surface" aria-labelledby="surface-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">03 / 控制面</p>
+          <h2 id="surface-title">101×101 个输入，<em>一眼看全</em></h2>
+        </div>
+        <p class="section-sub">每一个像素，都是一次完整的模糊推理。颜色越暖，洗涤时间越长。点一下或拖一拖任意位置，上面的两个旋钮会跟着跳过去。</p>
+      </div>
+
+      <article class="panel surface-panel">
+        <div class="surface-canvas-wrap">
+          <canvas id="surfaceCanvas" role="img" aria-label="污泥与油脂输入对应的洗涤时间控制面热力图"></canvas>
+          <div id="surfaceTip" class="surface-tip" hidden></div>
+        </div>
+        <aside class="surface-side" aria-label="控制面图例与说明">
+          <div class="surface-stats">
+            <div class="surface-stat">
+              <span>最轻的时候</span>
+              <strong id="surfaceMin">3.3</strong>
+              <small>min</small>
+            </div>
+            <div class="surface-stat">
+              <span>最脏的时候</span>
+              <strong id="surfaceMax">53.4</strong>
+              <small>min</small>
+            </div>
+          </div>
+
+          <div class="surface-legend">
+            <div class="surface-legend-head"><span>洗涤时间</span><span>min</span></div>
+            <div class="surface-gradient" aria-hidden="true"></div>
+            <div class="surface-legend-ticks" id="surfaceLegendTicks" aria-hidden="true"><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
+          </div>
+
+          <ul class="surface-notes">
+            <li><b>横轴</b>油脂 grease <span>0 → 100</span></li>
+            <li><b>纵轴</b>污泥 sludge <span>0 → 100</span></li>
+            <li><b>操作</b>点击 / 拖动 → 改变旋钮</li>
+          </ul>
+
+          <p class="surface-hint" id="surfaceHint">正在用 JS 引擎计算 10,201 个点…</p>
+          <p class="surface-quirk">小怪癖：污泥方向并不严格单调——污泥 25→26、油脂 ≈71 时，时间会从 33.86 掉到 33.73 分钟。规则在交界处打架，C 库真值也如此。</p>
+        </aside>
+      </article>
+    </section>
+
+    <!-- ─────────────────────────── THEORY ─────────────────────────── -->
+    <section class="section wrap" id="theory" aria-labelledby="theory-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">04 / 原理</p>
+          <h2 id="theory-title">把「好像有点脏」<em>翻译成分钟</em></h2>
+        </div>
+        <p class="section-sub">这是 FuzzyControl C 库自带的洗衣机示例。三个步骤，正好对应库里三个核心部件：模糊输入、模糊规则、模糊输出。</p>
+      </div>
+
+      <div class="theory-grid">
+        <article class="theory-card panel">
+          <figure class="theory-figure">
+            <img src="assets/diagrams/memberships.png" alt="污泥、油脂与洗涤时间的三角隶属函数曲线">
+            <figcaption>三档输入隶属函数 &amp; 五档输出隶属函数</figcaption>
+          </figure>
+          <div class="theory-body">
+            <span class="theory-index">01</span>
+            <h3>模糊化 <span>fuzzify</span></h3>
+            <p>0–100 的清晰值，被三个三角隶属函数翻译成「少泥 / 中泥 / 多泥」的隶属度。比如污泥 = 50 时，<code>MD = 1</code>，而 SD、LD 都是 0。</p>
+          </div>
+        </article>
+
+        <article class="theory-card panel">
+          <figure class="theory-figure diagram-figure">
+            <img src="assets/diagrams/controller-core.jpg" alt="模糊控制器核心：模糊化、模糊推理、清晰化">
+            <figcaption>控制器核心：D/F → A*∘R → F/D</figcaption>
+          </figure>
+          <div class="theory-body">
+            <span class="theory-index">02</span>
+            <h3>模糊推理 <span>infer</span></h3>
+            <p>9 条 <code>IF … AND … THEN …</code> 规则铺满 3×3 组合。激活强度取两个隶属度的较小值（min）；再用它去截断对应的输出模糊集。</p>
+          </div>
+        </article>
+
+        <article class="theory-card panel">
+          <figure class="theory-figure">
+            <img src="assets/diagrams/fit.jpg" alt="适配度示意图：激活强度与输出模糊集">
+            <figcaption>适配度 α：一条规则被触发的程度</figcaption>
+          </figure>
+          <div class="theory-body">
+            <span class="theory-index">03</span>
+            <h3>清晰化 <span>defuzzify</span></h3>
+            <p>把 9 条截断后的输出曲线取并集（max），得到合成曲线；它的面积中心 <code>Σv·μ(v) / Σμ(v)</code>，就是最终的那个分钟数。</p>
+          </div>
+        </article>
+      </div>
+
+      <details class="rules-details">
+        <summary>
+          <span class="rules-summary-main"><span class="kicker">规则库 / rules</span> 那 9 条 IF-THEN 规则长什么样？</span>
+          <span class="rules-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="rules-details-body">
+          <pre><code>IF sludge-SD AND grease-SG THEN time-VS
+IF sludge-SD AND grease-MG THEN time-M
+IF sludge-SD AND grease-LG THEN time-L
+IF sludge-MD AND grease-SG THEN time-S
+IF sludge-MD AND grease-MG THEN time-M
+IF sludge-MD AND grease-LG THEN time-L
+IF sludge-LD AND grease-SG THEN time-M
+IF sludge-LD AND grease-MG THEN time-L
+IF sludge-LD AND grease-LG THEN time-VL</code></pre>
+          <div class="rules-side">
+            <p><b>读法：</b>「如果污泥是 SD 而且油脂是 SG，那么洗涤时间取 VS（极短）」。</p>
+            <p>输出模糊集共 5 档：<code>VS</code> 极短、<code>S</code> 短、<code>M</code> 中、<code>L</code> 长、<code>VL</code> 极长，论域 <code>0–60 min</code>，步长 <code>0.1</code>。</p>
+            <p class="rules-source">规则和隶属函数取自 <code>test/fc_controller/fc_controller/main.c</code>；本页 JS 引擎按 <code>src/core</code> 的推理逻辑 1:1 重写，并与 C 库 101×101 个真值逐点比对。</p>
+          </div>
+        </div>
+      </details>
+
+      <div class="about-strip">
+        <div class="about-mark" aria-hidden="true">Fuzzy<br>Control</div>
+        <div class="about-copy">
+          <h3>关于这个库</h3>
+          <p><a href="https://github.com/nayooooo/FuzzyControl" target="_blank" rel="noopener">nayooooo/FuzzyControl</a> 是一个 C99 手写的 Mamdani 模糊控制库：自写泛型链表、模糊矩阵运算、字符串规则解析，以及这套洗衣机示例。本页所有数字都来自它的规则。</p>
+        </div>
+        <a class="about-link" href="https://github.com/nayooooo/FuzzyControl" target="_blank" rel="noopener">去 GitHub 看看 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">FuzzyWash <small>模糊洗衣实验室</small></span>
+      <nav class="footer-links" aria-label="页脚导航">
+        <a href="#simulator">模拟器</a>
+        <a href="#reasoning">推理过程</a>
+        <a href="#surface">控制面</a>
+        <a href="#theory">原理</a>
+      </nav>
+      <span class="footer-mid">9 条规则 · 1 个面积中心 · 一缸刚刚好的衣服</span>
+      <span class="footer-right">FuzzyControl © nayooooo · MIT</span>
+    </div>
+  </footer>
+
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+
+  <noscript>
+    <p class="noscript">这个模拟器需要 JavaScript。请启用 JS 后刷新页面。</p>
+  </noscript>
+
+  <script src="fuzzy-engine.js"></script>
+  <script src="washer-art.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
