@@ -1,0 +1,43 @@
+name: Deploy FuzzyWash to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'simulator/**'
+      - '.github/workflows/deploy-simulator.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fuzzywash-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Stage static site (runtime files only)
+        run: |
+          rm -rf .deploy
+          mkdir -p .deploy
+          cp simulator/index.html simulator/styles.css simulator/app.js simulator/fuzzy-engine.js simulator/washer-art.js simulator/washer-art.css .deploy/
+          cp simulator/README.md .deploy/README.md
+          cp -r simulator/assets .deploy/assets
+          touch .deploy/.nojekyll
+
+      - name: Publish to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./.deploy
+          publish_branch: gh-pages
+          force_orphan: true
+          user_name: github-actions[bot]
+          user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit_message: "site: update FuzzyWash from simulator/"

@@ -3,6 +3,8 @@
 FuzzyControl C 库自带「洗衣机」示例的网页版模拟器：拧「污泥」「油脂」两个旋钮，看 9 条模糊规则 + 一次面积中心计算如何决定这缸衣服该洗多久 —— 还有一缸可以看的滚筒动画。
 
 > 纯静态页面，零依赖、零构建、零网络请求。直接双击 [index.html](index.html) 就能玩。
+>
+> **在线试玩：** <https://nayooooo.github.io/FuzzyControl/>
 
 ## 怎么玩
 
@@ -72,3 +74,11 @@ fuzzy-engine.js 是 src/core/fc_controller.c / fc_output.c / fc_core.c 这套洗
 
 - 算法、规则、原始示意图：[nayooooo/FuzzyControl](https://github.com/nayooooo/FuzzyControl)（MIT）。
 - 这个网页版是新加的 simulator/，复用仓库自带的 img/ 示意图；洗衣机插画、图标、界面为原创。
+
+## 部署（GitHub Pages）
+
+- 在线地址：<https://nayooooo.github.io/FuzzyControl/>
+- GitHub Pages 从 **gh-pages 分支根目录** 发布（含 `.nojekyll`），内容 = `simulator/` 的运行文件（不含 tests / qa / tools）。
+- 推送到 `master` 且改了 `simulator/**` 时，`.github/workflows/deploy-simulator.yml` 会自动把站点重新同步到 `gh-pages`；也可在 Actions 页手动 Run workflow。
+- 换域名：仓库 Settings → Pages → Custom domain（域名商加 CNAME 记录）即可；不想用 GitHub Pages 也可把 `simulator/` 这几个静态文件拖给 Cloudflare Pages / Vercel / Netlify。
+- 手动兜底：把 `simulator/` 的 index.html、styles.css、app.js、fuzzy-engine.js、washer-art.js、washer-art.css、assets/（+ `.nojekyll`）复制到 `gh-pages` 分支根目录并 push。
